@@ -3,6 +3,7 @@
 **الكورس:** كورس شوبيفاي المتقدم  ·  **الدرس:** 3 من 8
 
 - 📑 **شرائح الدرس (PDF):** https://github.com/karimmohamady10/courses/releases/download/shopify-advanced-v1/shopify-advanced-lesson-03-slides.pdf
+- 🎬 **فيديو الدرس:** https://github.com/karimmohamady10/courses/releases/download/shopify-advanced-v1/shopify-advanced-lesson-03.mp4
 
 ## نص الشرح
 

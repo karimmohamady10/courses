@@ -77,43 +77,45 @@
 | 71 | كورس ريدبابل | 8 | [الفولدر](courses/redbubble/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/redbubble-v1) |
 | 72 | كورس زابير | 8 | [الفولدر](courses/zapier/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/zapier-v1) |
 | 73 | كورس زد | 8 | [الفولدر](courses/zid/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/zid-v1) |
-| 74 | كورس سام كارت | 8 | [الفولدر](courses/samcart/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/samcart-v1) |
-| 75 | كورس سكوير أونلاين | 8 | [الفولدر](courses/square-online/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/square-online-v1) |
-| 76 | كورس سكويرسبيس | 8 | [الفولدر](courses/squarespace/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/squarespace-v1) |
-| 77 | كورس سلاك | 8 | [الفولدر](courses/slack/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/slack-v1) |
-| 78 | كورس سلة | 8 | [الفولدر](courses/salla/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/salla-v1) |
-| 79 | كورس سيرش كونسول | 8 | [الفولدر](courses/google-search-console/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/google-search-console-v1) |
-| 80 | كورس سيركل | 8 | [الفولدر](courses/circle/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/circle-v1) |
-| 81 | كورس سيستم دوت أيو | 8 | [الفولدر](courses/systeme-io/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/systeme-io-v1) |
-| 82 | كورس سيلفي | 8 | [الفولدر](courses/sellfy/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/sellfy-v1) |
-| 83 | كورس شوب لاين | 8 | [الفولدر](courses/shopline/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopline-v1) |
-| 84 | كورس شوبيفاي | 8 | [الفولدر](courses/shopify/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopify-v1) |
-| 85 | كورس شوبيفاي المتقدم | 8 | [الفولدر](courses/shopify-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopify-advanced-v1) |
-| 86 | كورس شيفت فور شوب | 8 | [الفولدر](courses/shift4shop/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shift4shop-v1) |
-| 87 | كورس علي اكسبريس | 8 | [الفولدر](courses/aliexpress/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/aliexpress-v1) |
-| 88 | كورس علي بابا | 8 | [الفولدر](courses/alibaba/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/alibaba-v1) |
-| 89 | كورس فولوجن | 8 | [الفولدر](courses/folugen/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/folugen-v1) |
-| 90 | كورس كاجابي | 8 | [الفولدر](courses/kajabi/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kajabi-v1) |
-| 91 | كورس كالندلي | 8 | [الفولدر](courses/calendly/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/calendly-v1) |
-| 92 | كورس كتب الأطفال المتقدم على أمازون KDP | 8 | [الفولدر](courses/kdp-kids-books-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kdp-kids-books-advanced-v1) |
-| 93 | كورس كتب الأطفال على أمازون KDP | 8 | [الفولدر](courses/kdp-kids-books/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kdp-kids-books-v1) |
-| 94 | كورس كرترا | 8 | [الفولدر](courses/kartra/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kartra-v1) |
-| 95 | كورس كلافيو | 8 | [الفولدر](courses/klaviyo/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/klaviyo-v1) |
-| 96 | كورس لوكر ستوديو | 8 | [الفولدر](courses/looker-studio/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/looker-studio-v1) |
-| 97 | كورس ليرن وورلدز | 8 | [الفولدر](courses/learnworlds/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/learnworlds-v1) |
-| 98 | كورس ماجنتو | 8 | [الفولدر](courses/magento/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/magento-v1) |
-| 99 | كورس ميل شيمب | 8 | [الفولدر](courses/mailchimp/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/mailchimp-v1) |
-| 100 | كورس نوشن | 8 | [الفولدر](courses/notion/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/notion-v1) |
-| 101 | كورس نوشن المتقدم | 8 | [الفولدر](courses/notion-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/notion-advanced-v1) |
-| 102 | كورس نون مصر | 8 | [الفولدر](courses/noon-egypt/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/noon-egypt-v1) |
-| 103 | كورس هاب سبوت | 8 | [الفولدر](courses/hubspot/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/hubspot-v1) |
-| 104 | كورس هوستنجر بيلدر | 8 | [الفولدر](courses/hostinger-builder/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/hostinger-builder-v1) |
-| 105 | كورس ويب فلو | 8 | [الفولدر](courses/webflow/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/webflow-v1) |
-| 106 | كورس ويبلي | 8 | [الفولدر](courses/weebly/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/weebly-v1) |
-| 107 | كورس ويلت | 8 | [الفولدر](courses/wuilt/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/wuilt-v1) |
-| 108 | كورس يوتيوب | 8 | [الفولدر](courses/youtube/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/youtube-v1) |
-| 109 | كورس-أوبن-كارت | 8 | [الفولدر](courses/opencart/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/opencart-v1) |
-| 110 | كورس-ووكومرس | 8 | [الفولدر](courses/woocommerce/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/woocommerce-v1) |
-| 111 | كورس-ويكس | 8 | [الفولدر](courses/wix/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/wix-v1) |
+| 74 | كورس زد المتقدم | 8 | [الفولدر](courses/zid-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/zid-advanced-v1) |
+| 75 | كورس سام كارت | 8 | [الفولدر](courses/samcart/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/samcart-v1) |
+| 76 | كورس سكوير أونلاين | 8 | [الفولدر](courses/square-online/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/square-online-v1) |
+| 77 | كورس سكويرسبيس | 8 | [الفولدر](courses/squarespace/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/squarespace-v1) |
+| 78 | كورس سلاك | 8 | [الفولدر](courses/slack/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/slack-v1) |
+| 79 | كورس سلة | 8 | [الفولدر](courses/salla/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/salla-v1) |
+| 80 | كورس سلة المتقدم | 8 | [الفولدر](courses/salla-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/salla-advanced-v1) |
+| 81 | كورس سيرش كونسول | 8 | [الفولدر](courses/google-search-console/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/google-search-console-v1) |
+| 82 | كورس سيركل | 8 | [الفولدر](courses/circle/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/circle-v1) |
+| 83 | كورس سيستم دوت أيو | 8 | [الفولدر](courses/systeme-io/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/systeme-io-v1) |
+| 84 | كورس سيلفي | 8 | [الفولدر](courses/sellfy/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/sellfy-v1) |
+| 85 | كورس شوب لاين | 8 | [الفولدر](courses/shopline/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopline-v1) |
+| 86 | كورس شوبيفاي | 8 | [الفولدر](courses/shopify/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopify-v1) |
+| 87 | كورس شوبيفاي المتقدم | 8 | [الفولدر](courses/shopify-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shopify-advanced-v1) |
+| 88 | كورس شيفت فور شوب | 8 | [الفولدر](courses/shift4shop/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/shift4shop-v1) |
+| 89 | كورس علي اكسبريس | 8 | [الفولدر](courses/aliexpress/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/aliexpress-v1) |
+| 90 | كورس علي بابا | 8 | [الفولدر](courses/alibaba/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/alibaba-v1) |
+| 91 | كورس فولوجن | 8 | [الفولدر](courses/folugen/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/folugen-v1) |
+| 92 | كورس كاجابي | 8 | [الفولدر](courses/kajabi/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kajabi-v1) |
+| 93 | كورس كالندلي | 8 | [الفولدر](courses/calendly/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/calendly-v1) |
+| 94 | كورس كتب الأطفال المتقدم على أمازون KDP | 8 | [الفولدر](courses/kdp-kids-books-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kdp-kids-books-advanced-v1) |
+| 95 | كورس كتب الأطفال على أمازون KDP | 8 | [الفولدر](courses/kdp-kids-books/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kdp-kids-books-v1) |
+| 96 | كورس كرترا | 8 | [الفولدر](courses/kartra/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/kartra-v1) |
+| 97 | كورس كلافيو | 8 | [الفولدر](courses/klaviyo/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/klaviyo-v1) |
+| 98 | كورس لوكر ستوديو | 8 | [الفولدر](courses/looker-studio/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/looker-studio-v1) |
+| 99 | كورس ليرن وورلدز | 8 | [الفولدر](courses/learnworlds/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/learnworlds-v1) |
+| 100 | كورس ماجنتو | 8 | [الفولدر](courses/magento/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/magento-v1) |
+| 101 | كورس ميل شيمب | 8 | [الفولدر](courses/mailchimp/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/mailchimp-v1) |
+| 102 | كورس نوشن | 8 | [الفولدر](courses/notion/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/notion-v1) |
+| 103 | كورس نوشن المتقدم | 8 | [الفولدر](courses/notion-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/notion-advanced-v1) |
+| 104 | كورس نون مصر | 8 | [الفولدر](courses/noon-egypt/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/noon-egypt-v1) |
+| 105 | كورس هاب سبوت | 8 | [الفولدر](courses/hubspot/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/hubspot-v1) |
+| 106 | كورس هوستنجر بيلدر | 8 | [الفولدر](courses/hostinger-builder/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/hostinger-builder-v1) |
+| 107 | كورس ويب فلو | 8 | [الفولدر](courses/webflow/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/webflow-v1) |
+| 108 | كورس ويبلي | 8 | [الفولدر](courses/weebly/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/weebly-v1) |
+| 109 | كورس ويلت | 8 | [الفولدر](courses/wuilt/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/wuilt-v1) |
+| 110 | كورس يوتيوب | 8 | [الفولدر](courses/youtube/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/youtube-v1) |
+| 111 | كورس-أوبن-كارت | 8 | [الفولدر](courses/opencart/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/opencart-v1) |
+| 112 | كورس-ووكومرس | 8 | [الفولدر](courses/woocommerce/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/woocommerce-v1) |
+| 113 | كورس-ويكس | 8 | [الفولدر](courses/wix/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/wix-v1) |
 
-عدد الكورسات: **111**  ·  عدد الدروس: **900**
+عدد الكورسات: **113**  ·  عدد الدروس: **916**
