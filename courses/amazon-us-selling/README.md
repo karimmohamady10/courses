@@ -1,10 +1,10 @@
-# كورس البيع على أمازون أمريكا من بلدك
+# كورس البيع على أمازون أمريكا من بلد مؤهل
 
-**Course:** Selling on Amazon US from Any Country  ·  **Lessons:** 10  ·  **المستوى:** متقدم
+**Course:** Selling on Amazon US from an Eligible Country  ·  **Lessons:** 10  ·  **المستوى:** متقدم
 
 ## عن الكورس
 
-كورس البيع على أمازون أمريكا وانت في بلدك: 10 دروس بالخطوات والرسوم الحقيقية.
+كورس البيع على أمازون أمريكا وانت في بلد مؤهل: 10 دروس بالخطوات والرسوم الحقيقية. الشروط بتختلف من سوق لسوق، ومصر مثال في الكورس.
 
 هتتعلم:
 1. النموذج والفرق بين FBA وFBM
@@ -22,13 +22,17 @@
 
 مهم: التسجيل بيحتاج كارت ائتمان دولي بيتخصم منه أمازون رسوم شهرية، ومفيش حاجة اسمها تسجيل من غير كارت. الدرس التالت بيشرح البدائل العملية للدفع والتحصيل.
 
+مهم في الخطط: صفحة الأسعار العامة بتعرض Individual بـ0.99$ للقطعة وProfessional بـ39.99$ شهريًا، لكن دليل أمازون الرسمي للبيع من بره أمريكا بيوجّه البائع من مصر وبلاد تانية لحساب أمريكا الشمالية والبرازيل الموحد على خطة Professional. الكورس بيفصل بين المسارين ومش بيفترض إن Individual متاح للتسجيل من مصر.
+
+مهم في التحصيل: مفيش مزود استلام مضمون لمصر. Payoneer وWise محتاجين تحقق بنفسك في حسابك قبل ما تعتمد عليهم، والدرس التالت بيشرح ده بالمراجع الرسمية.
+
 ## الدروس
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | النموذج: تبيع في أمريكا وانت في بلدك | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-01-slides.pdf) · [نص الدرس](lessons/01-النموذج-تبيع-في-أمريكا-وانت-في-بلدك.md) |
+| 1 | النموذج: تبيع في أمريكا وانت في بلد مؤهل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-01-slides.pdf) · [نص الدرس](lessons/01-النموذج-تبيع-في-أمريكا-وانت-في-بلد-مؤهل.md) |
 | 2 | المستندات والتسجيل من مصر | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المستندات-والتسجيل-من-مصر.md) |
-| 3 | الكارت الدولي والبنك والتحصيل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الكارت-الدولي-والبنك-والتحصيل.md) |
+| 3 | الكارت الدولي والتحصيل: الواقع من مصر | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الكارت-الدولي-والتحصيل-الواقع-من-مصر.md) |
 | 4 | خطط البيع والرسوم الثابتة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-04-slides.pdf) · [نص الدرس](lessons/04-خطط-البيع-والرسوم-الثابتة.md) |
 | 5 | رسوم الإحالة حسب الفئة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-05-slides.pdf) · [نص الدرس](lessons/05-رسوم-الإحالة-حسب-الفئة.md) |
 | 6 | رسوم FBA والتخزين | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-06-slides.pdf) · [نص الدرس](lessons/06-رسوم-FBA-والتخزين.md) |

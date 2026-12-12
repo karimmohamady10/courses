@@ -21,7 +21,7 @@
 | 15 | كورس إيرتيبل المتقدم | 8 | [الفولدر](courses/airtable-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/airtable-advanced-v1) |
 | 16 | كورس ارامكس | 8 | [الفولدر](courses/aramex/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/aramex-v1) |
 | 17 | كورس الإنجليزي من الصفر للمتقدم | 16 | [الفولدر](courses/english-from-zero/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/english-from-zero-v1) |
-| 18 | كورس البيع على أمازون أمريكا من بلدك | 10 | [الفولدر](courses/amazon-us-selling/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/amazon-us-selling-v1) |
+| 18 | كورس البيع على أمازون أمريكا من بلد مؤهل | 10 | [الفولدر](courses/amazon-us-selling/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/amazon-us-selling-v1) |
 | 19 | كورس التجارة الإلكترونية - المرحلة الأولى (أساسيات) | 8 | [الفولدر](courses/ecommerce-basics/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-basics-v1) |
 | 20 | كورس الميديا باينج التأسيسي - 8 دروس | 8 | [الفولدر](courses/media-buying-foundations/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/media-buying-foundations-v1) |
 | 21 | كورس الميديا باينج المتقدم - 8 دروس | 8 | [الفولدر](courses/media-buying-advanced/README.md) · [تحميل الفيديوهات](https://github.com/karimmohamady10/courses/releases/tag/media-buying-advanced-v1) |
