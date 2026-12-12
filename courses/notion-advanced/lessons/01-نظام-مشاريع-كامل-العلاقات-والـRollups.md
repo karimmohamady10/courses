@@ -3,6 +3,7 @@
 **الكورس:** كورس نوشن المتقدم  ·  **الدرس:** 1 من 8
 
 - 📑 **شرائح الدرس (PDF):** https://github.com/karimmohamady10/courses/releases/download/notion-advanced-v1/notion-advanced-lesson-01-slides.pdf
+- 🎬 **فيديو الدرس:** https://github.com/karimmohamady10/courses/releases/download/notion-advanced-v1/notion-advanced-lesson-01.mp4
 
 ## نص الشرح
 
