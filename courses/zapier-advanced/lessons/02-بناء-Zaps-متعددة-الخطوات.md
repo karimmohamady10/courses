@@ -3,6 +3,7 @@
 **الكورس:** كورس زابير المتقدم  ·  **الدرس:** 2 من 8
 
 - 📑 **شرائح الدرس (PDF):** https://github.com/karimmohamady10/courses/releases/download/zapier-advanced-v1/zapier-advanced-lesson-02-slides.pdf
+- 🎬 **فيديو الدرس:** https://github.com/karimmohamady10/courses/releases/download/zapier-advanced-v1/zapier-advanced-lesson-02.mp4
 
 ## نص الشرح
 

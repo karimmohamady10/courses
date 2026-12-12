@@ -3,6 +3,7 @@
 **الكورس:** كورس البيع على أمازون أمريكا من بلد مؤهل  ·  **الدرس:** 6 من 10
 
 - 📑 **شرائح الدرس (PDF):** https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-06-slides.pdf
+- 🎬 **فيديو الدرس:** https://github.com/karimmohamady10/courses/releases/download/amazon-us-selling-v1/amazon-us-selling-lesson-06.mp4
 
 ## نص الشرح
 
