@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | تصميم تجربة التعلم | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-تصميم-تجربة-التعلم.md) |
-| 2 | بناء المنهج والدروس | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-بناء-المنهج-والدروس.md) |
-| 3 | التسعير والباقات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التسعير-والباقات.md) |
-| 4 | صفحات البيع والتحويل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-صفحات-البيع-والتحويل.md) |
-| 5 | البريد والأتمتة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-البريد-والأتمتة.md) |
-| 6 | الشركاء والعمولات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشركاء-والعمولات.md) |
-| 7 | التقارير ومعدل الإكمال | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التقارير-ومعدل-الإكمال.md) |
-| 8 | التوسع والتشغيل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والتشغيل.md) |
+| 1 | تصميم تجربة التعلم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-تصميم-تجربة-التعلم.md) |
+| 2 | بناء المنهج والدروس | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-بناء-المنهج-والدروس.md) |
+| 3 | التسعير والباقات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التسعير-والباقات.md) |
+| 4 | صفحات البيع والتحويل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-صفحات-البيع-والتحويل.md) |
+| 5 | البريد والأتمتة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-البريد-والأتمتة.md) |
+| 6 | الشركاء والعمولات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشركاء-والعمولات.md) |
+| 7 | التقارير ومعدل الإكمال | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التقارير-ومعدل-الإكمال.md) |
+| 8 | التوسع والتشغيل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/teachable-advanced-v1/teachable-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والتشغيل.md) |
 
 ## الملفات
 

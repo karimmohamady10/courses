@@ -3,6 +3,7 @@
 **الكورس:** كورس الإنجليزي من الصفر للمتقدم  ·  **الدرس:** 5 من 16
 
 - 📑 **شرائح الدرس (PDF):** https://github.com/karimmohamady10/courses/releases/download/english-from-zero-v1/english-from-zero-lesson-05-slides.pdf
+- 🎬 **فيديو الدرس:** https://github.com/karimmohamady10/courses/releases/download/english-from-zero-v1/english-from-zero-lesson-05.mp4
 
 ## نص الشرح
 

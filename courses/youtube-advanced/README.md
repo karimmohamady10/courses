@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | استراتيجية القناة والجمهور | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-استراتيجية-القناة-والجمهور.md) |
-| 2 | العناوين والثامبنيل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-العناوين-والثامبنيل.md) |
-| 3 | الاحتفاظ بالمشاهد | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الاحتفاظ-بالمشاهد.md) |
-| 4 | البحث والاقتراح | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-البحث-والاقتراح.md) |
-| 5 | الشورتس مع الفيديوهات الطويلة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشورتس-مع-الفيديوهات-الطويلة.md) |
-| 6 | جدول النشر والتحليلات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-جدول-النشر-والتحليلات.md) |
-| 7 | تحقيق الدخل والرعايات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-تحقيق-الدخل-والرعايات.md) |
-| 8 | التوسع والفريق | [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والفريق.md) |
+| 1 | استراتيجية القناة والجمهور | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-استراتيجية-القناة-والجمهور.md) |
+| 2 | العناوين والثامبنيل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-العناوين-والثامبنيل.md) |
+| 3 | الاحتفاظ بالمشاهد | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الاحتفاظ-بالمشاهد.md) |
+| 4 | البحث والاقتراح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-البحث-والاقتراح.md) |
+| 5 | الشورتس مع الفيديوهات الطويلة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشورتس-مع-الفيديوهات-الطويلة.md) |
+| 6 | جدول النشر والتحليلات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-جدول-النشر-والتحليلات.md) |
+| 7 | تحقيق الدخل والرعايات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-تحقيق-الدخل-والرعايات.md) |
+| 8 | التوسع والفريق | [فيديو](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/youtube-advanced-v1/youtube-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والفريق.md) |
 
 ## الملفات
 

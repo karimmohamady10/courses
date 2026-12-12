@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | اختيار المنتجات والموردين | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-اختيار-المنتجات-والموردين.md) |
-| 2 | التصميم اللي بيتبيع | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-التصميم-اللي-بيتبيع.md) |
-| 3 | التسعير والهامش | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التسعير-والهامش.md) |
-| 4 | الربط بالمتجر والطلبات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الربط-بالمتجر-والطلبات.md) |
-| 5 | جودة الطباعة والتغليف | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-جودة-الطباعة-والتغليف.md) |
-| 6 | الشحن والمرتجعات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-والمرتجعات.md) |
-| 7 | التسويق لمنتجات POD | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-لمنتجات-POD.md) |
-| 8 | التوسع والعلامة التجارية | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والعلامة-التجارية.md) |
+| 1 | اختيار المنتجات والموردين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-اختيار-المنتجات-والموردين.md) |
+| 2 | التصميم اللي بيتبيع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-التصميم-اللي-بيتبيع.md) |
+| 3 | التسعير والهامش | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التسعير-والهامش.md) |
+| 4 | الربط بالمتجر والطلبات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الربط-بالمتجر-والطلبات.md) |
+| 5 | جودة الطباعة والتغليف | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-جودة-الطباعة-والتغليف.md) |
+| 6 | الشحن والمرتجعات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-والمرتجعات.md) |
+| 7 | التسويق لمنتجات POD | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-لمنتجات-POD.md) |
+| 8 | التوسع والعلامة التجارية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-advanced-v1/printify-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والعلامة-التجارية.md) |
 
 ## الملفات
 
