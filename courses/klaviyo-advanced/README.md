@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | الإعداد والربط بالمتجر | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-الإعداد-والربط-بالمتجر.md) |
-| 2 | الأحداث والخصائص والبيانات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الأحداث-والخصائص-والبيانات.md) |
-| 3 | التقسيمات الذكية | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التقسيمات-الذكية.md) |
-| 4 | تدفق الترحيب والسلة المتروكة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-تدفق-الترحيب-والسلة-المتروكة.md) |
-| 5 | تدفق ما بعد الشراء | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-تدفق-ما-بعد-الشراء.md) |
-| 6 | الرسائل القصيرة مع البريد | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الرسائل-القصيرة-مع-البريد.md) |
-| 7 | القياس والإيراد لكل تدفق | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-القياس-والإيراد-لكل-تدفق.md) |
-| 8 | التوسع والاحتراف | [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والاحتراف.md) |
+| 1 | الإعداد والربط بالمتجر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-الإعداد-والربط-بالمتجر.md) |
+| 2 | الأحداث والخصائص والبيانات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الأحداث-والخصائص-والبيانات.md) |
+| 3 | التقسيمات الذكية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التقسيمات-الذكية.md) |
+| 4 | تدفق الترحيب والسلة المتروكة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-تدفق-الترحيب-والسلة-المتروكة.md) |
+| 5 | تدفق ما بعد الشراء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-تدفق-ما-بعد-الشراء.md) |
+| 6 | الرسائل القصيرة مع البريد | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الرسائل-القصيرة-مع-البريد.md) |
+| 7 | القياس والإيراد لكل تدفق | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-القياس-والإيراد-لكل-تدفق.md) |
+| 8 | التوسع والاحتراف | [فيديو](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/klaviyo-advanced-v1/klaviyo-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والاحتراف.md) |
 
 ## الملفات
 

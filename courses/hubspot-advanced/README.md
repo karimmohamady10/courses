@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | إعداد الكائنات والخصائص | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-إعداد-الكائنات-والخصائص.md) |
-| 2 | خط أنابيب المبيعات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-خط-أنابيب-المبيعات.md) |
-| 3 | النماذج والـLead Scoring | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-النماذج-والـLead-Scoring.md) |
-| 4 | التسويق بالبريد والمسارات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-التسويق-بالبريد-والمسارات.md) |
-| 5 | الأتمتة وسير العمل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الأتمتة-وسير-العمل.md) |
-| 6 | التقارير ولوحات المبيعات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التقارير-ولوحات-المبيعات.md) |
-| 7 | التكاملات والتشغيل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التكاملات-والتشغيل.md) |
-| 8 | التوسع وحوكمة البيانات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-وحوكمة-البيانات.md) |
+| 1 | إعداد الكائنات والخصائص | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-إعداد-الكائنات-والخصائص.md) |
+| 2 | خط أنابيب المبيعات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-خط-أنابيب-المبيعات.md) |
+| 3 | النماذج والـLead Scoring | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-النماذج-والـLead-Scoring.md) |
+| 4 | التسويق بالبريد والمسارات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-التسويق-بالبريد-والمسارات.md) |
+| 5 | الأتمتة وسير العمل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الأتمتة-وسير-العمل.md) |
+| 6 | التقارير ولوحات المبيعات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التقارير-ولوحات-المبيعات.md) |
+| 7 | التكاملات والتشغيل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التكاملات-والتشغيل.md) |
+| 8 | التوسع وحوكمة البيانات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-advanced-v1/hubspot-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-وحوكمة-البيانات.md) |
 
 ## الملفات
 
