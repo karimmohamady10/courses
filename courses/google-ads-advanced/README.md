@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | هيكل الحساب الصح | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-هيكل-الحساب-الصح.md) |
-| 2 | الكلمات المفتاحية والمطابقة والاستبعاد | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الكلمات-المفتاحية-والمطابقة-والاستبعاد.md) |
-| 3 | الإعلانات والأصول | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الإعلانات-والأصول.md) |
-| 4 | الاستهداف والجمهور | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الاستهداف-والجمهور.md) |
-| 5 | الميزانية والمزايدة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الميزانية-والمزايدة.md) |
-| 6 | التتبع والتحويلات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التتبع-والتحويلات.md) |
-| 7 | تشخيص الحملات الضعيفة | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-تشخيص-الحملات-الضعيفة.md) |
-| 8 | التوسع وقياس النتائج | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-وقياس-النتائج.md) |
+| 1 | هيكل الحساب الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-هيكل-الحساب-الصح.md) |
+| 2 | الكلمات المفتاحية والمطابقة والاستبعاد | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الكلمات-المفتاحية-والمطابقة-والاستبعاد.md) |
+| 3 | الإعلانات والأصول | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الإعلانات-والأصول.md) |
+| 4 | الاستهداف والجمهور | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الاستهداف-والجمهور.md) |
+| 5 | الميزانية والمزايدة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الميزانية-والمزايدة.md) |
+| 6 | التتبع والتحويلات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التتبع-والتحويلات.md) |
+| 7 | تشخيص الحملات الضعيفة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-تشخيص-الحملات-الضعيفة.md) |
+| 8 | التوسع وقياس النتائج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-ads-advanced-v1/google-ads-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-وقياس-النتائج.md) |
 
 ## الملفات
 

@@ -24,14 +24,14 @@
 
 | # | الدرس | الملفات |
 |---|-------|---------|
-| 1 | خطة النمو والأرقام | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-خطة-النمو-والأرقام.md) |
-| 2 | تصميم متجر متقدم وتجربة الموبايل | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-تصميم-متجر-متقدم-وتجربة-الموبايل.md) |
-| 3 | الدفع والشحن والمناطق والضرائب | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الدفع-والشحن-والمناطق-والضرائب.md) |
-| 4 | تحسين التحويل وصفحة المنتج | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-تحسين-التحويل-وصفحة-المنتج.md) |
-| 5 | التطبيقات واختيار المفيد | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-التطبيقات-واختيار-المفيد.md) |
-| 6 | التسويق والعروض والكوبونات | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التسويق-والعروض-والكوبونات.md) |
-| 7 | التحليلات والتتبع | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التحليلات-والتتبع.md) |
-| 8 | التوسع والتشغيل والفريق | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والتشغيل-والفريق.md) |
+| 1 | خطة النمو والأرقام | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-خطة-النمو-والأرقام.md) |
+| 2 | تصميم متجر متقدم وتجربة الموبايل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-تصميم-متجر-متقدم-وتجربة-الموبايل.md) |
+| 3 | الدفع والشحن والمناطق والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الدفع-والشحن-والمناطق-والضرائب.md) |
+| 4 | تحسين التحويل وصفحة المنتج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-تحسين-التحويل-وصفحة-المنتج.md) |
+| 5 | التطبيقات واختيار المفيد | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-التطبيقات-واختيار-المفيد.md) |
+| 6 | التسويق والعروض والكوبونات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التسويق-والعروض-والكوبونات.md) |
+| 7 | التحليلات والتتبع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التحليلات-والتتبع.md) |
+| 8 | التوسع والتشغيل والفريق | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-advanced-v1/salla-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التوسع-والتشغيل-والفريق.md) |
 
 ## الملفات
 
