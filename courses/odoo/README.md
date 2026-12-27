@@ -1,66 +1,74 @@
-# كورس أودو
+# Odoo من الصفر
 
-**Course:** Odoo  ·  **Lessons:** 8
+> من الباقة لأول مبيعة — 8 دروس لبناء متجر على Odoo
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1DZLf9zxeLM0KjMXQGvqwAI6yh-HqpS3l)
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 10–14 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس أودو الكامل: اعمل متجرك على Odoo من الصفر لمنظومة أعمال متكاملة
+- صاحب مشروع عايز متجر ونظام إدارة في مكان واحد
+- تاجر بيكبر وعايز مخزون ومحاسبة مع المتجر
+- شركة صغيرة عايزة أدوار وصلاحيات لفريق
+- فريلانسر بيبني أنظمة بيع للعملاء
 
-== وصف الكورس التسويقي ==
-عايز متجر يكبر معاك لمنظومة أعمال كاملة من غير ما تغير المنصة؟ كورس أودو بياخدك من فهم الباقات والتكلفة الحقيقية لحد متجر شغال بمنتجات ودفع وشحن وطلبات وتسويق مدمج، ومنها لمنظومة فيها مخزون ومحاسبة وكاشير، بأسلوب عملي مصري خطوة بخطوة.
+## هتطلع منه بإيه
 
-أودو منظومة بلجيكية بدأت سنة ألفين وخمسة، وبيشتغل عليها أكتر من تمانية وعشرين مليون مستخدم حول العالم. مفتوحة المصدر وليها نسخة كوميونيتي مجانية بالكامل، وواجهتها متاحة بالعربي بشكل رسمي، وأحدث إصدار ليها أودو عشرين المعلن في سبتمبر ألفين وستة وعشرين. التسعير بالمستخدم مش بالمبيعات: خطة وان آب فري بصفر دولار للأبد، وستاندارد بواحد وتلاتين دولار وعشرة سنت للمستخدم شهريا بالسنوي، وكاستوم بواحد وستين دولار، وكل الباقات المدفوعة بتشمل كل التطبيقات بلا رسوم معاملات. الكورس بيفك كل باقة وبيقولك بصراحة أنهي واحدة تناسب مرحلتك.
+1. تفهم باقات Odoo وتحسب التكلفة السنوية
+2. تجهز القاعدة وتفعّل تطبيق المتجر
+3. تبني صفحات ورئيسية بتقود للشراء
+4. تفعّل الدفع والشحن والضرائب
+5. تدير الطلبات والمخزون والمستودعات
+6. تقرا تقارير المحاسبة وتستخدم CRM
+7. تضبط الأتمتة والصلاحيات والمستخدمين
+8. تخطط التوسع وتأمن البيانات وتنفّذ خطة 30 يوم
 
-== إيه اللي هتتعلمه في الكورس ==
-الدرس 1: ليه أودو والبداية الصح، المنظومة المفتوحة ولمن هي أصلا، وخطة البداية المجانية.
-الدرس 2: الباقات والأسعار والتكلفة الحقيقية، وان آب فري وستاندارد وكاستوم ولايت يوزر والحروف الصغيرة.
-الدرس 3: إنشاء المتجر وبناؤه بالذكاء الاصطناعي، من التسجيل لمتجر لايف ببلوكات السحب والإفلات.
-الدرس 4: المنتجات والمخزون، متغيرات المنتج والمخزون اللحظي وقوائم الأسعار والمنتجات الرقمية.
-الدرس 5: طرق الدفع والشحن، البوابات والدفع اليدوي والشحن بالمناطق والاستلام من الفرع.
-الدرس 6: الطلبات والعملاء والتقارير، دورة الطلب المترابطة والسلات المتروكة وبوابة العميل.
-الدرس 7: التسويق والتوسع، إيميل وإس إم إس وواتساب وأتمتة وترقية مبيعات وولاء وسيو.
-الدرس 8: من متجر لمنظومة متكاملة والنمو، المخزون والمحاسبة ونقاط البيع وخطة التسعين يوم.
+## محتويات الحزمة
 
-== مميزات الكورس ==
-شرح عملي مصري بسيط، من غير مصطلحات معقدة.
-فيديوهات قصيرة مركزة، كل درس مقسم لأجزاء سهلة المتابعة.
-ملفات مرفقة مع كل درس: صور اللوحات التعليمية، وملف PDF، وملف تعديل مفتوح المصدر، ونص الشرح كامل، وملف نشر جاهز لليوتيوب.
-معلومات محققة من المصادر الرسمية لأودو بتاريخ 24 نوفمبر 2026، بما فيها أسعار الباقات الحقيقية شهريا وسنويا.
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/odoo-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-== لمن الكورس ده ==
-صاحب مشروع نامي عايز متجر ومخزون ومحاسبة مترابطين في نظام واحد.
-فريق تقني عايز يستضيف ويخصص منظومة مفتوحة المصدر من غير رسوم ترخيص.
-تاجر زهقان من تعدد الأدوات وعايز كل حاجة في مكان واحد على نفس البيانات.
-أي حد بيقارن بين منصات المتاجر وعايز يفهم أودو بعمق، بمميزاتها وتكلفتها الحقيقية.
+## خريطة الكورس
 
-ملاحظة مهمة: أودو منصة قوية بس أعقد من المنصات الجاهزة. البداية المجانية سهلة، لكن التخصيص الكبير محتاج خبرة تقنية أو شريك تنفيذ، والكورس بيوضح الحدود دي بصراحة عشان تقرر بعين مفتوحة.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Odoo: الباقات والنسخ وإزاي تختار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-01-slides.pdf) | [نص](lessons/01-Odoo-الباقات-والنسخ-وإزاي-تختار.md) |
+| 2 | إعداد قاعدة البيانات وتطبيق المتجر والمنتجات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-02-slides.pdf) | [نص](lessons/02-إعداد-قاعدة-البيانات-وتطبيق-المتجر-والمنتجات.md) |
+| 3 | التصميم والقالب والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-03-slides.pdf) | [نص](lessons/03-التصميم-والقالب-والصفحة-الرئيسية.md) |
+| 4 | الدفع والشحن والضرائب في Odoo | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-04-slides.pdf) | [نص](lessons/04-الدفع-والشحن-والضرائب-في-Odoo.md) |
+| 5 | الطلبات والمخزون والمستودعات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-05-slides.pdf) | [نص](lessons/05-الطلبات-والمخزون-والمستودعات.md) |
+| 6 | المحاسبة والتقارير والـCRM | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-06-slides.pdf) | [نص](lessons/06-المحاسبة-والتقارير-والـCRM.md) |
+| 7 | الأتمتة والصلاحيات والمستخدمين | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-07-slides.pdf) | [نص](lessons/07-الأتمتة-والصلاحيات-والمستخدمين.md) |
+| 8 | التوسع والنسخ الاحتياطي وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v2/odoo-lesson-08-slides.pdf) | [نص](lessons/08-التوسع-والنسخ-الاحتياطي-وخطة-30-يوم.md) |
 
-المصادر الرسمية:
-https://www.odoo.com/
-https://www.odoo.com/pricing
-https://www.odoo.com/app/ecommerce
-https://www.odoo.com/blog/odoo-news-5/meet-odoo-20-2439
-https://github.com/odoo/odoo
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه أودو والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-أودو-والبداية-الصح.md) |
-| 2 | الباقات والأسعار والتكلفة الحقيقية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الباقات-والأسعار-والتكلفة-الحقيقية.md) |
-| 3 | إنشاء المتجر وبناؤه بالذكاء الاصطناعي | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إنشاء-المتجر-وبناؤه-بالذكاء-الاصطناعي.md) |
-| 4 | المنتجات والمخزون | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المنتجات-والمخزون.md) |
-| 5 | طرق الدفع والشحن | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-05-slides.pdf) · [نص الدرس](lessons/05-طرق-الدفع-والشحن.md) |
-| 6 | الطلبات والعملاء والتقارير | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الطلبات-والعملاء-والتقارير.md) |
-| 7 | التسويق والتوسع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-والتوسع.md) |
-| 8 | من متجر لمنظومة متكاملة والنمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/odoo-v1/odoo-lesson-08-slides.pdf) · [نص الدرس](lessons/08-من-متجر-لمنظومة-متكاملة-والنمو.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/odoo-v1)**
+ابنِ متجر Odoo جاهز للبيع في ورك بوك: جدول تكلفة سنة وقرار باقة، قاعدة مضبوطة وتطبيق متجر و3 منتجات، 4 صفحات ورئيسية بثلاث أسئلة واختبار موبايل، بوابة دفع وشحن وضريبة وطلب تجريبي بفاتورة صحيحة، مراحل طلب وحد أدنى وحدود مستودعات، تقرير هامش بقرار وفرصة CRM، أتمتة مختبَرة و4 أدوار، ونسخة متجرّبة وخطة 30 يوم. معيار النجاح: نظام بيفتح وبيبيع وبيطلع فاتورة صح بدون مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- Odoo — Pricing — https://www.odoo.com/pricing
+- Odoo — eCommerce app — https://www.odoo.com/app/ecommerce
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
