@@ -1,70 +1,75 @@
-# كورس سلة
+# سلة من الصفر
 
-**Course:** Salla  ·  **Lessons:** 8
+> من فتح المتجر لأول مبيعة في السوق السعودي — 8 دروس عملية
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1XMT9QXVp_6b9d_td-ZMXSYLZsBuVPPls)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-وصف كورس سلة الكامل
-==================
+- صاحب منتج عايز يبدأ يبيع أونلاين في السعودية
+- صاحب متجر سلة موجود ومبيعاته قليلة
+- فريلانسر بيبني متاجر سلة للعملاء
+- تاجر بييجي من منصة تانية وبيبدأ من جديد
 
-العنوان:
-كورس سلة من الصفر للاحتراف: ابني متجرك على أشهر منصة متاجر عربية
+## هتطلع منه بإيه
 
-الوصف القصير:
-كورس عملي كامل بالعربي ياخدك من إنشاء حسابك على سلة لحد التسويق والسيو، في تمن دروس مركزة: الباقات، المنتجات، التصميم، طرق الدفع، الشحن، التطبيقات، الطلبات والعملاء، والتسويق.
+1. تختار الباقة وتحسب التكلفة الكاملة
+2. تجهّز الحساب والتحقق والتواصل
+3. تبني صفحات منتجات بتحول
+4. تختار قالب وتبني صفحة رئيسية واضحة
+5. تجهّز الدفع (مدى وآبل باي) والشحن
+6. تدير الطلبات والمخزون والإرجاع
+7. تستخدم الخصومات والتسويق واستعادة السلة
+8. تقرا التقارير وتضبط الصلاحيات وتخطط 30 يوم
 
-الوصف الطويل:
-سلة هي أشهر منصة متاجر إلكترونية في العالم العربي، ومنصة مصممة من الأول للتاجر العربي: واجهة عربية بالكامل، دعم فني عربي، وتكامل جاهز مع بوابات الدفع وشركات الشحن في المنطقة.
-في الكورس ده هتتعلم إزاي تفتح متجرك على سلة من الصفر، تبدأ بالباقة المجانية من غير ما تدفع مليم، تضيف منتجاتك بطريقة تبيع، تصمم متجرك ليكون شكله براند محترم، تفعل طرق الدفع المناسبة لجمهورك من مدى لأبل باي للدفع عند الاستلام وتمارا وتابي، تظبط الشحن بأقل التكاليف عن طريق بوليصات سلة المخفضة، تختار التطبيقات اللي بتبيع عنك حتى وانت نايم، تدير طلباتك وعملاءك من غير فوضى، وفي الآخر تسوق متجرك وتظبطه لمحركات البحث عشان يجيلك عملاء بأقل تكلفة ممكنة.
-كل درس فيه خطة عملية لليوم، وأمثلة حقيقية، وأخطاء شائعة وإزاي تتجنبها.
+## محتويات الحزمة
 
-هتتعلم إيه بالظبط:
-- ليه سلة أنسب منصة للتاجر العربي، وإزاي تختار الباقة الصح من أول يوم
-- إضافة المنتجات بأنواعها وتنظيم التصنيفات بطريقة تبيع
-- اختيار وتخصيص الثيم المناسب لنشاطك من غير مصمم
-- تفعيل بوابات الدفع: مدى والبطاقات وأبل باي والدفع عند الاستلام وتمارا وتابي
-- ضبط الشحن: بوليصات سلة، شركات الشحن، واستراتيجيات التسعير
-- اختيار التطبيقات اللي بتحل مشاكل حقيقية من غير ما تبطئ متجرك
-- إدارة الطلبات والعملاء وبناء قاعدة عملاء بترجع تشتري
-- التسويق والسيو: الكلمات المفتاحية، صفحة المنتج المثالية، وخطة أول 90 يوم
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/salla-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-الكورس ده لمين:
-- أي حد عايز يبدأ تجارة إلكترونية من الصفر من غير خبرة تقنية
-- التاجر اللي عنده محل فعلي وعايز يبيع أونلاين
-- صاحب المنتجات اليدوية أو الرقمية اللي عايز منصة عربية سهلة
-- اللي عنده متجر على سلة بس حاسس إنه مش مستغل إمكانياتها
+## خريطة الكورس
 
-محتوى الدروس:
-1. ليه سلة وإنشاء المتجر: الباقات الأربع، الباقة المجانية، خطوات التسجيل، الدومين والأوراق
-2. المنتجات والتصنيفات: أنواع المنتجات، الإضافة الصح، الصور، الاستيراد الجماعي
-3. التصميم والثيمات: اختيار الثيم، التخصيص، البانر الرئيسي، الهوية البصرية
-4. طرق الدفع: مدى، البطاقات، أبل باي، الدفع عند الاستلام، تمارا وتابي
-5. الشحن: بوليصات سلة المخفضة، شركات الشحن، استراتيجيات التسعير، التغليف
-6. التطبيقات: استرجاع السلات، برامج الولاء، الشات وواتساب، المحاسبة والأتمتة
-7. الطلبات والعملاء: دورة الطلب، تأكيد الطلبات، المرتجعات، برامج الولاء والتقييمات
-8. التسويق والسيو: الكلمات المفتاحية، المدونة، الكوبونات، السوشيال، خطة 90 يوم
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | سلة إيه ومتى تختارها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-01-slides.pdf) | [نص](lessons/01-سلة-إيه-ومتى-تختارها.md) |
+| 2 | إعداد المتجر والمنتجات والشحن | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-02-slides.pdf) | [نص](lessons/02-إعداد-المتجر-والمنتجات-والشحن.md) |
+| 3 | تصميم المتجر والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-03-slides.pdf) | [نص](lessons/03-تصميم-المتجر-والصفحة-الرئيسية.md) |
+| 4 | الدفع والشحن في السوق المحلي | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-04-slides.pdf) | [نص](lessons/04-الدفع-والشحن-في-السوق-المحلي.md) |
+| 5 | الطلبات والمخزون والتطبيقات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-05-slides.pdf) | [نص](lessons/05-الطلبات-والمخزون-والتطبيقات.md) |
+| 6 | التسويق: العروض والكوبونات والسلات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-06-slides.pdf) | [نص](lessons/06-التسويق-العروض-والكوبونات-والسلات.md) |
+| 7 | تقارير سلة: أرقام تقود قرار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-07-slides.pdf) | [نص](lessons/07-تقارير-سلة-أرقام-تقود-قرار.md) |
+| 8 | التوسع وصلاحيات الفريق وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v2/salla-lesson-08-slides.pdf) | [نص](lessons/08-التوسع-وصلاحيات-الفريق-وخطة-30-يوم.md) |
 
-كل درس مرفق معاه: فيديو شرح كامل، ملف PDF باللوحات، ملف مضغوط بالصور وملفات التعديل، ملف المصادر الرسمية، وملف نشر جاهز لليوتيوب.
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه سلة وإنشاء المتجر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-سلة-وإنشاء-المتجر.md) |
-| 2 | المنتجات والتصنيفات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المنتجات-والتصنيفات.md) |
-| 3 | التصميم والثيمات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التصميم-والثيمات.md) |
-| 4 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-04-slides.pdf) · [نص الدرس](lessons/04-طرق-الدفع.md) |
-| 5 | الشحن | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشحن.md) |
-| 6 | التطبيقات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التطبيقات.md) |
-| 7 | الطلبات والعملاء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء.md) |
-| 8 | التسويق والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/salla-v1/salla-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والسيو.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/salla-v1)**
+ابنِ متجر سلة جاهز للبيع في ورك بوك: مقارنة باقات وتكلفة كاملة، حساب موثق وسياسات تواصل، 3 منتجات بوصف بفايدة و3 أقسام و4 صفحات ثقة، قالب ورسم رئيسية وقياس سرعة، مدى وآبل باي ومناطق شحن وسياسة إرجاع وشراء تجريبي، دورة تنفيذ ونقطة إعادة طلب ونسبة إرجاع، عرض حزمة وقائمة عملاء و3 رسائل سلة، 4 مؤشرات وقرار، صلاحيات وخطة 30 يوم. معيار النجاح: متجر سعودي يفتح ويبيع من غير مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- Salla — مركز المساعدة — https://help.salla.sa/
+- Salla — الباقات والأسعار — https://salla.com/pricing
+- Salla — شروط الاستخدام — https://salla.com/terms
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
