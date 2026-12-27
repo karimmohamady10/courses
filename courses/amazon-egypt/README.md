@@ -1,44 +1,74 @@
-# كورس أمازون مصر
+# البيع على أمازون مصر من الصفر
 
-**Course:** Amazon Egypt  ·  **Lessons:** 8
+> من اختيار المنتج لأول مبيعة — 8 دروس للبيع على أمازون مصر
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1eL3tdzgQqgsR_OagGQwjJhG8MzHSkjjU)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 10–14 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس أمازون مصر الكامل: 8 دروس للبيع على أمازون مصر
+- صاحب منتج عايز يبيع على أمازون مصر
+- مبتدئ عايز يفهم الرسوم قبل الشراء
+- تاجر عنده بضاعة وعايز قناة بيع تانية
+- فريلانسر بيدير حسابات بائعين
 
-هتتعلم:
-1. ليه أمازون مصر ولمين؟
-2. التسجيل والمتطلبات
-3. الرسوم والتكلفة
-4. إنشاء الليستنج
-5. طرق التنفيذ
-6. الدفع ومؤشرات الأداء
-7. التسويق والنمو
-8. خطة تلاتين يوم
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي sell.amazon.eg بتاريخ 25 نوفمبر 2026. الأرقام بتتغير، وراجع الموقع الرسمي.
+1. تفهم رسوم أمازون وتحسب صافي الطلب
+2. تختار منتج بطلب ومنافسة معقولة
+3. تبني ليستنج بعنوان وصور وكلمات
+4. تختار طريقة الشحن وتسعّر بهامش
+5. تخطط المخزون والتوريد والمرتجعات
+6. تشغّل إعلانات محسوبة وتقيسها
+7. تحمي صحة الحساب والتقييمات
+8. تخطط للتوسع وتنفّذ خطة 30 يوم
 
-#أمازون_مصر #amazon_egypt #بيع_اونلاين #تجارة_إلكترونية #شغل_اونلاين
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/amazon-egypt-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه أمازون مصر ولمين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-أمازون-مصر-ولمين.md) |
-| 2 | التسجيل والمتطلبات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-02-slides.pdf) · [نص الدرس](lessons/02-التسجيل-والمتطلبات.md) |
-| 3 | الرسوم والتكلفة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الرسوم-والتكلفة.md) |
-| 4 | إنشاء الليستنج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-04-slides.pdf) · [نص الدرس](lessons/04-إنشاء-الليستنج.md) |
-| 5 | طرق التنفيذ | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-05-slides.pdf) · [نص الدرس](lessons/05-طرق-التنفيذ.md) |
-| 6 | الدفع والأداء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الدفع-والأداء.md) |
-| 7 | التسويق والنمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-والنمو.md) |
-| 8 | خطة 30 يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v1/amazon-egypt-lesson-08-slides.pdf) · [نص الدرس](lessons/08-خطة-30-يوم.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | البيع على أمازون مصر: الرسوم وأنواع الحساب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-01-slides.pdf) | [نص](lessons/01-البيع-على-أمازون-مصر-الرسوم-وأنواع-الحساب.md) |
+| 2 | اختيار المنتج والمنافسة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-02-slides.pdf) | [نص](lessons/02-اختيار-المنتج-والمنافسة.md) |
+| 3 | الليستنج: العنوان والصور والكلمات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-03-slides.pdf) | [نص](lessons/03-الليستنج-العنوان-والصور-والكلمات.md) |
+| 4 | التسعير وطرق الشحن الثلاثة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-04-slides.pdf) | [نص](lessons/04-التسعير-وطرق-الشحن-الثلاثة.md) |
+| 5 | المخزون والتوريد والمرتجعات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-05-slides.pdf) | [نص](lessons/05-المخزون-والتوريد-والمرتجعات.md) |
+| 6 | الإعلانات والترويج على أمازون | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-06-slides.pdf) | [نص](lessons/06-الإعلانات-والترويج-على-أمازون.md) |
+| 7 | صحة الحساب والتقييمات وخدمة العميل | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-07-slides.pdf) | [نص](lessons/07-صحة-الحساب-والتقييمات-وخدمة-العميل.md) |
+| 8 | التوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/amazon-egypt-v2/amazon-egypt-lesson-08-slides.pdf) | [نص](lessons/08-التوسع-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/amazon-egypt-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ابنِ إطلاق منتج على أمازون مصر في ورك بوك: جدول رسوم وصافي وقرار، تقييم 3 منتجات واختيار بسبب، ليستنج بعنوان و5 صور و5 نقط، طريقة شحن وسعر بهامش ومرتجع محسوب، نقطة طلب وسياسة مرتجع وخطة كمية، حساب تكلفة طلب وإعلان بميزانية صغيرة، مراجعة وصف ومخزون ورد جاهز، وخط منتجات وخطة 30 يوم. معيار النجاح: منتج منشور بهامش موجب وإعلان محسوب.
+
+## المصادر العامة
+
+- Amazon Egypt — Selling Fee Structure — https://sell.amazon.eg/pricing
+- Amazon Egypt — Seller Central — https://sell.amazon.eg/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
