@@ -1,66 +1,74 @@
-# كورس ويلت
+# Wuilt من الصفر
 
-**Course:** Wuilt  ·  **Lessons:** 8
+> من المتجر المجاني لأول مبيعة — 8 دروس لبناء متجر على Wuilt
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1q_S_KTWmCRQ69DvtOovYEyWSvwOGA1lE)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس ويلت الكامل: اعمل متجرك الإلكتروني مجانا على المنصة المصرية
+- صاحب مشروع عربي عايز متجر بسرعة
+- مبتدئ عايز يبدأ بمتجر مجاني
+- تاجر بيبيع في السوق العربي وعايز دفع محلي
+- صاحب خدمة أو علامة عايز موقع بجانب المتجر
 
-== وصف الكورس التسويقي ==
-عايز متجر إلكتروني من غير ما تدفع مليم واحد؟ كورس ويلت بياخدك من الصفر لمتجر لايف عليه دفع وشحن وتسويق، على منصة مصرية عربية بالكامل، متاجرها مجانية مية في المية مدى الحياة لعملاء مصر، وبلا أي عمولة على المبيعات. تمانية دروس عملية بأسلوب مصري بسيط، من اختيار الباقة لحد خطة التسعين يوم الأولى.
+## هتطلع منه بإيه
 
-ويلت شركة مصرية اتأسست سنة ألفين وتسعتاشر، وجمعت تمويل تأسيسي بقيمة خمسمية وخمسة وتلاتين ألف دولار من مستثمرين كبار زي فلات سيكس لابز القاهرة وضال فينتشرز عشان تتوسع في السعودية والخليج. النهاردة أكتر من تلتمية وخمسين ألف عميل حول العالم بيشتغلوا عليها، وتقييم رضا العملاء أربعة وتسعة من خمسة. لوحة التحكم عربي، والدعم الفني بيرد عليك بالعربي، والمنصة معمولة أصلا عشان التاجر العربي.
+1. تفهم المتجر المجاني والباقات وتحسب التكلفة
+2. تضبط المتجر والمنتجات والتصنيفات
+3. تصمم قالب ورئيسية بتقود للشراء
+4. تفعّل الدفع والشحن والضرائب
+5. تدير الطلبات والمخزون والتجهيز
+6. تبني قناة تسويق وتقرا التحليلات
+7. تأمن المتجر وتعمل نسخ احتياطي
+8. تربط الدومين وتخطط للتوسع بخطة 30 يوم
 
-== إيه اللي هتتعلمه في الكورس ==
-الدرس 1: ليه ويلت والبداية الصح، قصة المنصة والمتجر المجاني للمصريين ولمن تناسب.
-الدرس 2: الباقات والأسعار والتكلفة الحقيقية بالجنيه والدولار، والحروف الصغيرة قبل الدفع.
-الدرس 3: إنشاء المتجر خطوة بخطوة، من التسجيل للأقسام الجاهزة لحد زرار النشر.
-الدرس 4: المنتجات والطلبات، إضافة بلا حدود وصور تبيع وتسعير محسوب وإدارة من الموبايل.
-الدرس 5: الدفع والشحن وشحنات ويلت، محفظة ويلت والدفع عند الاستلام والشحن مع أرامكس ومايلرز وبوسطة.
-الدرس 6: التصميم والهوية واللغات، هوية متجرك وأزرار الدردشة المجانية وقاعدة الموبايل أولا.
-الدرس 7: التسويق والتحليلات والسيو، جوجل وفيسبوك بيكسل والمحتوى والتسويق بالعمولة.
-الدرس 8: الإدارة اليومية والنمو، الروتين اليومي والتوسع في الخليج وخطة التسعين يوم.
+## محتويات الحزمة
 
-== مميزات الكورس ==
-شرح عملي مصري بسيط، من غير مصطلحات معقدة.
-فيديوهات قصيرة مركزة، كل درس مقسم لأجزاء سهلة المتابعة.
-ملفات مرفقة مع كل درس: صور اللوحات التعليمية، وملف PDF، وملف تعديل مفتوح المصدر، ونص الشرح كامل، وملف نشر جاهز لليوتيوب.
-معلومات محققة من الموقع الرسمي لويلت بتاريخ 24 نوفمبر 2026، بما فيها الأسعار بالجنيه المصري والدولار والريال السعودي.
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/wuilt-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-== لمن الكورس ده ==
-أي حد في مصر عايز يبدأ متجر إلكتروني من غير رأس مال تقريبا.
-التاجر اللي بيبيع على السوشيال ميديا وعايز متجر حقيقي بشحن ودفع متكامل.
-صاحب الخدمة اللي محتاج موقع شركة احترافي بسرعة وبميزانية بسيطة.
-أي حد بيقارن بين منصات المتاجر وعايز يفهم ويلت بعمق قبل ما يقرر.
+## خريطة الكورس
 
-ملاحظة مهمة: ويلت منصة سهلة وسعرها ممتاز، بس ميزاتها أبسط من المنصات العالمية الكبيرة، وباقاتها المدفوعة سنوية بس. الكورس بيوضح الحدود دي بصراحة في الدرس الأول والتاني عشان تقرر بعين مفتوحة.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Wuilt: المتجر المجاني والباقات وإزاي تختار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-01-slides.pdf) | [نص](lessons/01-Wuilt-المتجر-المجاني-والباقات-وإزاي-تختار.md) |
+| 2 | إعداد المتجر والمنتجات والتصنيفات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-02-slides.pdf) | [نص](lessons/02-إعداد-المتجر-والمنتجات-والتصنيفات.md) |
+| 3 | القالب والصفحة الرئيسية وتجربة الموبايل | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-03-slides.pdf) | [نص](lessons/03-القالب-والصفحة-الرئيسية-وتجربة-الموبايل.md) |
+| 4 | الدفع والشحن والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-04-slides.pdf) | [نص](lessons/04-الدفع-والشحن-والضرائب.md) |
+| 5 | الطلبات والمخزون والتجهيز اليومي | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-05-slides.pdf) | [نص](lessons/05-الطلبات-والمخزون-والتجهيز-اليومي.md) |
+| 6 | التسويق والتحليلات والقنوات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-06-slides.pdf) | [نص](lessons/06-التسويق-والتحليلات-والقنوات.md) |
+| 7 | الأمان والنسخ الاحتياطي والصلاحيات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-07-slides.pdf) | [نص](lessons/07-الأمان-والنسخ-الاحتياطي-والصلاحيات.md) |
+| 8 | الدومين والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v2/wuilt-lesson-08-slides.pdf) | [نص](lessons/08-الدومين-والتوسع-وخطة-30-يوم.md) |
 
-المصادر الرسمية:
-https://wuilt.com/
-https://wuilt.com/pricing
-https://wuilt.com/e-commerce
-https://wuilt.com/shipments
-https://wuilt.com/about-us
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه ويلت والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-ويلت-والبداية-الصح.md) |
-| 2 | الباقات والأسعار والتكلفة الحقيقية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الباقات-والأسعار-والتكلفة-الحقيقية.md) |
-| 3 | إنشاء المتجر خطوة بخطوة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إنشاء-المتجر-خطوة-بخطوة.md) |
-| 4 | المنتجات والطلبات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المنتجات-والطلبات.md) |
-| 5 | الدفع والشحن وشحنات ويلت | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الدفع-والشحن-وشحنات-ويلت.md) |
-| 6 | التصميم والهوية واللغات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التصميم-والهوية-واللغات.md) |
-| 7 | التسويق والتحليلات والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-والتحليلات-والسيو.md) |
-| 8 | الإدارة اليومية والنمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wuilt-v1/wuilt-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الإدارة-اليومية-والنمو.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/wuilt-v1)**
+ابنِ متجر Wuilt جاهز للبيع في ورك بوك: مقارنة باقات وحساب سنة وقرار مكتوب، إعدادات و3 منتجات و3 تصنيفات، قالب ورئيسية بتلات أسئلة واختبار موبايل، بوابة دفع ومنطقتين شحن وضريبة وطلب تجريبي، حالات طلب وحدود مخزون وروتين يومي، تحليلات وقناة واحدة وتقرير أسبوعي، قائمة أمان ونسخة متجرّبة، ودومين مربوط وخطة 30 يوم. معيار النجاح: متجر بيفتح على دومينك وبيقبل دفع ويشحن بدون مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- Wuilt — الصفحة الرئيسية — https://wuilt.com/
+- Wuilt — الباقات والأسعار — https://wuilt.com/pricing
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
