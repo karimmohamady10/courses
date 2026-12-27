@@ -1,63 +1,73 @@
-# كورس التجارة الإلكترونية - المرحلة الأولى (أساسيات)
+# التجارة الإلكترونية من الصفر
 
-**Course:** E-commerce - Stage 1 Basics  ·  **Lessons:** 8
+> من اختيار المنتج لحد خطة 90 يوم — 8 دروس عملية بأرقام السوق المصري
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1TMDL6EuqkE2rmcXmlkgqLewaLLGmX5ot)
+| | |
+|---|---|
+| **المستوى** | مبتدئ → تنفيذي |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~70 دقيقة فيديو · 15–20 ساعة تطبيق |
+| **المتطلبات** | مفيش خبرة سابقة ومفيش رأس مال كبير — تبدأ بأقل من 3,000 جنيه |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس التجارة الإلكترونية الكامل - المرحلة الأولى: أساسيات التجارة الإلكترونية
+- مبتدئ عايز يبدأ متجر أونلاين ومش عارف يبدأ منين
+- صاحب متجر بيبيع ومش عارف يربح
+- حد جرب الدروبشيبينج وخسر ومحتاج يفهم الأرقام
+- فريلانسر أو موظف عايز دخل إضافي من منتج حقيقي
 
-الوصف القصير:
-كورس عملي من الصفر ياخدك خطوة بخطوة لفهم التجارة الإلكترونية وبناء أول متجر ليك: نماذج البيع، المنصات، المنتج الرابح، الموردين، التسعير، الدفع، والإطلاق.
+## هتطلع منه بإيه
 
-الوصف الطويل:
-دي المرحلة الأولى من كورس التجارة الإلكترونية الكامل على 3 مراحل (أساسيات، متوسط، متقدم). في 8 دروس فيديو بالشرح الصوتي واللوحات التوضيحية، هتفهم يعني إيه تجارة إلكترونية وأنواعها، وهتقارن بين نماذج البيع (المخزون الخاص، الدروب شيبينج، البرايفت ليبل، الطباعة عند الطلب)، وهتعرف خريطة المنصات بالأسعار والعمولات الحقيقية من مصادرها الرسمية (شوبيفاي، سلة، زد، ووكومرس، أمازون، نون، جوميا، إيباي، إيتسي)، وهتتعلم تختار المنتج الرابح بمعايير واضحة، وتتعامل مع الموردين على علي بابا وعلي إكسبريس ومحليًا بأمان، وتحسب تسعيرك الصح، وتجهز طرق الدفع المناسبة لبلدك، وفي الآخر تطلق أول متجر ليك بخطة أسبوع كاملة. كل درس معاه: فيديو Full HD، لوحات PDF، ملفات قابلة للتعديل (ZIP)، نص الشرح، ملف مصادر، وملف نشر جاهز لليوتيوب.
+1. تختار منتج بمعايير ربح قبل أي مخزون
+2. تحسب صافي ربح الأوردر ونقطة التعادل
+3. تقيّم مورد وتطلب عينة وتحسب تكلفة الوصول
+4. تبني صفحة منتج بسبعة عناصر وثقة في مكانها
+5. تحسب الشحن والتحصيل والإرجاع في سعرك
+6. تجيب أول 10 أوردرات وتطلق حملة صغيرة وتخطط 90 يوم
 
-هتتعلم إيه:
-- أساسيات التجارة الإلكترونية وأنواعها (B2C وB2B وC2C وD2C)
-- الفرق بين نماذج البيع الأربعة وإزاي تختار الأنسب ليك
-- خريطة المنصات بالأسعار والعمولات من المصادر الرسمية
-- اختيار النيتش والمنتج الرابح بمعايير وأدوات مجانية
-- التعامل مع الموردين: علي بابا وعلي إكسبريس والمورد المحلي، وحماية نفسك من النصب
-- التسعير الصح خطوة بخطوة من التكلفة للربح
-- بوابات الدفع: الدفع عند الاستلام، البوابات المحلية والعالمية، والتقسيط
-- إطلاق أول متجر ليك بخطة عملية مرتبة
+## محتويات الحزمة
 
-الكورس ده لمين:
-- أي حد عايز يبدأ بيع أونلاين من الصفر من غير خبرة سابقة
-- اللي جرب قبل كده واتخسر وعايز يفهم الأساس صح
-- أصحاب المنتجات اللي عايزين يبيعوا أونلاين لأول مرة
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-basics-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-محتوى الدروس:
-1. مدخل للتجارة الإلكترونية: يعني إيه وأنواعها ونماذج الربح
-2. نماذج البيع: مخزون خاص، دروب شيبينج، برايفت ليبل، طباعة عند الطلب
-3. خريطة المنصات: شوبيفاي وسلة وزد وووكومرس وأمازون ونون وجوميا وإيباي وإيتسي
-4. اختيار النيتش والمنتج الرابح
-5. الموردين: علي بابا وعلي إكسبريس والمورد المحلي وتقييم المورد
-6. التسعير الصح: من التكلفة للربح
-7. بوابات الدفع: الدفع عند الاستلام والبوابات الإلكترونية والتقسيط
-8. أول متجر ليك: من الفكرة للإطلاق
+## خريطة الكورس
 
-ملاحظة: الأمثلة العددية في الكورس افتراضية لغرض التعليم، والأسعار والعمولات متحققة من الصفحات الرسمية يوم ٢٤ نوفمبر ٢٠٢٦ وممكن تتغير.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | اختار منتج بيكسب قبل ما تصرف جنيه | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-01-slides.pdf) | [نص](lessons/01-اختار-منتج-بيكسب-قبل-ما-تصرف-جنيه.md) |
+| 2 | اقتصاديات الوحدة: الرقم اللي بيقول تكسب أو تخسر | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-02-slides.pdf) | [نص](lessons/02-اقتصاديات-الوحدة-الرقم-اللي-بيقول-تكسب-أو-تخسر.md) |
+| 3 | الموردين: من تلاقي منتج لشحنة توصل سليمة | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-03-slides.pdf) | [نص](lessons/03-الموردين-من-تلاقي-منتج-لشحنة-توصل-سليمة.md) |
+| 4 | المتجر اللي بيبيع: صفحة المنتج والثقة | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-04-slides.pdf) | [نص](lessons/04-المتجر-اللي-بيبيع-صفحة-المنتج-والثقة.md) |
+| 5 | الشحن والدفع في مصر: من الطلب للتسليم | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-والدفع-في-مصر-من-الطلب-للتسليم.md) |
+| 6 | أول 10 أوردر من غير إعلانات | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-06-slides.pdf) | [نص](lessons/06-أول-10-أوردر-من-غير-إعلانات.md) |
+| 7 | أول حملة إعلانية بميزانية صغيرة | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-07-slides.pdf) | [نص](lessons/07-أول-حملة-إعلانية-بميزانية-صغيرة.md) |
+| 8 | خطة 90 يوم ومؤشرات المتابعة | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v2/ecommerce-basics-lesson-08-slides.pdf) | [نص](lessons/08-خطة-90-يوم-ومؤشرات-المتابعة.md) |
 
-## الدروس
+## إزاي تدرس الكورس
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | أساسيات 01 مدخل للتجارة الإلكترونية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-01-slides.pdf) · [نص الدرس](lessons/01-أساسيات-01-مدخل-للتجارة-الإلكترونية.md) |
-| 2 | أساسيات 02 نماذج البيع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-02-slides.pdf) · [نص الدرس](lessons/02-أساسيات-02-نماذج-البيع.md) |
-| 3 | أساسيات 03 خريطة المنصات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-03-slides.pdf) · [نص الدرس](lessons/03-أساسيات-03-خريطة-المنصات.md) |
-| 4 | أساسيات 04 اختيار النيتش والمنتج الرابح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-04-slides.pdf) · [نص الدرس](lessons/04-أساسيات-04-اختيار-النيتش-والمنتج-الرابح.md) |
-| 5 | أساسيات 05 الموردين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-05-slides.pdf) · [نص الدرس](lessons/05-أساسيات-05-الموردين.md) |
-| 6 | أساسيات 06 التسعير الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-06-slides.pdf) · [نص الدرس](lessons/06-أساسيات-06-التسعير-الصح.md) |
-| 7 | أساسيات 07 بوابات الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-07-slides.pdf) · [نص الدرس](lessons/07-أساسيات-07-بوابات-الدفع.md) |
-| 8 | أساسيات 08 أول متجر ليك | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-basics-v1/ecommerce-basics-lesson-08-slides.pdf) · [نص الدرس](lessons/08-أساسيات-08-أول-متجر-ليك.md) |
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-## تنزيل الفيديوهات
+## التقييم
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-basics-v1)**
+## المشروع النهائي
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+ابنِ خطة متجر كاملة في ورك بوك: منتج مختار بستة معايير، اقتصاديات الوحدة (ربح الأوردر ونقطة التعادل)، مورد وعينة وتكلفة وصول، صفحة منتج بسبعة عناصر، خطة شحن وتأكيد، خطة أول 10 أوردرات، خطة أول حملة بـ400 جنيه، وشيت خمس مؤشرات وخطة 90 يوم. معيار النجاح: كل قرار في الخطة له رقم، وتقدر تنفذها من غير ما تسأل حد.
+
+## المصادر العامة
+
+- Shopify — Ecommerce guides — https://www.shopify.com/blog
+- Baymard Institute — UX research — https://baymard.com/
+- Bosta — Shipping and COD — https://bosta.co/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
