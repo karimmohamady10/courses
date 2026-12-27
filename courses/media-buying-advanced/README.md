@@ -1,45 +1,74 @@
-# كورس الميديا باينج المتقدم - 8 دروس
+# الميديا باينج المتقدم
 
-**Course:** Media Buying - Advanced  ·  **Lessons:** 8
+> التوسع والفانل والقياس المتقدم وإدارة الحسابات — 8 دروس للميديا باير اللي بيشتغل بجد
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1egXvF077_uPWEkZNCxu361O0ZD8Gvd9Y)
+| | |
+|---|---|
+| **المستوى** | متوسط → متقدم |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~70 دقيقة فيديو · 12–18 ساعة تطبيق |
+| **المتطلبات** | لازم تكون خلصت كورس الميديا باينج التأسيسي أو عندك 3 شهور خبرة إعلانات |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس الميديا باينج المتقدم: 8 دروس
+- ميديا باير بيدير حسابات ومحتاج يتوسع بدون ما التكلفة تنهار
+- صاحب متجر بيصرف أكتر من 20 ألف جنيه شهريًا على الإعلانات
+- مسوّق عايز يشتغل مع عملاء ويسعّر خدمته صح
+- فريلانسر عنده نتائج أولية ومحتاج نظام مش اجتهاد
 
-هتتعلم:
-1. التوسع من غير ما تبوظ النتائج
-2. قمع الريتارجتنج المتقدم
-3. الجماهير المخصصة والمشابهة بعمق
-4. اختبار الكرياتيف المنهجي وإرهاق الإعلان
-5. الإسناد وقياس التحويلات
-6. استراتيجيات المزايدة
-7. حسابات العائد والربحية
-8. الأتمتة والتقارير
+## هتطلع منه بإيه
 
-كل درس فيه فيديو شرح، لوحات شرح PDF، وملف مصادر.
-المعلومات والأرقام بتتغير مع الوقت، راجع الصفحة الرسمية للمنصة.
+1. توسّع الميزانية بقاعدة تحافظ على تكلفة العميل
+2. تبني فانل 3 مراحل بتوزيع ميزانية محسوب
+3. تنتج 12 كرييتيف شهريًا بنظام 3-2-2
+4. تستخدم الاستبعاد والتشابه لتقليل الهدر
+5. تقيس بتتبع سيرفر وتكلفة مدمجة وقيمة عميل
+6. تعمل أوديت في 30 دقيقة وتخرج بإصلاح واحد
+7. تدير الحساب بنظام أسبوعي وتقرير مقنع وتسعير صحيح
 
-#ميديا_باينج #إعلانات #تسويق_رقمي #ROAS #ميتا_ادز
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/media-buying-advanced-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | المتقدم 01 التوسع من غير ما تبوظ النتائج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-المتقدم-01-التوسع-من-غير-ما-تبوظ-النتائج.md) |
-| 2 | المتقدم 02 قمع الريتارجتنج المتقدم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المتقدم-02-قمع-الريتارجتنج-المتقدم.md) |
-| 3 | المتقدم 03 الجماهير المخصصة والمشابهة بعمق | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-المتقدم-03-الجماهير-المخصصة-والمشابهة-بعمق.md) |
-| 4 | المتقدم 04 اختبار الكرياتيف المنهجي وإرهاق الإعلان | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المتقدم-04-اختبار-الكرياتيف-المنهجي-وإرهاق-الإعلان.md) |
-| 5 | المتقدم 05 الإسناد وقياس التحويلات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-المتقدم-05-الإسناد-وقياس-التحويلات.md) |
-| 6 | المتقدم 06 استراتيجيات المزايدة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-المتقدم-06-استراتيجيات-المزايدة.md) |
-| 7 | المتقدم 07 حسابات العائد والربحية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-المتقدم-07-حسابات-العائد-والربحية.md) |
-| 8 | المتقدم 08 الأتمتة والتقارير | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v1/media-buying-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-المتقدم-08-الأتمتة-والتقارير.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | التوسع العملي: من 10 لـ100 أوردر في اليوم | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-01-slides.pdf) | [نص](lessons/01-التوسع-العملي-من-10-لـ100-أوردر-في-اليوم.md) |
+| 2 | الفانل الكامل: Cold وWarm وHot كحملات منفصلة | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-02-slides.pdf) | [نص](lessons/02-الفانل-الكامل-Cold-وWarm-وHot-كحملات-منفصلة.md) |
+| 3 | استراتيجية الكرييتيف على نطاق | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-03-slides.pdf) | [نص](lessons/03-استراتيجية-الكرييتيف-على-نطاق.md) |
+| 4 | الجمهور المتقدم: الطبقات والتشابه والاستبعاد | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-04-slides.pdf) | [نص](lessons/04-الجمهور-المتقدم-الطبقات-والتشابه-والاستبعاد.md) |
+| 5 | القياس المتقدم: من رقم المنصة للربح الحقيقي | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-05-slides.pdf) | [نص](lessons/05-القياس-المتقدم-من-رقم-المنصة-للربح-الحقيقي.md) |
+| 6 | المزاد والميزانية المتقدمة: حدود التكلفة والأهداف | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-06-slides.pdf) | [نص](lessons/06-المزاد-والميزانية-المتقدمة-حدود-التكلفة-والأهداف.md) |
+| 7 | تشخيص الحسابات الكبيرة: أوديت ونقاط الاختناق | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-07-slides.pdf) | [نص](lessons/07-تشخيص-الحسابات-الكبيرة-أوديت-ونقاط-الاختناق.md) |
+| 8 | إدارة الحسابات كعمل احترافي | 8 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/media-buying-advanced-v2/media-buying-advanced-lesson-08-slides.pdf) | [نص](lessons/08-إدارة-الحسابات-كعمل-احترافي.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/media-buying-advanced-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+خد حساب واحد واعمل له أوديت كامل في ورك بوك: الهامش وتكلفة الاكتساب المقبولة، فحص التتبع، البنية، أرقام كل مرحلة، نقطة الاختناق، وإصلاح واحد بتاريخ. وبعدها اكتب خطة توسع 3 أسابيع، وخريطة فانل بتوزيع ميزانية، وخطة كرييتيف شهرية 12 إعلان، وقالب تقرير أسبوعي، وسعر ونطاق خدمة.
+
+## المصادر العامة
+
+- Meta Business Help Center — https://www.facebook.com/business/help
+- Google Ads Help — https://support.google.com/google-ads
+- Think with Google — https://www.thinkwithgoogle.com/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
