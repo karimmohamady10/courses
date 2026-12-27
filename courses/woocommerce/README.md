@@ -1,78 +1,75 @@
-# كورس-ووكومرس
+# ووكومرس من الصفر
 
-**Course:** WooCommerce  ·  **Lessons:** 8
+> من الاستضافة لأول مبيعة — 8 دروس لبناء متجر ووكومرس بيكسب
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1r24oU1HiXCHhR6QccGVpP5c8CAgw3PQj)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة برمجة مطلوبة، بس لازم تقدر تدير لوحة تحكم |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس ووكومرس الاحترافي - ابني متجرك وتملكه بالكامل
-=============================================
+- صاحب منتج عايز متجر بملكية كاملة للبيانات
+- صاحب موقع ووردبريس عايز يضيف بيع
+- فريلانسر بيبني متاجر ووردبريس للعملاء
+- تاجر كبر كتالوجه ومحتاج مرونة أكتر
 
-العنوان:
-كورس ووكومرس الشامل: ابني متجرك الإلكتروني على ووردبريس من الصفر للاحتراف
+## هتطلع منه بإيه
 
-الوصف القصير:
-كورس عملي من 8 دروس ياخدك خطوة بخطوة لبناء متجر إلكتروني متكامل على ووكومرس، المنصة المجانية مفتوحة المصدر الأشهر عالميا، من الاستضافة والتثبيت لحد التسويق والسيو، حتى لو معندكش أي خبرة سابقة.
+1. تحسب التكلفة السنوية وتقرر المنصة
+2. تختار استضافة وتضبط ووردبريس وووكومرس
+3. تضيف منتجات وأنواع ومتغيرات ومخزون
+4. تفعّل بوابة دفع وتضبط الضرائب
+5. تبني مناطق شحن وطرق وأسعار
+6. تدير الطلبات والإرجاع والكوبونات
+7. تحسن السرعة وتضبط أساسيات الـSEO
+8. تأمن المتجر وتخطط التحديث والتوسع وخطة 30 يوم
 
-الوصف الطويل:
-ووكومرس هي أشهر منصة تجارة إلكترونية في العالم، مجانية ومفتوحة المصدر وبتديك ملكية كاملة لمتجرك وبياناتك من غير اشتراك شهري ولا نسبة من المبيعات. في الكورس ده هتتعلم عمليا إزاي تطلع متجر احترافي على ووكومرس: هتفهم الفرق بين الملكية الكاملة والمنصات المستأجرة وتحسب التكلفة الحقيقية، هتثبت ووردبريس وووكومرس خطوة بخطوة، هتضيف منتجاتك بأنواعها الأربعة وتستوردها جماعيا، هتصمم متجرك بقالب سريع واحترافي من غير مصمم، هتفعّل طرق الدفع من أكتر من مية بوابة حول العالم، هتظبط مناطق الشحن والضرائب ومعادلة الشحن المجاني، هتوسع متجرك بالإضافات الصح مع أمان كامل، هتدير الطلبات والعملاء والتقارير، وهتسوق لمتجرك بالسيو والمحتوى وخطة 90 يوم واضحة. كل درس معاه لوحات PDF جاهزة وملف نشر كامل (عناوين مقترحة ووصف وهاشتاجات وتاجات وفكرة ثامبنيل) لصناع المحتوى، وملفات التعديل مفتوحة المصدر في ملف مضغوط.
+## محتويات الحزمة
 
-هتتعلم إيه في الكورس:
-- الفرق بين ووكومرس والمنصات المستأجرة والتكلفة الحقيقية
-- تثبيت ووردبريس وووكومرس والإعدادات الأساسية وشهادة الأمان
-- إضافة المنتجات بأنواعها الأربعة والاستيراد الجماعي
-- اختيار القوالب وتخصيص التصميم وصفحات الثقة الأربعة
-- طرق الدفع: التحويل البنكي، الدفع عند الاستلام، البوابات المحلية والعالمية
-- الشحن: مناطق الشحن، كلاسات الشحن، معادلة الشحن المجاني، الضرائب
-- الإضافات: قاعدة الاختيار، النسخ الاحتياطي، الأمان، السرعة، رفع المبيعات
-- إدارة الطلبات والعملاء ومعدل تكرار الشراء والتقارير
-- التسويق والسيو: الكلمات المفتاحية، المدونة، الكوبونات، الإعلانات، خطة 90 يوم
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/woocommerce-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-الكورس ده لمين:
-- أي حد عايز متجر إلكتروني يملكه بالكامل من غير اشتراكات شهرية
-- أصحاب المشاريع اللي عايزين حرية كاملة في التخصيص والتوسع
-- المبرمجين والمصممين اللي بيبنوا متاجر للعملاء
-- صناع المحتوى والمسوقين اللي بيشرحوا التجارة الإلكترونية
-- اللي بيقارن بين المنصات وعايز يفهم ووكومرس بعمق قبل ما يقرر
+## خريطة الكورس
 
-محتوى الدروس:
-1. ليه ووكومرس والتأسيس: الملكية الكاملة، التكلفة الحقيقية، التثبيت خطوة بخطوة
-2. المنتجات والتصنيفات: أنواع المنتجات الأربعة، الصور، المخزون، الاستيراد الجماعي
-3. التصميم والقوالب: اختيار القالب، التخصيص، بناة الصفحات، صفحات الثقة
-4. طرق الدفع: البوابات المدمجة والإلكترونية، العمولات، تقليل رفض الطلبات
-5. الشحن والضرائب: مناطق الشحن، الشحن المجاني المحسوب، إعداد الضرائب
-6. الإضافات والتوسع: النسخ الاحتياطي والأمان والسرعة وإضافات البيع
-7. الطلبات والعملاء والتقارير: معالجة الطلبات، تقسيم العملاء، معدل تكرار الشراء
-8. التسويق والسيو: الكلمات المفتاحية، المدونة، الكوبونات، خطة التسعين يوم
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | ووكومرس إيه وإمتى تختارها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-01-slides.pdf) | [نص](lessons/01-ووكومرس-إيه-وإمتى-تختارها.md) |
+| 2 | الاستضافة والووردبريس والإعدادات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-02-slides.pdf) | [نص](lessons/02-الاستضافة-والووردبريس-والإعدادات.md) |
+| 3 | المنتجات والأنواع والخيارات والمخزون | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-03-slides.pdf) | [نص](lessons/03-المنتجات-والأنواع-والخيارات-والمخزون.md) |
+| 4 | الدفع والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-04-slides.pdf) | [نص](lessons/04-الدفع-والضرائب.md) |
+| 5 | الشحن: مناطق وطرق وأسعار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-مناطق-وطرق-وأسعار.md) |
+| 6 | الطلبات والحالات والإرجاع والكوبونات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-06-slides.pdf) | [نص](lessons/06-الطلبات-والحالات-والإرجاع-والكوبونات.md) |
+| 7 | التصميم والأداء والـSEO والإضافات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-07-slides.pdf) | [نص](lessons/07-التصميم-والأداء-والـSEO-والإضافات.md) |
+| 8 | الأمان والتحديثات والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v2/woocommerce-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والتحديثات-والتوسع-وخطة-30-يوم.md) |
 
-محتويات كل درس:
-- فيديو شرح كامل Full HD بالصوت
-- لوحات الدرس PDF جاهزة للمراجعة
-- ملف المصادر الرسمية
-- ملف النشر الكامل لصناع المحتوى (عناوين ووصف وهاشتاجات وتاجات وكلمة مفتاحية وفكرة ثامبنيل وتعليق مثبت)
-- نص الشرح الصوتي كاملا
-- ملف مضغوط بالصور وملفات التعديل HTML القابلة للتعديل
+## إزاي تدرس الكورس
 
-ملاحظة: الأرقام المذكورة في الدروس كأمثلة عليها علامة افتراضي، والمصادر الرسمية لكل درس موجودة في ملف المصادر الخاص به.
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-## الدروس
+## التقييم
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه ووكومرس والتأسيس | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-ووكومرس-والتأسيس.md) |
-| 2 | المنتجات والتصنيفات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المنتجات-والتصنيفات.md) |
-| 3 | التصميم والقوالب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التصميم-والقوالب.md) |
-| 4 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-04-slides.pdf) · [نص الدرس](lessons/04-طرق-الدفع.md) |
-| 5 | الشحن والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشحن-والضرائب.md) |
-| 6 | الإضافات والتوسع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الإضافات-والتوسع.md) |
-| 7 | الطلبات والعملاء والتقارير | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء-والتقارير.md) |
-| 8 | التسويق والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/woocommerce-v1/woocommerce-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والسيو.md) |
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-## تنزيل الفيديوهات
+## المشروع النهائي
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+ابنِ متجر ووكومرس جاهز للبيع في ورك بوك: تكلفة سنوية وقرار، استضافة وإعدادات ونسخة احتياطية مجربة، منتج متغير بمخزون، بوابة دفع وضريبة وطلب تجريبي، 3 مناطق شحن وطريقتان وشرط شحن مجاني، دورة طلب وسياسة إرجاع وكوبون بقيود، قالب وصور مضغوطة وقياس سرعة قبل وبعد، قائمة أمان ودورة تحديث وخطة 30 يوم. معيار النجاح: متجر ووكومرس يفتح ويبيع بدون مساعدة.
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/woocommerce-v1)**
+## المصادر العامة
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+- WooCommerce — Getting started — https://woocommerce.com/documentation/woocommerce/getting-started/
+- WooCommerce — Shipping zones — https://woocommerce.com/document/setting-up-shipping-zones/
+- WooCommerce — Payments — https://woocommerce.com/documentation/woocommerce/payments/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
