@@ -1,73 +1,74 @@
-# كورس-أوبن-كارت
+# OpenCart من الصفر
 
-**Course:** OpenCart  ·  **Lessons:** 8
+> من التثبيت لأول مبيعة — 8 دروس لبناء متجر OpenCart بيكسب
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1Jf1ffLlpKwJyXrh9PYJy2YJ9R0_44vHP)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مش محتاج برمجة، بس لازم تقدر تتعامل مع لوحة استضافة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس أوبن كارت الكامل: ابنِ متجرك الإلكتروني بصفر رسوم شهرية
+- صاحب منتج عايز متجر بدون رسوم شهرية
+- صاحب كتالوج كبير وميزانية محدودة
+- فريلانسر بيبني متاجر OpenCart للعملاء
+- تاجر عايز تحكم كامل في الكود
 
-=== الوصف القصير ===
-كورس عملي متكامل يعلّمك بناء متجر إلكتروني احترافي على منصة أوبن كارت المجانية مفتوحة المصدر، من التنصيب والتأمين لحد التسويق وخطة التسعين يوم، في ٨ دروس عملية بالعربي.
+## هتطلع منه بإيه
 
-=== الوصف الطويل ===
-أوبن كارت منصة تجارة إلكترونية مجانية بالكامل ومفتوحة المصدر، من غير أي رسوم شهرية، وبتديك مزايا قوية زي المتاجر المتعددة من لوحة واحدة ومجموعات العملاء بأسعار مختلفة ونظام أفلييت مدمج. في الكورس ده هتبني متجرك عليها خطوة بخطوة: من اختيار الاستضافة والتنصيب وتأمين المتجر، لإضافة المنتجات والتصنيفات باحتراف، وتصميم المتجر بالقوالب الصح، وتفعيل طرق الدفع المحلية والعالمية، وضبط الشحن بأسعار مختلفة لكل منطقة، واختيار الإضافات من غير ما تكسر متجرك، وإدارة الطلبات والعملاء بروتين محترف، وأخيرا خطة تسويق وسيو كاملة لمدة تسعين يوم. كل درس معاه فيديو Full HD ولوحات PDF وملفات قابلة للتعديل وملف نشر جاهز ليوتيوب.
+1. تحسب التكلفة السنوية وتقرر المنصة
+2. تثبّت المتجر وتضبط الإعدادات والصلاحيات
+3. تضيف منتجات بخيارات وسمات وتصنيفات
+4. تفعّل الدفع وتضبط الضرائب
+5. تبني طرق ومناطق شحن وأسعار
+6. تدير الطلبات والعملاء والإرجاع
+7. تضبط القالب والروابط والسرعة
+8. تأمن المتجر وتخطط التحديث والتوسع وخطة 30 يوم
 
-=== هتتعلم إيه ===
-- ليه أوبن كارت ولي مين، والتكلفة الحقيقية للبدء
-- التنصيب بضغطة واحدة وتأمين المتجر بعده
-- بناء شجرة التصنيفات وإضافة المنتجات والخيارات والمخزون
-- اختيار القالب الصح وتثبيته وتصميم هوية متجرك
-- تفعيل طرق الدفع: تحويل بنكي، دفع عند الاستلام، بطاقات، بوابات محلية
-- الشحن بالوزن والمناطق الجغرافية والشحن المجاني المحسوب
-- اختيار الإضافات بأمان والنسخ الاحتياطي والسرعة
-- إدارة الطلبات ومجموعات العملاء ونظام الأفلييت المدمج
-- التسويق والسيو والإعلانات وخطة تسعين يوم
+## محتويات الحزمة
 
-=== الكورس ده لمين ===
-- أي حد عايز متجر إلكتروني من غير اشتراكات شهرية
-- اللي جرب المنصات السحابية وحاسس إن الاشتراكات بتاكل هامشه
-- اللي عنده استضافة أو ناوي يشتري واحدة وعايز تحكم كامل
-- المبتدئ تماما، مش محتاج أي خبرة برمجة
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/opencart-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-=== محتوى الدروس ===
-الدرس ١: ليه أوبن كارت والتأسيس (التكلفة الحقيقية، التنصيب، التأمين)
-الدرس ٢: المنتجات والتصنيفات (شجرة التصنيفات، الخيارات، المخزون)
-الدرس ٣: التصميم والقوالب (معايير الاختيار، التثبيت، الهوية، صفحات الثقة)
-الدرس ٤: طرق الدفع (المدمجة، البوابات العالمية والمحلية، تقليل الرفض)
-الدرس ٥: الشحن والضرائب (بالوزن، المناطق الجغرافية، الشحن المجاني)
-الدرس ٦: الإضافات والتوسع (الاختيار الآمن، النسخ الاحتياطي، السرعة، المتاجر المتعددة)
-الدرس ٧: الطلبات والعملاء والتقارير (الروتين اليومي، مجموعات العملاء، الأفلييت)
-الدرس ٨: التسويق والسيو (كوبونات، سرش كونسول، إعلانات، خطة ٩٠ يوم)
+## خريطة الكورس
 
-=== ملحقات كل درس ===
-- فيديو Full HD بصوت واضح وشرح عملي
-- لوحات الدرس PDF ملخصة
-- صور اللوحات PNG وملفات HTML قابلة للتعديل (ZIP)
-- نص الشرح كاملا
-- ملف المصادر الرسمية
-- ملف النشر الجاهز ليوتيوب (عناوين، وصف، هاشتاجات، تاجات، فكرة ثامبنيل، كومنت مثبت)
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | OpenCart إيه وإمتى تختارها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-01-slides.pdf) | [نص](lessons/01-OpenCart-إيه-وإمتى-تختارها.md) |
+| 2 | التثبيت والإعدادات الأساسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-02-slides.pdf) | [نص](lessons/02-التثبيت-والإعدادات-الأساسية.md) |
+| 3 | المنتجات والخيارات والتصنيفات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-03-slides.pdf) | [نص](lessons/03-المنتجات-والخيارات-والتصنيفات.md) |
+| 4 | المدفوعات والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-04-slides.pdf) | [نص](lessons/04-المدفوعات-والضرائب.md) |
+| 5 | الشحن: طرق وأسعار ومناطق | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-طرق-وأسعار-ومناطق.md) |
+| 6 | الطلبات والعملاء والإرجاع | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-06-slides.pdf) | [نص](lessons/06-الطلبات-والعملاء-والإرجاع.md) |
+| 7 | التصميم والـSEO والأداء | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-07-slides.pdf) | [نص](lessons/07-التصميم-والـSEO-والأداء.md) |
+| 8 | الأمان والتحديثات والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v2/opencart-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والتحديثات-والتوسع-وخطة-30-يوم.md) |
 
-المصادر الرسمية: opencart.com · docs.opencart.com
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه أوبن كارت والتأسيس | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-أوبن-كارت-والتأسيس.md) |
-| 2 | المنتجات والتصنيفات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المنتجات-والتصنيفات.md) |
-| 3 | التصميم والقوالب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التصميم-والقوالب.md) |
-| 4 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-04-slides.pdf) · [نص الدرس](lessons/04-طرق-الدفع.md) |
-| 5 | الشحن والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشحن-والضرائب.md) |
-| 6 | الإضافات والتوسع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الإضافات-والتوسع.md) |
-| 7 | الطلبات والعملاء والتقارير | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء-والتقارير.md) |
-| 8 | التسويق والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/opencart-v1/opencart-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والسيو.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/opencart-v1)**
+ابنِ متجر OpenCart جاهز للبيع في ورك بوك: تكلفة سنة وقرار، تثبيت وإعدادات وصلاحيات ونسخة مجربة، منتج بخيارات ومخزون لكل قيمة و3 تصنيفات، دفع وضريبة وطلب تجريبي، طريقتا شحن و3 مناطق وأوزان، دورة طلب وسياسة إرجاع ومجموعة عملاء وتصدير، قالب وروابط نظيفة وضغط صور وقياس سرعة، وقائمة أمان ودورة تحديث وخطة 30 يوم. معيار النجاح: متجر OpenCart يفتح ويبيع بدون مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- OpenCart — Features — https://www.opencart.com/index.php?route=cms/feature
+- OpenCart — Official site — https://www.opencart.com/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
