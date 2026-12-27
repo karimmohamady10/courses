@@ -1,44 +1,76 @@
-# كورس هاب سبوت
+# HubSpot للمتاجر — CRM وأتمتة من أول يوم
 
-**Course:** HubSpot  ·  **Lessons:** 8
+> 8 دروس لبيانات نظيفة وأتمتة بتجيب إيراد
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/15XoSF1MQFPDXlbnSOt8dbqyLjEVv__U_)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~56 دقيقة فيديو · 10–14 ساعة تطبيق |
+| **المتطلبات** | حساب HubSpot مجاني (Free CRM كافي للكورس) |
+| **آخر تحديث** | 28 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس هاب سبوت الكامل: 8 دروس
+- صاحب متجر إلكتروني
+- مسؤول تسويق
+- مبتدئ عايز يفهم CRM
+- فريلانسر بيدير حسابات
 
-هتتعلم:
-1. جهات الاتصال Contacts
-2. الصفقات Deals
-3. إيميل التسويق
-4. النماذج Forms
-5. الأتمتة Workflows
-6. التذاكر Help Desk
-7. لوحات المتابعة Dashboards
-8. التسلسلات وخطة 30 يوم
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي knowledge.hubspot.com بتاريخ 26 نوفمبر 2026. الأرقام بتتغير، وراجع الموقع الرسمي.
+1. تفهم الكائنات
+2. تصمم خصائص نظيفة
+3. تبني أقسام بشرط
+4. تجمع عملاء بفورم وصفحة
+5. تكتب إيميل بيوصل
+6. تبني ورك فلو بهدف
+7. تبني خط أنابيب بأدلة
+8. تحسب التكلفة وتخطط
 
-#هاب_سبوت #hubspot #CRM #مبيعات #تسويق
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/hubspot-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | جهات الاتصال | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-01-slides.pdf) · [نص الدرس](lessons/01-جهات-الاتصال.md) |
-| 2 | الصفقات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الصفقات.md) |
-| 3 | إيميل التسويق | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إيميل-التسويق.md) |
-| 4 | النماذج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-04-slides.pdf) · [نص الدرس](lessons/04-النماذج.md) |
-| 5 | الأتمتة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الأتمتة.md) |
-| 6 | التذاكر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التذاكر.md) |
-| 7 | لوحات المتابعة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-07-slides.pdf) · [نص الدرس](lessons/07-لوحات-المتابعة.md) |
-| 8 | التسلسلات وخطة 30 يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v1/hubspot-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسلسلات-وخطة-30-يوم.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | إزاي HubSpot بيفكر | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-01-slides.pdf) | [نص](lessons/01-إزاي-HubSpot-بيفكر.md) |
+| 2 | الخصائص والبيانات النظيفة | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-02-slides.pdf) | [نص](lessons/02-الخصائص-والبيانات-النظيفة.md) |
+| 3 | القوائم والتقسيم | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-03-slides.pdf) | [نص](lessons/03-القوائم-والتقسيم.md) |
+| 4 | النماذج والصفحات | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-04-slides.pdf) | [نص](lessons/04-النماذج-والصفحات.md) |
+| 5 | الإيميل التسويقي | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-05-slides.pdf) | [نص](lessons/05-الإيميل-التسويقي.md) |
+| 6 | الورك فلوز والأتمتة | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-06-slides.pdf) | [نص](lessons/06-الورك-فلوز-والأتمتة.md) |
+| 7 | خط الأنابيب والبيع | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-07-slides.pdf) | [نص](lessons/07-خط-الأنابيب-والبيع.md) |
+| 8 | التقارير والتكلفة وخطة 30 يوم | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/hubspot-v2/hubspot-lesson-08-slides.pdf) | [نص](lessons/08-التقارير-والتكلفة-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/hubspot-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ابنِ نظامك في ورك بوك: خريطة كائنات وخصائص، ثلاثة أقسام بشرط واستبعاد، صفحة هبوط وفورم بثلاث حقول، ورك فلو بهدف، خط أنابيب بأربع مراحل وأدلة، تقرير بسؤال واحد، وحساب تكلفة شامل وخطة 30 يوم. معيار النجاح: ورك فلو شغال وتقرير بيقرا.
+
+## المصادر العامة
+
+- HubSpot — Marketing Hub Pricing — https://www.hubspot.com/pricing/marketing
+- HubSpot — Sales Hub Pricing — https://www.hubspot.com/pricing/sales
+- HubSpot — Free CRM — https://www.hubspot.com/products/crm
+- HubSpot — Marketing Hub — https://www.hubspot.com/products/marketing
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
