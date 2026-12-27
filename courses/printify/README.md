@@ -1,44 +1,78 @@
-# كورس برنتيفاي
+# الطباعة عند الطلب — Printify وPrintful من الصفر
 
-**Course:** Printify  ·  **Lessons:** 8
+> من التصميم لأول بيعة — 8 دروس للبيع بمنتجات مطبوعة بدون مخزون
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1wP2Sqejukb4FmZ6prCV7QSpi3U9C0O2X)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | لابتوب وإنترنت. مفيش خبرة تصميم أو برمجة مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس برنتيفاي (Printify) الكامل: 8 دروس لبيع منتجات مطبوعة بتصميمك من غير مخزون
+- مبتدئ عايز يبيع منتجات مطبوعة بدون مخزون
+- صاحب تصميمات عايز قناة بيع
+- بائع Etsy أو Shopify عايز يضيف منتجات
+- فريلانسر بيدير متاجر
 
-هتتعلم:
-1. ليه برنتيفاي ولمين؟
-2. الخطط والأسعار
-3. صانع المنتجات
-4. مقدمو الطباعة والتسعير
-5. قنوات البيع والربط
-6. الطلبات والدفع والشحن
-7. الجودة والعينات والحماية
-8. البراندنج والنمو
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي printify.com ومركز المساعدة بتاريخ 25 نوفمبر 2026. الأسعار بالدولار وبتتغير، وراجع صفحة الأسعار.
+1. تفهم نموذج الطباعة عند الطلب
+2. تقارن Printify وPrintful بالأرقام
+3. تختار منتج وبروفايدر
+4. تجهّز تصميم وموك أب بيبيع
+5. تربط متجر وتدير الطلبات
+6. تسعّر بهامش وتحدد أرضية
+7. تدير الشحن والمرتجع
+8. تخطط 30 يوم وتقيس
 
-#برنتيفاي #printify #طباعة_عند_الطلب #تجارة_إلكترونية #شغل_اونلاين
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/printify-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه برنتيفاي ولمين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-برنتيفاي-ولمين.md) |
-| 2 | الخطط والأسعار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الخطط-والأسعار.md) |
-| 3 | صانع المنتجات وتصميم المنتج | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-03-slides.pdf) · [نص الدرس](lessons/03-صانع-المنتجات-وتصميم-المنتج.md) |
-| 4 | مقدمو الطباعة والتسعير | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-04-slides.pdf) · [نص الدرس](lessons/04-مقدمو-الطباعة-والتسعير.md) |
-| 5 | قنوات البيع والربط | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-05-slides.pdf) · [نص الدرس](lessons/05-قنوات-البيع-والربط.md) |
-| 6 | الطلبات والدفع والشحن | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الطلبات-والدفع-والشحن.md) |
-| 7 | الجودة والعينات والحماية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الجودة-والعينات-والحماية.md) |
-| 8 | البراندنج والنمو وخطة 30 يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v1/printify-lesson-08-slides.pdf) · [نص الدرس](lessons/08-البراندنج-والنمو-وخطة-30-يوم.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | إزاي الطباعة عند الطلب بتشتغل | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-01-slides.pdf) | [نص](lessons/01-إزاي-الطباعة-عند-الطلب-بتشتغل.md) |
+| 2 | Printify ولا Printful: القرار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-02-slides.pdf) | [نص](lessons/02-Printify-ولا-Printful-القرار.md) |
+| 3 | اختيار المنتج والبروفايدر | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-03-slides.pdf) | [نص](lessons/03-اختيار-المنتج-والبروفايدر.md) |
+| 4 | التصميم والموك أب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-04-slides.pdf) | [نص](lessons/04-التصميم-والموك-أب.md) |
+| 5 | ربط المتجر وقناة البيع | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-05-slides.pdf) | [نص](lessons/05-ربط-المتجر-وقناة-البيع.md) |
+| 6 | التسعير والهامش بأرقام | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-06-slides.pdf) | [نص](lessons/06-التسعير-والهامش-بأرقام.md) |
+| 7 | الطلبات والشحن والمرتجعات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-07-slides.pdf) | [نص](lessons/07-الطلبات-والشحن-والمرتجعات.md) |
+| 8 | التسويق والقياس وخطة 30 يوم | 7 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/printify-v2/printify-lesson-08-slides.pdf) | [نص](lessons/08-التسويق-والقياس-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/printify-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ابنِ منتجك في ورك بوك: جدول تكلفة وهامش، مقارنة بروفايدرات، صفحة بتصميم و4 موك أب، قرار خطة الاشتراك، آلة تسعير وأرضية، روتين طلبات ورد جاهز، وخطة 30 يوم بمؤشرات. معيار النجاح: منتج منشور على قناة واحدة وطلب تجريبي ناجح وهامش موجب.
+
+## المصادر العامة
+
+- Printify — Pricing — https://printify.com/pricing/
+- Printify — How it works — https://printify.com/how-it-works/
+- Printify — Shipping rates — https://printify.com/shipping-rates/
+- Printful — Pricing — https://www.printful.com/pricing
+- Printful — Shipping speeds & pricing — https://www.printful.com/shipping
+- Etsy — Fees & Payments Policy — https://www.etsy.com/legal/fees/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
