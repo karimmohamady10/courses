@@ -1,44 +1,74 @@
-# كورس كالندلي
+# Calendly للمتاجر — حجز بلا إيميلات
 
-**Course:** Calendly  ·  **Lessons:** 8
+> 8 دروس لتقويم بيحجز ويحضر ويبيع
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1taq2cZajVuLHZGzMJtns0AucAyJiaaNr)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 6–10 ساعات تطبيق |
+| **المتطلبات** | حساب Calendly مجاني وتقويم Google أو Outlook |
+| **آخر تحديث** | 28 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس كالندلي الكامل: 8 دروس
+- صاحب متجر إلكتروني
+- فريلانسر بيبيع استشارات
+- فريق بيع صغير
+- مسؤول خدمة عملاء
 
-هتتعلم:
-1. أنواع الأحداث Event Types
-2. ربط التقويم
-3. أوقات التوفر
-4. الضبط الدقيق والـ Buffers
-5. أسئلة الضيف
-6. مشاركة رابط الحجز
-7. الأتمتة Automations
-8. Round Robin وخطة 30 يوم
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي calendly.com/help بتاريخ 25 نوفمبر 2026. الأرقام بتتغير، وراجع الموقع الرسمي.
+1. تفهم أجزاء Calendly
+2. تصمم حدث بيبيع
+3. تظبط توفّر محمي
+4. توزع روابط بذكاء
+5. تقلل الغياب
+6. تقرر الدفع
+7. توزع على الفريق
+8. تحسب التكلفة وتخطط
 
-#كالندلي #calendly #حجز_مواعيد #جدولة #إنتاجية
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/calendly-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | أنواع الأحداث | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-01-slides.pdf) · [نص الدرس](lessons/01-أنواع-الأحداث.md) |
-| 2 | ربط التقويم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-02-slides.pdf) · [نص الدرس](lessons/02-ربط-التقويم.md) |
-| 3 | أوقات التوفر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-03-slides.pdf) · [نص الدرس](lessons/03-أوقات-التوفر.md) |
-| 4 | الضبط الدقيق والـBuffers | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الضبط-الدقيق-والـBuffers.md) |
-| 5 | أسئلة الضيف | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-05-slides.pdf) · [نص الدرس](lessons/05-أسئلة-الضيف.md) |
-| 6 | مشاركة الرابط | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-06-slides.pdf) · [نص الدرس](lessons/06-مشاركة-الرابط.md) |
-| 7 | الأتمتة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الأتمتة.md) |
-| 8 | Round Robin وخطة 30 يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v1/calendly-lesson-08-slides.pdf) · [نص الدرس](lessons/08-Round-Robin-وخطة-30-يوم.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | إزاي Calendly بيفكر | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-01-slides.pdf) | [نص](lessons/01-إزاي-Calendly-بيفكر.md) |
+| 2 | تصميم نوع الحدث | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-02-slides.pdf) | [نص](lessons/02-تصميم-نوع-الحدث.md) |
+| 3 | التوفّر والفواصل | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-03-slides.pdf) | [نص](lessons/03-التوفّر-والفواصل.md) |
+| 4 | صفحة الحجز والروابط | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-04-slides.pdf) | [نص](lessons/04-صفحة-الحجز-والروابط.md) |
+| 5 | الأتمتة والتذكير | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-05-slides.pdf) | [نص](lessons/05-الأتمتة-والتذكير.md) |
+| 6 | الدفع والاستشارات المدفوعة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-06-slides.pdf) | [نص](lessons/06-الدفع-والاستشارات-المدفوعة.md) |
+| 7 | الفريق والتوزيع | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-07-slides.pdf) | [نص](lessons/07-الفريق-والتوزيع.md) |
+| 8 | القياس والتكلفة وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/calendly-v2/calendly-lesson-08-slides.pdf) | [نص](lessons/08-القياس-والتكلفة-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/calendly-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ابنِ نظامك في ورك بوك: حدثان باسم بفايدة وأسئلة، جدول توفّر بفواصل وحد يومي، صفحة حجز مفحوصة على الموبايل، أربع رسائل تذكير، قرار دفع بسياسة، قواعد توزيع للفريق، تقرير حضور، وحساب تكلفة وخطة 30 يوم. معيار النجاح: حجوزات حقيقية وحضور مقاس.
+
+## المصادر العامة
+
+- Calendly — Pricing — https://calendly.com/pricing
+- Calendly — Features — https://calendly.com/features
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
