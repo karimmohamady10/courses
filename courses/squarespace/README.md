@@ -1,65 +1,73 @@
-# كورس سكويرسبيس
+# Squarespace من الصفر
 
-**Course:** Squarespace  ·  **Lessons:** 8
+> من الباقة لأول مبيعة — 8 دروس لبناء متجر على Squarespace
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1ySBJNVL6z9COAG54xsgCuh9nsMGoCSST)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس سكويرسبيس الكامل: اعمل متجرك على Squarespace من الصفر للاحتراف
+- صاحب علامة عايز موقع بيع شكله احترافي
+- مبتدئ عايز يبدأ بسرعة بدون فريق تقني
+- صاحب خدمة أو دورة عايز يبيع أونلاين
+- فريلانسر بيبني مواقع بيع للعملاء
 
-== وصف الكورس التسويقي ==
-عايز متجر إلكتروني شكله يخطف العين من أول ثانية، من غير ما تكتب سطر كود واحد؟ كورس سكويرسبيس بياخدك من التسجيل لحد متجر لايف بيبيع منتجات وخدمات وكورسات وعضويات، بأسلوب عملي مصري خطوة بخطوة.
+## هتطلع منه بإيه
 
-سكويرسبيس من أشهر منصات بناء المواقع والمتاجر في العالم، ومشهورة بإن قوالبها الأجمل على الإطلاق. استضافة مدارة بالكامل، منتجات غير محدودة، أدوات ذكاء اصطناعي مدمجة في كل الخطط، وتجربة مجانية أربعتاشر يوم من غير بطاقة ائتمان. الخطط الجديدة أربعة: بيسك بخمسة وعشرين دولار شهريا (تسعتاشر بالسنوي)، وكور بتسعة وتلاتين (تسعة وعشرين بالسنوي) وصفر رسوم بيع، وبلس بخمسة وستين، وأدفانسد بمية تسعة وتلاتين بأقل رسوم معالجة. والدفع السنوي معاه دومين مجاني سنة كاملة.
+1. تختار الباقة وتفهم رسوم المعاملات
+2. تبني هيكل الموقع وتضيف منتجات
+3. تصمم رئيسية بتقود للشراء
+4. تفعّل الدفع وتضبط الضرائب
+5. تبني ملف شحن ومناطق وأسعار
+6. تدير الطلبات والمخزون والإرجاع
+7. تبني حملة وتستخدم التحليلات
+8. تأمن الحساب والدومين وتخطط 30 يوم
 
-== إيه اللي هتتعلمه في الكورس ==
-الدرس 1: ليه سكويرسبيس والبداية الصح، المميزات والحدود بصراحة.
-الدرس 2: الخطط والأسعار والرسوم، ومعادلة اختيار الخطة الأوفر ليك.
-الدرس 3: إنشاء الموقع والمتجر، من التسجيل للنشر في ساعة واحدة.
-الدرس 4: المنتجات والمخزون، الأنواع الأربعة والوصف بالذكاء الاصطناعي.
-الدرس 5: طرق الدفع، البوابات المتاحة والرسوم والحل العملي من مصر.
-الدرس 6: الشحن والضرائب، الأسعار الحية والملصقات والأخطاء الشائعة.
-الدرس 7: الطلبات والعملاء، الإدارة اليومية ونقاط البيع من موبايلك.
-الدرس 8: التسويق والقنوات، السيو والإيميل وجوجل شوبينج وخطة تسعين يوم.
+## محتويات الحزمة
 
-== مميزات الكورس ==
-شرح عملي مصري بسيط، من غير مصطلحات معقدة.
-فيديوهات قصيرة مركزة، كل درس مقسم لأجزاء سهلة المتابعة.
-ملفات مرفقة مع كل درس: صور اللوحات التعليمية، وملف PDF، وملف تعديل مفتوح المصدر، ونص الشرح كامل، وملف نشر جاهز لليوتيوب.
-معلومات محققة من المصادر الرسمية لسكويرسبيس بتاريخ 24 نوفمبر 2026، بما فيها الخطط الجديدة كليا.
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/squarespace-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-== لمن الكورس ده ==
-صاحب براند صغير عايز متجر شكله فخم من أول يوم.
-صانع محتوى أو فنان عايز يبيع شغله ومعرض أعماله في مكان واحد.
-صاحب خدمة عايز حجوزات وفواتير وموقع محترم في نفس المنصة.
-أي حد بيقارن بين منصات المتاجر وعايز يفهم سكويرسبيس بعمق قبل ما يدفع.
+## خريطة الكورس
 
-ملاحظة مهمة: بوابة سكويرسبيس بيمنتس متاحة في تلاتاشر دولة (أمريكا وبريطانيا وكندا وعشر دول أوروبية). من مصر والدول العربية هتشتغل بباي بال، والدرس الخامس شارح الخطة العملية بالتفصيل.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Squarespace إيه والباقات والتكلفة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-01-slides.pdf) | [نص](lessons/01-Squarespace-إيه-والباقات-والتكلفة.md) |
+| 2 | تجهيز الموقع والمنتجات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-02-slides.pdf) | [نص](lessons/02-تجهيز-الموقع-والمنتجات.md) |
+| 3 | التصميم والقالب والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-03-slides.pdf) | [نص](lessons/03-التصميم-والقالب-والصفحة-الرئيسية.md) |
+| 4 | المدفوعات والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-04-slides.pdf) | [نص](lessons/04-المدفوعات-والضرائب.md) |
+| 5 | الشحن: ملفات ومناطق وأسعار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-ملفات-ومناطق-وأسعار.md) |
+| 6 | الطلبات والمخزون والإرجاع | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-06-slides.pdf) | [نص](lessons/06-الطلبات-والمخزون-والإرجاع.md) |
+| 7 | التسويق والتحليلات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-07-slides.pdf) | [نص](lessons/07-التسويق-والتحليلات.md) |
+| 8 | الأمان والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v2/squarespace-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والتوسع-وخطة-30-يوم.md) |
 
-المصادر الرسمية:
-https://www.squarespace.com/pricing
-https://www.squarespace.com/ecommerce-website
-https://support.squarespace.com/hc/en-us/articles/29215717722637
-https://support.squarespace.com/hc/en-us/articles/27853679334157
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه سكويرسبيس والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-سكويرسبيس-والبداية-الصح.md) |
-| 2 | الخطط والأسعار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الخطط-والأسعار.md) |
-| 3 | إنشاء الموقع والمتجر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إنشاء-الموقع-والمتجر.md) |
-| 4 | المنتجات والمخزون | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المنتجات-والمخزون.md) |
-| 5 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-05-slides.pdf) · [نص الدرس](lessons/05-طرق-الدفع.md) |
-| 6 | الشحن والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-والضرائب.md) |
-| 7 | الطلبات والعملاء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء.md) |
-| 8 | التسويق والقنوات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/squarespace-v1/squarespace-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والقنوات.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/squarespace-v1)**
+ابنِ متجر Squarespace جاهز للبيع في ورك بوك: مقارنة باقات وحساب رسوم سنة، هيكل 5 صفحات و3 منتجات و3 تصنيفات، قالب ورسم رئيسية واختبار موبايل، بوابة دفع وضريبة وطلب تجريبي، ملف شحن و3 مناطق وأوزان، دورة طلب وسياسة إرجاع وجرد، 3 شرائح ورسائل و4 مؤشرات وقرار، وتأمين الحساب والدومين وخطة 30 يوم. معيار النجاح: موقع بيفتح وبيبيع بدون مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- Squarespace — Pricing — https://www.squarespace.com/pricing
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
