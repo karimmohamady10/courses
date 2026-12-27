@@ -1,50 +1,74 @@
-# كورس بيج كوميرس
+# BigCommerce من الصفر
 
-**Course:** BigCommerce  ·  **Lessons:** 8
+> من الباقة لأول مبيعة — 8 دروس لبناء متجر BigCommerce بيكسب
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1x2gVWhr6ili_wSpNOx8YLgVKVjNM1Xof)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس بيج كوميرس الكامل: ابني متجرك العالمي من الصفر
+- تاجر بيكبر وعايز منصة تتحمل النمو
+- صاحب أسواق متعددة أو قنوات بيع
+- تاجر B2B بيبيع للشركات
+- فريلانسر بيبني متاجر للعملاء
 
-وصف تسويقي للكورس:
-عايز تطلق متجر إلكتروني عالمي على منصة من الكبار، من غير ما تدفع رسوم على كل عملية بيع؟ كورس بيج كوميرس بياخدك من أول فتح الحساب لحد التسويق والبيع على قنوات متعددة، خطوة بخطوة وبالعربي.
+## هتطلع منه بإيه
 
-إيه اللي هتتعلمه في الكورس؟
-- ليه بيج كوميرس بتنافس الكبار: صفر رسوم معاملات مع مزودي الدفع المدمجين، والتجربة المجانية 15 يوم بدون بطاقة ائتمان.
-- إنشاء المتجر والإعدادات الصح من أول يوم: العملة والمنطقة الزمنية والدومين والصلاحيات.
-- بناء كتالوج منتجات بيبيع: الأسماء والأوصاف والصور والمتغيرات والمخزون والاستيراد بالجملة.
-- تصميم متجر شكله برند من غير كود: مصمم الصفحات بالسحب والإفلات ومعايير اختيار القالب الصح.
-- طرق الدفع: البوابات المدمجة والمحافظ الرقمية والدفع عند الاستلام واختبار الدفع.
-- الشحن والضرائب: مناطق وأسعار ومحرك قواعد الشحن المدمج والشحن المجاني الذكي.
-- إدارة الطلبات والعملاء: مجموعات العملاء والأسعار المخصصة واسترجاع السلات المهجورة المدمج.
-- التسويق والسيو: البيع متعدد القنوات بمزامنة تلقائية، والكوبونات، والإيميل ماركتنج، وخطة 90 يوم كاملة.
+1. تختار الباقة وتحسب التكلفة الكاملة
+2. تضيف منتجات بخيارات وتضبط القنوات
+3. تصمم رئيسية بتقود للشراء
+4. تفعّل بوابة دفع وتضبط الضرائب
+5. تبني مناطق شحن وأسعار
+6. تدير الطلبات والمخزون وبيع B2B
+7. تبني حملة وتقيس كل قناة وتقرا التقارير
+8. تأمن الحساب وتخطط التكاملات والتوسع وخطة 30 يوم
 
-مين الكورس ده ليه؟
-لكل حد عايز يبني متجر إلكتروني احترافي على منصة مستضافة قوية، ويبيع على أكتر من قناة من مكان واحد، ويوفر رسوم المعاملات اللي منصات تانية بتاخدها من كل عملية بيع.
+## محتويات الحزمة
 
-الكورس 8 دروس فيديو بالصوت، ومع كل درس: لوحات PDF ملخصة، وملفات التصميم قابلة للتعديل، ونص الشرح كامل، وملف المصادر الرسمية، وملف نشر جاهز ليوتيوب (عناوين ووصف وهاشتاجات وتاجات).
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/bigcommerce-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-كل المعلومات في الكورس متأكد منها من الموقع الرسمي لبيج كوميرس ومركز مساعدته بتاريخ نوفمبر 2026.
+## خريطة الكورس
 
-## الدروس
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | BigCommerce إيه وإمتى تختارها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-01-slides.pdf) | [نص](lessons/01-BigCommerce-إيه-وإمتى-تختارها.md) |
+| 2 | المنتجات والقنوات والتصنيفات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-02-slides.pdf) | [نص](lessons/02-المنتجات-والقنوات-والتصنيفات.md) |
+| 3 | التصميم والقالب والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-03-slides.pdf) | [نص](lessons/03-التصميم-والقالب-والصفحة-الرئيسية.md) |
+| 4 | المدفوعات والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-04-slides.pdf) | [نص](lessons/04-المدفوعات-والضرائب.md) |
+| 5 | الشحن والمناطق والأسعار | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-والمناطق-والأسعار.md) |
+| 6 | الطلبات والمخزون وبيع B2B | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-06-slides.pdf) | [نص](lessons/06-الطلبات-والمخزون-وبيع-B2B.md) |
+| 7 | التسويق والقنوات والتقارير | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-07-slides.pdf) | [نص](lessons/07-التسويق-والقنوات-والتقارير.md) |
+| 8 | الأمان والتكاملات والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v2/bigcommerce-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والتكاملات-والتوسع-وخطة-30-يوم.md) |
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه بيج كوميرس والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-بيج-كوميرس-والبداية-الصح.md) |
-| 2 | إنشاء المتجر والإعداد | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-02-slides.pdf) · [نص الدرس](lessons/02-إنشاء-المتجر-والإعداد.md) |
-| 3 | المنتجات والتصنيفات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-03-slides.pdf) · [نص الدرس](lessons/03-المنتجات-والتصنيفات.md) |
-| 4 | التصميم والقوالب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-04-slides.pdf) · [نص الدرس](lessons/04-التصميم-والقوالب.md) |
-| 5 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-05-slides.pdf) · [نص الدرس](lessons/05-طرق-الدفع.md) |
-| 6 | الشحن والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-والضرائب.md) |
-| 7 | الطلبات والعملاء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء.md) |
-| 8 | التسويق والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/bigcommerce-v1/bigcommerce-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والسيو.md) |
+## إزاي تدرس الكورس
 
-## تنزيل الفيديوهات
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## التقييم
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/bigcommerce-v1)**
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المشروع النهائي
+
+ابنِ متجر BigCommerce جاهز للبيع في ورك بوك: مقارنة باقات وتكلفة سنة، 3 منتجات بخيارات ومخزون وقناة و3 تصنيفات، قالب ورسم رئيسية واختبار موبايل، بوابة وضريبة وطلب تجريبي، 3 مناطق شحن وطريقتان وأوزان، دورة طلب وسياسة إرجاع وقائمة أسعار B2B، 3 شرائح ورسائل و4 مؤشرات وقرار، وتأمين الحساب وخطة 30 يوم. معيار النجاح: متجر يفتح ويبيع بدون مساعدة.
+
+## المصادر العامة
+
+- BigCommerce — Pricing — https://www.bigcommerce.com/pricing/
+- BigCommerce — Features — https://www.bigcommerce.com/features/
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
