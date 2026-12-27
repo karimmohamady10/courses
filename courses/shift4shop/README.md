@@ -1,64 +1,73 @@
-# كورس شيفت فور شوب
+# Shift4Shop من الصفر
 
-**Course:** Shift4Shop  ·  **Lessons:** 8
+> من الباقة المجانية لأول مبيعة — 8 دروس لبناء متجر على Shift4Shop
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1oBM9zINwpeIBLzkNOrxkNSmgP6axY7Qb)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس شيفت فور شوب الكامل: اعمل متجرك على Shift4Shop من الصفر للاحتراف
+- صاحب مشروع صغير عايز متجر كامل بميزانية صفر
+- مبتدئ عايز متجر بمدفوعات وشحن من أول يوم
+- صاحب علامة بيبيع منتجات ملموسة
+- فريلانسر بيبني متاجر للعملاء
 
-== وصف الكورس التسويقي ==
-منصة متاجر عريقة من أيام تريدي كارت، اشترتها عملاقة المدفوعات شيفت فور، وبقت تديك كل حاجة مدمجة: منتجات غير محدودة، ومستخدمين غير محدودين، وشحن حي، وبرنامج ولاء، وحماية كاونت من الاحتيال، ومية قالب مجاني، ودومين واس اس ال مجانا. والأغرب: الموقع الرسمي نفسه بيعرض تلات أسعار مختلفة. الكورس ده بيفك اللغز ده كله، بأسلوب عملي مصري خطوة بخطوة.
+## هتطلع منه بإيه
 
-الحقيقة باختصار: خطة إند تو إند بواحد وأربعين دولار شهريا غير محدودة بالكامل مع خصم عشرة في المية للدفع السنوي، أو رسوم منصة صفر لو عالجت مدفوعاتك من خلال شيفت بنسبة اتنين وتسعة من عشرة في المية زياد تلاتين سنت، أو متين وتسعة وعشرين دولار لو استخدمت بوابة خارجية. والأهلية للعرض المجاني مرتبطة بدولة نشاطك، والكورس بيشرح إزاي تتأكد قبل ما تبني خططك.
+1. تفهم الباقة المجانية وشروطها
+2. تجهّز المتجر والمنتجات
+3. تصمم قالب ورئيسية بتقود للشراء
+4. تفعّل الدفع وتضبط الضرائب
+5. تضبط الشحن والمناطق والأسعار
+6. تدير الطلبات والمخزون والتجهيز
+7. تبني قناة تسويق وتقرا التحليلات
+8. تأمّن المتجر وتخطط 30 يوم
 
-== إيه اللي هتتعلمه في الكورس ==
-الدرس 1: ليه شيفت فور شوب والبداية الصح، التاريخ والفلسفة والمقارنات.
-الدرس 2: الخطط والأسعار والحقيقة الكاملة، فك لغز الأسعار التلاتة وشرط الأهلية.
-الدرس 3: إنشاء الحساب والمتجر، من التسجيل وفحص الدولة لأول قالب.
-الدرس 4: المنتجات والمخزون، المتغيرات والاستيراد بالجملة والمنتجات الرقمية.
-الدرس 5: طرق الدفع، معالجة شيفت وباي بال والبوابات الخارجية والدفع عند الاستلام.
-الدرس 6: الشحن والطلبات، الشحن الحي ومناطق الشحن ودورة الطلب والمرتجعات.
-الدرس 7: العملاء والمميزات المدمجة، المجموعات وبرنامج الولاء والسلة المتروكة.
-الدرس 8: التسويق والهجرة والنمو، السيو والكوبونات والهجرة المجانية وخطة تسعين يوم.
+## محتويات الحزمة
 
-== مميزات الكورس ==
-شرح عملي مصري بسيط، من غير مصطلحات معقدة.
-فيديوهات قصيرة مركزة، كل درس مقسم لأجزاء سهلة المتابعة.
-ملفات مرفقة مع كل درس: صور اللوحات التعليمية، وملف PDF، وملف تعديل مفتوح المصدر، ونص الشرح كامل، وملف نشر جاهز لليوتيوب.
-معلومات محققة من المصادر الرسمية لشيفت فور شوب بتاريخ 24 نوفمبر 2026.
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/shift4shop-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-== لمن الكورس ده ==
-صاحب متجر في أمريكا أو كندا عايز يوفر اشتراكات المنصات ويعالج مدفوعاته من مكان واحد.
-صاحب كتالوج كبير زهق من حدود المنتجات والمستخدمين في المنصات التانية.
-فريق عمل محتاج مستخدمين غير محدودين بصلاحيات مختلفة من غير رسوم إضافية.
-أي حد بيقارن بين منصات المتاجر وعايز يفهم نموذج شيفت فور شوب الغريب قبل ما يلتزم.
+## خريطة الكورس
 
-ملاحظة مهمة: العرض المجاني مرتبط بأهلية دولتك ومعالجة مدفوعاتك عبر شيفت. لو نشاطك في مصر أو الدول العربية، الدرس التاني والتالت شارحين سيناريوهاتك الحقيقية وإزاي تتأكد من التسعيرة كتابيا قبل الالتزام.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Shift4Shop إيه والباقة المجانية وشروطها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-01-slides.pdf) | [نص](lessons/01-Shift4Shop-إيه-والباقة-المجانية-وشروطها.md) |
+| 2 | تجهيز المتجر والمنتجات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-02-slides.pdf) | [نص](lessons/02-تجهيز-المتجر-والمنتجات.md) |
+| 3 | التصميم والقالب والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-03-slides.pdf) | [نص](lessons/03-التصميم-والقالب-والصفحة-الرئيسية.md) |
+| 4 | المدفوعات والضرائب | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-04-slides.pdf) | [نص](lessons/04-المدفوعات-والضرائب.md) |
+| 5 | الشحن والمناطق وأسعار التوصيل | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-05-slides.pdf) | [نص](lessons/05-الشحن-والمناطق-وأسعار-التوصيل.md) |
+| 6 | الطلبات والمخزون والتجهيز | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-06-slides.pdf) | [نص](lessons/06-الطلبات-والمخزون-والتجهيز.md) |
+| 7 | التسويق والتحليلات على المنصة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-07-slides.pdf) | [نص](lessons/07-التسويق-والتحليلات-على-المنصة.md) |
+| 8 | الأمان والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v2/shift4shop-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والتوسع-وخطة-30-يوم.md) |
 
-المصادر الرسمية:
-https://www.shift4shop.com/
-https://www.shift4shop.com/ecommerce-payments.html
-https://www.shift4shop.com/support/
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه شيفت فور شوب والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-شيفت-فور-شوب-والبداية-الصح.md) |
-| 2 | الخطط والأسعار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الخطط-والأسعار.md) |
-| 3 | إنشاء الحساب والمتجر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إنشاء-الحساب-والمتجر.md) |
-| 4 | المنتجات والمخزون | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المنتجات-والمخزون.md) |
-| 5 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-05-slides.pdf) · [نص الدرس](lessons/05-طرق-الدفع.md) |
-| 6 | الشحن والطلبات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-والطلبات.md) |
-| 7 | العملاء والمميزات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-07-slides.pdf) · [نص الدرس](lessons/07-العملاء-والمميزات.md) |
-| 8 | التسويق والهجرة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/shift4shop-v1/shift4shop-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والهجرة.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/shift4shop-v1)**
+ابنِ متجر Shift4Shop جاهز للبيع في ورك بوك: تسجيل وتفعيل الباقة وفهم شروط المعالج، هيكل 5 صفحات و3 منتجات بصور وأوصاف، قالب ورئيسية بتلات أسئلة واختبار موبايل، معالج دفع وضريبة وطلب تجريبي كامل، 3 مناطق شحن بأسعار ومدة وهامش محسوب، حالات طلب وحدود مخزون وروتين يومي، تحليلات وقناة واحدة وتقرير أسبوعي، وقائمة أمان ونسخة احتياطية وخطة 30 يوم. معيار النجاح: متجر بيفتح وبيقبل دفع ويشحن بدون مساعدة.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+- Shift4Shop — Pricing — https://www.shift4shop.com/pricing.htm
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
