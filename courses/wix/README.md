@@ -1,67 +1,74 @@
-# كورس-ويكس
+# Wix من الصفر
 
-**Course:** Wix  ·  **Lessons:** 8
+> من القالب لأول مبيعة — 8 دروس لبناء متجر Wix بيكسب
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1k1nuVezXJealufMJp88TUxpTe9StglUx)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | منتج أو فكرة منتج. مفيش خبرة تقنية مطلوبة |
+| **آخر تحديث** | 27 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس ويكس - ابنِ متجرك الإلكتروني بالكامل من الصفر
+- مبتدئ عايز يبدأ متجر بسرعة بدون فريق تقني
+- صاحب نشاط عنده موقع Wix وعايز يضيف بيع
+- فريلانسر بيبني متاجر للعملاء على Wix
+- تاجر عايز متجر بسيط وتصميم بصري سهل
 
-وصف الكورس:
+## هتطلع منه بإيه
 
-عايز تفتح متجرك الإلكتروني من غير مبرمج ومن غير مصاريف تطوير بآلاف الدولارات؟ الكورس ده بياخدك من أول فكرة المتجر لحد خطة تسويق كاملة بتسعين يوم، كل ده على منصة ويكس، واحدة من أسهل منصات بناء المتاجر في العالم.
+1. تختار الباقة وتحسب التكلفة الكاملة
+2. تبني هيكل الموقع وتضيف منتجات كاملة
+3. تصمم رئيسية بتقود للشراء
+4. تفعّل الدفع وتبني مناطق شحن
+5. تدير الطلبات والمخزون والتطبيقات
+6. تستخدم الكوبونات واستعادة السلات والإيميلات وSEO
+7. تقرا التقارير وتحدد الأولوية
+8. تأمن الحساب والدومين وتخطط 30 يوم
 
-الكورس عملي ومباشر: كل درس فيه الشرح خطوة بخطوة، وخطة عمل في نهايته، وملف مصادر رسمي، وملف نشر جاهز لأي حد عايز يعيد تقديم المحتوى على يوتيوب.
+## محتويات الحزمة
 
-هتتعلم في الكورس:
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/wix-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-الدرس الأول: ليه ويكس والبداية الصح، إنشاء الحساب واختيار الخطة المناسبة والتعرف على لوحة التحكم.
-الدرس التاني: المنتجات والمتجر، إضافة منتجاتك بصور وأوصاف تبيع وإدارة المخزون.
-الدرس التالت: التصميم والقوالب، اختيار قالب مناسب وتخصيصه لشكل برند احترافي.
-الدرس الرابع: طرق الدفع، ربط وسائل الدفع المتاحة في بلدك وتجهيز متجرك لاستقبال الفلوس.
-الدرس الخامس: الشحن والضرائب، مناطق الشحن وقواعد الأسعار والشحن المجاني المحسوب.
-الدرس السادس: التطبيقات والتوسع، اختيار تطبيقات سوق ويكس اللي بتزود مبيعاتك من غير ما تبطئ موقعك.
-الدرس السابع: الطلبات والعملاء، نظام إدارة الطلبات والمرتجعات وبناء قاعدة عملاء متكررة.
-الدرس التامن: التسويق والسيو، الظهور في جوجل والتسويق بالمحتوى والإعلانات وخطة تسعين يوم كاملة.
+## خريطة الكورس
 
-مين الكورس ده ليه؟
-أي حد عايز يبدأ بيع أونلاين من غير خبرة تقنية. صاحب منتج يدوي أو برند ناشئ عايز متجر خاص بيه بدل الاعتماد على السوشيال بس. والمسوق اللي عايز يضيف بناء المتاجر لمهاراته.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Wix إيه وإمتى تختارها | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-01-slides.pdf) | [نص](lessons/01-Wix-إيه-وإمتى-تختارها.md) |
+| 2 | تجهيز الموقع والمنتجات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-02-slides.pdf) | [نص](lessons/02-تجهيز-الموقع-والمنتجات.md) |
+| 3 | التصميم والقالب والصفحة الرئيسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-03-slides.pdf) | [نص](lessons/03-التصميم-والقالب-والصفحة-الرئيسية.md) |
+| 4 | المدفوعات والشحن | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-04-slides.pdf) | [نص](lessons/04-المدفوعات-والشحن.md) |
+| 5 | الطلبات والمخزون والتطبيقات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-05-slides.pdf) | [نص](lessons/05-الطلبات-والمخزون-والتطبيقات.md) |
+| 6 | التسويق: كوبونات وسلات وإيميلات وSEO | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-06-slides.pdf) | [نص](lessons/06-التسويق-كوبونات-وسلات-وإيميلات-وSEO.md) |
+| 7 | التقارير والتحليلات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-07-slides.pdf) | [نص](lessons/07-التقارير-والتحليلات.md) |
+| 8 | الأمان والدومين والتوسع وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v2/wix-lesson-08-slides.pdf) | [نص](lessons/08-الأمان-والدومين-والتوسع-وخطة-30-يوم.md) |
 
-مميزات الكورس:
-- تمانية دروس فيديو كاملة بجودة عالية.
-- لوحات مرئية منظمة لكل درس بصيغة بي دي إف.
-- صور اللوحات بجودة عالية لكل درس.
-- ملفات تعديل مضغوطة لكل درس لو حابب تعدل المحتوى.
-- نص الشرح كاملا لكل درس.
-- ملف مصادر رسمي لكل درس بروابط موثقة.
-- ملف نشر جاهز لكل درس: عناوين مقترحة ووصف وهاشتاجات وتاجات وفكرة ثامبنيل.
+## إزاي تدرس الكورس
 
-المصادر الرسمية:
-https://www.wix.com/
-https://www.wix.com/ecommerce/website
-https://www.wix.com/app-market
-https://support.wix.com/
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-ابدأ دلوقتي، متجرك الأول ممكن يكون شغال قبل نهاية الأسبوع.
+## التقييم
 
-## الدروس
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه ويكس والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-ويكس-والبداية-الصح.md) |
-| 2 | المنتجات والمتجر | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-02-slides.pdf) · [نص الدرس](lessons/02-المنتجات-والمتجر.md) |
-| 3 | التصميم والقوالب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التصميم-والقوالب.md) |
-| 4 | طرق الدفع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-04-slides.pdf) · [نص الدرس](lessons/04-طرق-الدفع.md) |
-| 5 | الشحن والضرائب | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الشحن-والضرائب.md) |
-| 6 | التطبيقات والتوسع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التطبيقات-والتوسع.md) |
-| 7 | الطلبات والعملاء | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الطلبات-والعملاء.md) |
-| 8 | التسويق والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/wix-v1/wix-lesson-08-slides.pdf) · [نص الدرس](lessons/08-التسويق-والسيو.md) |
+## المشروع النهائي
 
-## تنزيل الفيديوهات
+ابنِ متجر Wix جاهز للبيع في ورك بوك: مقارنة باقات وتكلفة سنة، هيكل 5 صفحات و3 منتجات و3 مجموعات وسياسات، قالب ورسم رئيسية واختبار موبايل، طريقتا دفع و3 مناطق شحن وشرط شحن مجاني وطلب تجريبي، دورة طلب وحد تنبيه ومراجعة تطبيقات وسياسة إرجاع، كوبون بقيود و3 رسائل سلة وعنوان SEO، 4 مؤشرات وقرار، وتأمين الحساب والدومين وخطة 30 يوم. معيار النجاح: متجر Wix يفتح ويبيع بدون مساعدة.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المصادر العامة
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/wix-v1)**
+- Wix — Plans and pricing — https://www.wix.com/plans
+- Wix — Help Center: Wix Stores — https://support.wix.com/en/wix-stores
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
