@@ -17,6 +17,7 @@
 |---|---|---|
 | [الميديا باينج من الصفر](courses/media-buying-foundations/README.md) | 8 | [إصدار v2](https://github.com/karimmohamady10/courses/releases/tag/media-buying-foundations-v2) |
 | [التجارة الإلكترونية من الصفر](courses/ecommerce-basics/README.md) | 8 | [إصدار v2](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-basics-v2) |
+| [الميديا باينج المتقدم](courses/media-buying-advanced/README.md) | 8 | [إصدار v2](https://github.com/karimmohamady10/courses/releases/tag/media-buying-advanced-v2) |
 
 ## الكورسات
 
