@@ -1,44 +1,74 @@
-# كورس سلاك
+# Slack للفرق — مساحة عمل مش شات
 
-**Course:** Slack  ·  **Lessons:** 8
+> 8 دروس لتنظيم فريق وشركاء في مكان واحد
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1D_J-suZPYUsQVdIDEe4VnM2JSZ-js7mL)
+| | |
+|---|---|
+| **المستوى** | مبتدئ |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 6–10 ساعات تطبيق |
+| **المتطلبات** | مساحة Slack مجانية (الخطة المجانية كافية للكورس) |
+| **آخر تحديث** | 28 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس سلاك الكامل: 8 دروس
+- صاحب متجر إلكتروني
+- فريق صغير
+- فريلانسر بيشتغل مع شركاء
+- مسؤول تشغيل
 
-هتتعلم:
-1. القنوات Channels
-2. إنشاء قناة
-3. الـ Threads
-4. الإشعارات
-5. البحث Search
-6. الـ Huddles
-7. الـ Canvas
-8. الـ Workflows وخطة 30 يوم
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي slack.com/help بتاريخ 25 نوفمبر 2026. الأرقام بتتغير، وراجع الموقع الرسمي.
+1. تفهم الـworkspace
+2. تبني بنية قنوات
+3. تكتب رسالة تتنفذ
+4. تستخدم التطبيقات
+5. تظبط قناة شريك
+6. تنظم المعرفة
+7. تكتب قواعد فريق
+8. تحسب التكلفة وتخطط
 
-#سلاك #slack #تواصل_الفريق #إنتاجية #عمل_عن_بعد
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/slack-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | القنوات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-01-slides.pdf) · [نص الدرس](lessons/01-القنوات.md) |
-| 2 | إنشاء قناة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-02-slides.pdf) · [نص الدرس](lessons/02-إنشاء-قناة.md) |
-| 3 | الـThreads | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الـThreads.md) |
-| 4 | الإشعارات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الإشعارات.md) |
-| 5 | البحث | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-05-slides.pdf) · [نص الدرس](lessons/05-البحث.md) |
-| 6 | الـHuddles | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الـHuddles.md) |
-| 7 | الـCanvas | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الـCanvas.md) |
-| 8 | الـWorkflows وخطة 30 يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v1/slack-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الـWorkflows-وخطة-30-يوم.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | إزاي Slack بيفكر | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-01-slides.pdf) | [نص](lessons/01-إزاي-Slack-بيفكر.md) |
+| 2 | بنية القنوات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-02-slides.pdf) | [نص](lessons/02-بنية-القنوات.md) |
+| 3 | المحادثة الصح | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-03-slides.pdf) | [نص](lessons/03-المحادثة-الصح.md) |
+| 4 | التطبيقات والأتمتة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-04-slides.pdf) | [نص](lessons/04-التطبيقات-والأتمتة.md) |
+| 5 | Slack Connect والشركاء | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-05-slides.pdf) | [نص](lessons/05-Slack-Connect-والشركاء.md) |
+| 6 | المعرفة والملفات | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-06-slides.pdf) | [نص](lessons/06-المعرفة-والملفات.md) |
+| 7 | الفريق والتنظيم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-07-slides.pdf) | [نص](lessons/07-الفريق-والتنظيم.md) |
+| 8 | القياس والتكلفة وخطة 30 يوم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/slack-v2/slack-lesson-08-slides.pdf) | [نص](lessons/08-القياس-والتكلفة-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/slack-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ابنِ مساحتك في ورك بوك: بنية 8 قنوات بأوصاف، صفحة قواعد، رسائل بمطلوب وموعد، أتمتة واحدة شغالة، مرجع Canvas وقائمة List، قناة شريك بقواعد، تقرير نشاط، وحساب تكلفة وخطة 30 يوم. معيار النجاح: مساحة مستخدمة أسبوعيا بقواعد مكتوبة.
+
+## المصادر العامة
+
+- Slack — Pricing — https://slack.com/pricing
+- Slack — Features — https://slack.com/features
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
