@@ -1,0 +1,72 @@
+# البيع بالجملة B2B: من المورد للمتاجر
+
+> 8 دروس: يعني إيه بيع جملة ومين المشتري، تجهيز عرض الجملة وسعر الكمية، قايمة أسعار ومستويات خصم، البحث عن متاجر وموزعين، رسالة العرض الأولى للتاجر، العينة والتجربة، شروط الدفع والتحصيل، وإدارة الحساب وتكرار الطلب
+
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~80 دقيقة فيديو · 8–12 ساعة تطبيق |
+| **المتطلبات** | بيحتاج منتج أو مصدر توريد، وقايمة متاجر محتملة، وشيت واحد — ومش محتاج أي أداة مدفوعة |
+| **آخر تحديث** | 29 ديسمبر 2026 |
+
+## الكورس ده لمين
+
+- صاحب منتج عايز يبيع لمتاجر
+- دروب شيبينجر بيدور على طلبات كبيرة
+- موزع صغير
+- وأي حد بيبيع قطعة قطعة وعايز يبيع كرتونة
+
+## هتطلع منه بإيه
+
+1. تفهم بيع الجملة
+2. تحسب سعر الجملة
+3. تبني قايمة أسعار
+4. تلاقي متاجر
+5. تكتب رسالة عرض
+6. تستخدم العينة
+7. تحدد شروط دفع
+8. تدير الحساب
+
+## محتويات الحزمة
+
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/wholesale-b2b-selling-v2-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
+
+## خريطة الكورس
+
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | يعني إيه بيع جملة ومين المشتري | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-01-slides.pdf) | [نص](lessons/01-الجملة.md) |
+| 2 | تجهيز عرض الجملة وسعر الكمية | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-02-slides.pdf) | [نص](lessons/02-العرض.md) |
+| 3 | قايمة أسعار ومستويات خصم | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-03-slides.pdf) | [نص](lessons/03-القايمة.md) |
+| 4 | البحث عن متاجر وموزعين | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-04-slides.pdf) | [نص](lessons/04-البحث.md) |
+| 5 | رسالة العرض الأولى للتاجر | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-05-slides.pdf) | [نص](lessons/05-الرسالة.md) |
+| 6 | العينة والتجربة | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-06-slides.pdf) | [نص](lessons/06-العينة.md) |
+| 7 | شروط الدفع والتحصيل | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-07-slides.pdf) | [نص](lessons/07-الدفع.md) |
+| 8 | إدارة الحساب وتكرار الطلب | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/wholesale-b2b-selling-v2-v2/wholesale-b2b-selling-v2-lesson-08-slides.pdf) | [نص](lessons/08-الحساب.md) |
+
+## إزاي تدرس الكورس
+
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
+
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+سلّم مسار جملة كامل: وصف لنوع المشتري وسبب شرائه، وسعر جملة محسوب من التكلفة والشحن والهامش لخمسة منتجات، وقايمة أسعار بتلات مستويات خصم وشروط مكتوبة وحد أدنى، وقايمة عشرين متجر بمعايير ورقم تواصل ومين بياخد القرار، ورسالة عرض أقل من ست سطور بعرض واحد وسؤال واحد، وخطة عينة محددة الكمية والوقت مع نسبة تحويل، وسياسة دفع بثلاث حالات وحد ائتمان وتنبيه قبل الاستحقاق، وسجل عشرة حسابات بموعد متابعة وقيمة سنوية لكل واحد.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
