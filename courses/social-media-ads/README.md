@@ -1,45 +1,72 @@
-# الكورس العملي - إعلانات السوشيال ميديا
+# إعلانات السوشيال من الصفر: من ميزانية صغيرة لنتيجة
 
-**Course:** Social Media Ads - Practical  ·  **Lessons:** 8
+> 8 دروس: أساسيات الإعلانات، الجمهور والاستهداف، الإبداع والخطاف، النصوص وصفحة الهبوط، الميزانية والمزايدة، القياس والتتبع، التوسع وإعادة الاستهداف، والتشغيل وخطة 30 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1CbkrrayKassJ_pt1OWo-1IQNQ34VN17h)
+| | |
+|---|---|
+| **المستوى** | مبتدئ إلى متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~85 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | مفيش خبرة مطلوبة، بس محتاج منتج أو خدمة وصفحة بسيطة |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-الكورس العملي لإعلانات السوشيال ميديا: 8 دروس
+- صاحب مشروع عايز يعلن بذكاء
+- فريلانسر بيقدم خدمة
+- مسوق بيبدأ في الإعلانات المدفوعة
+- وأي حد بيصرف على إعلانات بلا نتيجة
 
-هتتعلم:
-1. تجهيز الحسابات والربط
-2. وسيلة الدفع والإعدادات والحدود
-3. البيكسل وواجهة التحويلات وربط الموقع
-4. إنشاء أول حملة خطوة بخطوة
-5. بناء الجماهير عمليا
-6. تصميم الإعلان عمليا
-7. النشر والمراجعة وسياسات الإعلانات
-8. قراءة النتايج وتعديل الحملة
+## هتطلع منه بإيه
 
-كل درس فيه فيديو شرح، لوحات شرح PDF، وملف مصادر.
-المعلومات والأرقام بتتغير مع الوقت، راجع الصفحة الرسمية للمنصة.
+1. تفهم هيكل الحملة والهدف
+2. تبني جمهور دقيق
+3. تكتب خطاف وإبداع بيوقف السكرول
+4. تبني صفحة بتحول
+5. توزع ميزانية بحكمة
+6. تقرأ الأرقام وتقيس العائد
+7. توسع بأمان
+8. تبني سير عمل وخطة 30 يوم
 
-#إعلانات_سوشيال_ميديا #ميتا_ادز #ميديا_باينج #تسويق_رقمي #اعلانات_فيسبوك
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/social-media-ads-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | العملي 01 تجهيز الحسابات والربط | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-01-slides.pdf) · [نص الدرس](lessons/01-العملي-01-تجهيز-الحسابات-والربط.md) |
-| 2 | العملي 02 وسيلة الدفع والإعدادات والحدود | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-02-slides.pdf) · [نص الدرس](lessons/02-العملي-02-وسيلة-الدفع-والإعدادات-والحدود.md) |
-| 3 | العملي 03 البيكسل وواجهة التحويلات وربط الموقع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-03-slides.pdf) · [نص الدرس](lessons/03-العملي-03-البيكسل-وواجهة-التحويلات-وربط-الموقع.md) |
-| 4 | العملي 04 إنشاء أول حملة خطوة بخطوة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-04-slides.pdf) · [نص الدرس](lessons/04-العملي-04-إنشاء-أول-حملة-خطوة-بخطوة.md) |
-| 5 | العملي 05 بناء الجماهير عمليا | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-05-slides.pdf) · [نص الدرس](lessons/05-العملي-05-بناء-الجماهير-عمليا.md) |
-| 6 | العملي 06 تصميم الإعلان عمليا | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-06-slides.pdf) · [نص الدرس](lessons/06-العملي-06-تصميم-الإعلان-عمليا.md) |
-| 7 | العملي 07 النشر والمراجعة وسياسات الإعلانات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-07-slides.pdf) · [نص الدرس](lessons/07-العملي-07-النشر-والمراجعة-وسياسات-الإعلانات.md) |
-| 8 | العملي 08 قراءة النتايج وتعديل الحملة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v1/social-media-ads-lesson-08-slides.pdf) · [نص الدرس](lessons/08-العملي-08-قراءة-النتايج-وتعديل-الحملة.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | أساسيات إعلانات السوشيال | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-01-slides.pdf) | [نص](lessons/01-أساسيات-الإعلانات.md) |
+| 2 | الجمهور والاستهداف | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-02-slides.pdf) | [نص](lessons/02-الجمهور-والاستهداف.md) |
+| 3 | الإبداع: الخطاف والصورة والفيديو | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-03-slides.pdf) | [نص](lessons/03-الإبداع-والخطاف.md) |
+| 4 | النصوص وصفحة الهبوط | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-04-slides.pdf) | [نص](lessons/04-النصوص-والهبوط.md) |
+| 5 | الميزانية والمزايدة | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-05-slides.pdf) | [نص](lessons/05-الميزانية-والمزايدة.md) |
+| 6 | القياس والتتبع | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-06-slides.pdf) | [نص](lessons/06-القياس-والتتبع.md) |
+| 7 | التوسع وإعادة الاستهداف | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-07-slides.pdf) | [نص](lessons/07-التوسع-وإعادة-الاستهداف.md) |
+| 8 | التشغيل: سير عمل وخطة 30 يوم | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-media-ads-v2/social-media-ads-lesson-08-slides.pdf) | [نص](lessons/08-التشغيل-وخطة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/social-media-ads-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+حملة جاهزة: هدف مكتوب وجمهور دقيق بوصف واستثناء، وثلاث خطافات ونسختين للاختبار، وصفحة بدعوة واحدة ودليل، وخطة ميزانية بسقف ومعيار إيقاف، وتتبع مفعّل وتقرير أسبوعي، ومسار إعادة استهداف بأربع مراحل، وسير عمل أسبوعي وخطة 30 يوم.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
