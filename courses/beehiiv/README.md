@@ -1,44 +1,72 @@
-# كورس بيهيف
+# beehiiv: من أول نشرة لقائمة بريدية بتكبر
 
-**Course:** beehiiv  ·  **Lessons:** 8
+> 8 دروس: بداية القائمة، هوية النشرة والعدد الأول، جمع المشتركين، الترحيب والتشغيل الآلي، محتوى مستمر، التوصيات والشراكات، التسييل، وخطة 30 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1k7ulKuSKIyshh5yF9jdH3VN1NAgCTHBG)
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج موضوع تعرفه كويس وعايز تبني قائمة بريدية بتشتغل ليك |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس بيهيف (beehiiv) الكامل: 8 دروس لبناء نشرتك البريدية وموقعك ومنتجاتك
+- صاحب مشروع عايز قائمة بريدية
+- كاتب عايز يبني جمهور
+- مسوق محتوى
+- فريلانسر بيقدم نشرة لعميل
 
-هتتعلم:
-1. ليه بيهيف ولمين تناسب
-2. الخطط والأسعار
-3. النشرة والإرسال والاختبار
-4. الموقع والذكاء الاصطناعي
-5. المنتجات الرقمية
-6. الاشتراكات والمجتمع
-7. النمو والأتمتة والتكاملات
-8. الفريق وخطة تلاتين يوم
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي beehiiv.com بتاريخ 25 نوفمبر 2026. الأسعار بالدولار وبتتغير مع عدد المشتركين.
+1. تبدأ نشرة
+2. تبني هوية
+3. تجمع مشتركين
+4. تظبط ترحيب
+5. تكتب بانتظام
+6. تبني شراكات
+7. تسيّل بذكاء
+8. تخطط 30 يوم
 
-#بيهيف #beehiiv #نشرة_بريدية #صناع_المحتوى #شغل_اونلاين
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/beehiiv-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه بيهيف ولمين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-بيهيف-ولمين.md) |
-| 2 | الخطط والأسعار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الخطط-والأسعار.md) |
-| 3 | النشرة والإرسال والاختبار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-03-slides.pdf) · [نص الدرس](lessons/03-النشرة-والإرسال-والاختبار.md) |
-| 4 | الموقع والذكاء الاصطناعي | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الموقع-والذكاء-الاصطناعي.md) |
-| 5 | المنتجات الرقمية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-05-slides.pdf) · [نص الدرس](lessons/05-المنتجات-الرقمية.md) |
-| 6 | الاشتراكات والمجتمع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الاشتراكات-والمجتمع.md) |
-| 7 | النمو والأتمتة والتكاملات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-07-slides.pdf) · [نص الدرس](lessons/07-النمو-والأتمتة-والتكاملات.md) |
-| 8 | الفريق وخطة النمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v1/beehiiv-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الفريق-وخطة-النمو.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | beehiiv وبناء قائمة بريدية | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-01-slides.pdf) | [نص](lessons/01-بداية-قائمة-beehiiv.md) |
+| 2 | هوية النشرة والعدد الأول | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-02-slides.pdf) | [نص](lessons/02-هوية-نشرة-beehiiv.md) |
+| 3 | جمع المشتركين | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-03-slides.pdf) | [نص](lessons/03-جذب-مشتركين-beehiiv.md) |
+| 4 | الترحيب والتشغيل الآلي | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-04-slides.pdf) | [نص](lessons/04-ترحيب-وأتمتة-beehiiv.md) |
+| 5 | محتوى مستمر كل أسبوع | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-05-slides.pdf) | [نص](lessons/05-محتوى-نشرة-beehiiv.md) |
+| 6 | التوصيات والشراكات | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-06-slides.pdf) | [نص](lessons/06-شراكات-نشرة-beehiiv.md) |
+| 7 | التسييل والاشتراكات المدفوعة | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-07-slides.pdf) | [نص](lessons/07-تسييل-نشرة-beehiiv.md) |
+| 8 | خطة 30 يوم وقياس | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/beehiiv-v2/beehiiv-lesson-08-slides.pdf) | [نص](lessons/08-خطة-نشرة-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/beehiiv-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+نشرة جاهزة للنمو: هوية ووعد واضح، عدد أول ببنية ثابتة، صفحة اشتراك مختبرة، ترحيب وأتمتة، بنك أفكار، شراكة واحدة، وخطة 30 يوم بأرقام.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
