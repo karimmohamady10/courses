@@ -1,31 +1,32 @@
-# Google Analytics 4 من الصفر
+# Google Analytics 4: من البيانات لقرار
 
-> إعداد وقياس وتحليل من أول حدث لحد لوحة تقارير أسبوعية — 8 دروس
+> 8 دروس: إزاي GA4 بيشتغل، إعداد الحساب والبيانات، الأحداث والتحويلات، التقارير، الحملات وUTM والإسناد، الجمهور والاستكشافات، من رقم لقرار، وحوكمة القياس
 
 | | |
 |---|---|
-| **المستوى** | مبتدئ → متوسط |
+| **المستوى** | مبتدئ إلى متوسط |
 | **عدد الدروس** | 8 |
-| **المدة الكلية** | 8 دروس · ~48 دقيقة فيديو · 8–12 ساعة تطبيق |
-| **المتطلبات** | مفيش خبرة برمجية. حساب Google Analytics مجاني يكفي |
-| **آخر تحديث** | 27 ديسمبر 2026 |
+| **المدة الكلية** | 8 دروس · ~90 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج موقع أو متجر، وحساب جوجل، ومفيش خبرة تحليلات مطلوبة |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
 ## الكورس ده لمين
 
-- مسوّق بيصرف على إعلانات ومحتاج يعرف العائد
-- صاحب مشروع بيدير موقعه بنفسه
-- مبتدئ عايز يتعلم GA4 صح من أول مرة
-- فريق تسويق محتاج لغة أرقام موحدة
+- صاحب متجر عايز يفهم أرقامه
+- مسوق بيصرف على إعلانات
+- فريلانسر بيقدم تقارير
+- وأي حد فتح GA4 وحس إنه تايه
 
 ## هتطلع منه بإيه
 
-1. تفهم نموذج الحدث والفرق عن UA
-2. تعمل Property وStream وتثبت الوسم وتتحقق
-3. تسمي الأحداث وتختار التحويلات صح
-4. تقرا تقارير الاكتساب والاحتفاظ
-5. تبني قمع ومسار في Explorations
-6. تربط Ads وSearch Console وتستورد تحويلات
-7. تبني لوحة 5 مؤشرات وخطة 30 يوم
+1. تفهم نموذج الأحداث في GA4
+2. تضبط الحساب والبيانات صح
+3. تحدد الأحداث والتحويلات
+4. تقرأ التقارير بمقارنة
+5. تبني UTM وتفهم الإسناد
+6. تبني جمهور واستكشاف
+7. تشخص من رقم لقرار
+8. تبني حوكمة قياس
 
 ## محتويات الحزمة
 
@@ -39,14 +40,14 @@
 
 | # | الدرس | المدة | فيديو | شرائح | نص |
 |---|---|---|---|---|---|
-| 1 | GA4 إيه اللي اتغير عن Universal Analytics | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-01-slides.pdf) | [نص](lessons/01-GA4-إيه-اللي-اتغير-عن-Universal-Analytics.md) |
-| 2 | الإعداد: Property وData Stream وتثبيت الوسم | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-02-slides.pdf) | [نص](lessons/02-الإعداد-Property-وData-Stream-وتثبيت-الوسم.md) |
-| 3 | الأحداث: تلقائية ومخصصة وأساسية | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-03-slides.pdf) | [نص](lessons/03-الأحداث-تلقائية-ومخصصة-وأساسية.md) |
-| 4 | التحويلات Conversions: اللي بيتحاسب عليه | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-04-slides.pdf) | [نص](lessons/04-التحويلات-Conversions-اللي-بيتحاسب-عليه.md) |
-| 5 | تقارير دورة الحياة: الاكتساب والتفاعل والاحتفاظ | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-05-slides.pdf) | [نص](lessons/05-تقارير-دورة-الحياة-الاكتساب-والتفاعل-والاحتفاظ.md) |
-| 6 | Explorations: تحليل متقدم من غير كود | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-06-slides.pdf) | [نص](lessons/06-Explorations-تحليل-متقدم-من-غير-كود.md) |
-| 7 | ربط GA4 بـAds وSearch Console والتحويلات المستوردة | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-07-slides.pdf) | [نص](lessons/07-ربط-GA4-بـAds-وSearch-Console-والتحويلات-المستوردة.md) |
-| 8 | لوحة التقارير وخطة 30 يوم للقياس | 6 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-08-slides.pdf) | [نص](lessons/08-لوحة-التقارير-وخطة-30-يوم-للقياس.md) |
+| 1 | أساسيات GA4: إزاي بيشتغل | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-01-slides.pdf) | [نص](lessons/01-أساسيات-GA4.md) |
+| 2 | إعداد الحساب والبيانات | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-02-slides.pdf) | [نص](lessons/02-إعداد-الحساب.md) |
+| 3 | الأحداث والتحويلات | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-03-slides.pdf) | [نص](lessons/03-الأحداث-والتحويلات.md) |
+| 4 | التقارير: من المباشر للدورة | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-04-slides.pdf) | [نص](lessons/04-التقارير.md) |
+| 5 | الحملات وUTM والإسناد | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-05-slides.pdf) | [نص](lessons/05-الحملات-وUTM.md) |
+| 6 | الجمهور والاستكشافات | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-06-slides.pdf) | [نص](lessons/06-الجمهور-والاستكشافات.md) |
+| 7 | من رقم لقرار | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-07-slides.pdf) | [نص](lessons/07-من-رقم-لقرار.md) |
+| 8 | التشغيل: حوكمة القياس | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/google-analytics-4-v2/google-analytics-4-lesson-08-slides.pdf) | [نص](lessons/08-حوكمة-القياس.md) |
 
 ## إزاي تدرس الكورس
 
@@ -63,11 +64,10 @@
 
 ## المشروع النهائي
 
-ابنِ نظام قياس كامل لمشروعك في ورك بوك: Property وStream مثبتين ومتحقق منهم، جدول أحداث بـ10 أحداث بأسماء صح، 2–4 تحويلات معلّمة بأسبابها، تقرير اكتساب واحتفاظ باستنتاجين، قمع بثلاث خطوات وأكبر تسرب وفرضية إصلاح، ربط Search Console، ولوحة بخمس مؤشرات وخطة 30 يوم. معيار النجاح: تقدر تفتح شاشة واحدة كل أسبوع وتطلع بقرار واحد مبني على رقم ومقارنة.
+لوحة قياس شخصية: خطة 5 أحداث بمعاملات، وهيكل حساب مضبوط بفلترة، و4 أحداث على طول الرحلة بتحويل معلم، وقراءة أسبوعية بخلاصة، و3 روابط UTM موحدة في سجل، وجمهور بشرط واستكشاف واحد، وقرار مكتوب من رقم وسبب، ودليل تسمية ومالك ومراجعة شهرية.
 
 ## المصادر العامة
 
-- Google Analytics Help Center — https://support.google.com/analytics/
-- GA4 — Events and conversions — https://support.google.com/analytics/answer/9322688
+- Analytics Help — Set up Analytics for a website and/or app — https://support.google.com/analytics/answer/9304153
 
 > المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
