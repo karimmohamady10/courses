@@ -1,32 +1,32 @@
-# التسويق بالعمولة
+# التسويق بالعمولة: من التوصية للدخل
 
-> 8 دروس: إزاي العمولة بتشتغل، اختيار البرنامج والمنتج، الكوكيز ومدة التتبع، القناة والوصول، المحتوى اللي بيحوّل، الروابط وأدوات التتبع، أخطاء بتحرمك من العمولة، وحساب دخل واقعي في 90 يوم
+> 8 دروس: أساسيات العمولة، اختيار النيتش والبرامج، بناء أصل بيجيب زوار، اختيار المنتجات والكلمات، محتوى بيبيع، التتبع والروابط، الشفافية والامتثال، وخطة 90 يوم
 
 | | |
 |---|---|
-| **المستوى** | مبتدئ إلى متقدم |
+| **المستوى** | مبتدئ |
 | **عدد الدروس** | 8 |
-| **المدة الكلية** | 8 دروس · ~75 دقيقة فيديو · 8–12 ساعة تطبيق |
-| **المتطلبات** | مفيش متطلب سابق — بيحتاج بس حساب على برنامج عمولة وقناة نشر |
-| **آخر تحديث** | 28 ديسمبر 2026 |
+| **المدة الكلية** | 8 دروس · ~85 دقيقة فيديو · 4–6 ساعات تطبيق |
+| **المتطلبات** | مفيش خبرة مطلوبة، ومحتاج وقت للكتابة أو التصوير |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
 ## الكورس ده لمين
 
-- حد بيبدأ تسويق بالعمولة
-- صاحب محتوى عايز يحول متابعته لدخل
-- مسوق بيشتغل لعميل
-- وأي حد عايز يفهم الكوكيز والتتبع
+- مبتدئ عايز دخل من غير منتج
+- صاحب محتوى عايز ي monetize
+- مسوق عايز دخل إضافي
+- وأي حد عايز يوصي بمنتجات بصدق
 
 ## هتطلع منه بإيه
 
-1. تفهم دورة العمولة
-2. تختار برنامج
-3. تفهم الكوكيز
-4. تختار قناة
-5. تكتب محتوى بيحوّل
-6. تتبع الروابط
-7. تتجنب الحرمان
-8. تحسب دخل واقعي
+1. تفهم نموذج العمولة
+2. تختار نيتش وبرنامج
+3. تبني أصلاً بيجيب زوار
+4. تختار منتج وكلمات بنية شراء
+5. تكتب مراجعة ومقارنة
+6. تضبط التتبع والروابط
+7. تفصح وتلتزم
+8. تبني خطة 90 يوم
 
 ## محتويات الحزمة
 
@@ -40,14 +40,14 @@
 
 | # | الدرس | المدة | فيديو | شرائح | نص |
 |---|---|---|---|---|---|
-| 1 | إزاي العمولة بتشتغل فعلًا | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-01-slides.pdf) | [نص](lessons/01-العمولة.md) |
-| 2 | تختار برنامج ومنتج بيبيع | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-02-slides.pdf) | [نص](lessons/02-البرنامج.md) |
-| 3 | الكوكيز ومدة التتبع | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-03-slides.pdf) | [نص](lessons/03-الكوكيز.md) |
-| 4 | القناة وإزاي توصّل | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-04-slides.pdf) | [نص](lessons/04-القناة.md) |
-| 5 | المحتوى اللي بيحوّل | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-05-slides.pdf) | [نص](lessons/05-المحتوى.md) |
-| 6 | الروابط وأدوات التتبع | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-06-slides.pdf) | [نص](lessons/06-الروابط.md) |
-| 7 | أخطاء بتحرمك من العمولة | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-07-slides.pdf) | [نص](lessons/07-الحرمان.md) |
-| 8 | حساب دخل واقعي في 90 يوم | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-08-slides.pdf) | [نص](lessons/08-الدخل.md) |
+| 1 | أساسيات التسويق بالعمولة | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-01-slides.pdf) | [نص](lessons/01-أساسيات-العمولة.md) |
+| 2 | اختيار النيتش والبرامج | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-02-slides.pdf) | [نص](lessons/02-النيتش-والبرامج.md) |
+| 3 | بناء أصل بيجيب زوار | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-03-slides.pdf) | [نص](lessons/03-بناء-أصل.md) |
+| 4 | اختيار المنتجات والكلمات | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-04-slides.pdf) | [نص](lessons/04-المنتجات-والكلمات.md) |
+| 5 | محتوى بيبيع: مراجعة ومقارنة | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-05-slides.pdf) | [نص](lessons/05-محتوى-بيبيع.md) |
+| 6 | التتبع والروابط والكوكيز | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-06-slides.pdf) | [نص](lessons/06-التتبع-والروابط.md) |
+| 7 | الشفافية والامتثال | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-07-slides.pdf) | [نص](lessons/07-الشفافية.md) |
+| 8 | التشغيل: خطة 90 يوم | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/affiliate-marketing-v2/affiliate-marketing-lesson-08-slides.pdf) | [نص](lessons/08-خطة-90-يوم.md) |
 
 ## إزاي تدرس الكورس
 
@@ -64,7 +64,7 @@
 
 ## المشروع النهائي
 
-سلّم ملف تسويق بالعمولة: دورة عمولة في خمس خطوات مع شروط برنامج واحد بأربعة بنود، وجدول مقارنة ثلاثة برامج وحساب جدوى، ومدة كوكيز وخطة تذكير، وقناة واحدة بخطة نشر أسبوعين وجدول قياس، ومحتوى واحد بالهيكل الخماسي، وثلاثة روابط موسومة بجدول تتبع وتشخيص، وقائمة فحص عمولة بعشرة بنود، وخطة 90 يوم بحساب عكسي وأرقام أسبوعية.
+خطة عمولة جاهزة: 3 برامج محسوبة، ونيتش محدد وبرنامج مقارن، وقناة وإيقاع وقائمة بريد، ومنتج و5 كلمات بنية وخطة محتوى، ومراجعة بعيوب ودعوة، و3 روابط مختبرة وموثقة، وإفصاح مكتوب وادعاءات مراجعة، وخطة 90 يوم بمؤشر ومراجعة.
 
 ## المصادر العامة
 
