@@ -1,69 +1,72 @@
-# التجارة الإلكترونية - المرحلة المتوسطة
+# التجارة الإلكترونية المتوسط: من أول متجر لأول مبيعات منتظمة
 
-**Course:** E-commerce - Stage 2 Intermediate  ·  **Lessons:** 8
+> 8 دروس: أساس المتجر، اختيار المنتج الأول، صفحة المنتج والصور، الدفع والشحن، خدمة العميل والمرتجعات، التسويق الأول، التحليلات والقرار، وخطة 30 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1Ga6KqdOZQsx-aorqs6vhisc12njmvRNI)
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج فكرة منتج أو متجر لسه بادئ وعايز أول مبيعات منتظمة |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-ملف وصف الكورس — التجارة الإلكترونية: المرحلة المتوسطة
+- مبتدئ عايز يبدأ متجر صح
+- صاحب فكرة منتج
+- فريلانسر بيدير متجر صغير
+- موظف عايز يبدأ مشروع جانبي
 
-العنوان:
-كورس التجارة الإلكترونية — المرحلة المتوسطة: من أول طلب لنظام بيع متكامل
+## هتطلع منه بإيه
 
-الوصف القصير:
-8 دروس عملية بتاخدك من فهم الدروب شيبينج والبيع العالمي، لبناء متجر احترافي وتسويقه بالمحتوى والإعلانات المدفوعة، وإدارة الشحن وخدمة العملاء والالتزام القانوني. كل درس بفيديو شرح ولوحات PDF وملفات تعديل ومصادر رسمية متحقق منها.
+1. تبني أساس المتجر
+2. تختار منتج أول
+3. تبني صفحة منتج
+4. تظبط الدفع والشحن
+5. تخدم العميل
+6. تسوّق أول حملة
+7. تقرا الأرقام
+8. تخطط 30 يوم
 
-الوصف الطويل:
-المرحلة المتوسطة من كورس التجارة الإلكترونية الكامل مبنية لتوصلك من "فاهم الأساسيات" لـ"عندي نظام بيع شغال". هتتعلم الدروب شيبينج بالتفصيل مع مقارنة منصات التوريد بأسعارها الرسمية، والبيع العالمي على أمازون (FBA وFBM) وإيباي وإيتسي برسومها الحقيقية، وبناء متجر احترافي يقنع الزائر يشتري، والتسويق بالمحتوى والسيو لجلب زيارات مجانية، والإعلانات المدفوعة على فيسبوك وتيك توك وجوجل من غير حرق ميزانية، والشحن واللوجستيات بأسعار شركات الشحن المنشورة في مصر، وخدمة العملاء والمرتجعات بما فيها الحقوق القانونية للمستهلك، وأخيرًا الضرائب والجمارك والقانون بما فيها ضريبة القيمة المضافة في مصر (14%) والسعودية (15%) والإمارات (5%) ومنظومة الفاتورة الإلكترونية.
+## محتويات الحزمة
 
-كل الحقائق الرقمية في الكورس متحقق منها من المصادر الرسمية وقت الإعداد، وكل درس مرفق بملف مصادر وملف نشر يوتيوب جاهز (عناوين SEO ووصف وهاشتاجات وفكرة ثمبنيل وكومنت مثبت).
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-intermediate-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-بتتعلم إيه؟
-- إزاي يشتغل الدروب شيبينج فعليًا وتختار المورد الصح وتحسب هامش ربحك.
-- إزاي تبيع على أمازون وإيباي وإيتسي وتختار المنصة المناسبة لمنتجك.
-- إزاي تبني متجر يبيع: الصفحات وصفحة المنتج وتجربة الدفع وإشارات الثقة.
-- إزاي تجيب زيارات مجانية بالمحتوى والسيو والفيديو القصير.
-- إزاي تدير إعلانات مدفوعة بميزانية صغيرة من غير ما تحرقها.
-- إزاي تنظم الشحن والدفع عند الاستلام وتقلل المرتجعات.
-- إزاي تدير خدمة العملاء وتحول الشكوى لولاء.
-- واجباتك القانونية: القيمة المضافة والفاتورة الإلكترونية وحقوق المستهلك والجمارك.
+## خريطة الكورس
 
-الكورس ده لمين؟
-- اللي خلص مرحلة الأساسيات وعايز يبدأ يبيع بجد.
-- أصحاب المتاجر اللي بيبيعوا بالفعل وعايزين ينظموا التسويق والشحن والقانون.
-- اللي بيفكر يدخل الدروب شيبينج أو البيع العالمي وعايز الأرقام الحقيقية قبل ما يصرف.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | المتجر اللي بيبيع | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-01-slides.pdf) | [نص](lessons/01-متجر-بيبيع.md) |
+| 2 | اختيار المنتج الأول | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-02-slides.pdf) | [نص](lessons/02-منتج-أول-متجر.md) |
+| 3 | صفحة المنتج والصور | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-03-slides.pdf) | [نص](lessons/03-صفحة-منتج-متجر.md) |
+| 4 | الدفع والشحن | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-04-slides.pdf) | [نص](lessons/04-دفع-وشحن-متجر.md) |
+| 5 | خدمة العميل والمرتجعات | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-05-slides.pdf) | [نص](lessons/05-خدمة-عميل-متجر.md) |
+| 6 | التسويق الأول | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-06-slides.pdf) | [نص](lessons/06-تسويق-أول-متجر.md) |
+| 7 | التحليلات والقرار | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-07-slides.pdf) | [نص](lessons/07-تحليلات-متجر.md) |
+| 8 | خطة 30 يوم | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v2/ecommerce-intermediate-lesson-08-slides.pdf) | [نص](lessons/08-خطة-متجر-30-يوم.md) |
 
-محتوى الدروس:
-1- الدروب شيبينج بالتفصيل (4:38 دقيقة)
-2- البيع العالمي: أمازون وإيباي وإيتسي (4:41 دقيقة)
-3- بناء متجر احترافي (4:35 دقيقة)
-4- التسويق بالمحتوى وSEO (4:46 دقيقة)
-5- الإعلانات المدفوعة (5:08 دقيقة)
-6- الشحن واللوجستيات (4:41 دقيقة)
-7- خدمة العملاء والمرتجعات (4:59 دقيقة)
-8- الضرائب والجمارك والقانون (4:58 دقيقة)
+## إزاي تدرس الكورس
 
-كل درس مرفق معاه: فيديو Full HD + لوحات PDF + ملفات تعديل (ZIP) + نص الشرح + ملف المصادر + ملف النشر.
-المرحلة دي جزء من كورس كامل بثلاث مراحل: أساسيات ← متوسط ← متقدم.
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-## الدروس
+## التقييم
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | الدروب شيبينج بالتفصيل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-01-slides.pdf) · [نص الدرس](lessons/01-الدروب-شيبينج-بالتفصيل.md) |
-| 2 | البيع العالمي | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-02-slides.pdf) · [نص الدرس](lessons/02-البيع-العالمي.md) |
-| 3 | بناء متجر احترافي | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-03-slides.pdf) · [نص الدرس](lessons/03-بناء-متجر-احترافي.md) |
-| 4 | التسويق بالمحتوى وSEO | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-04-slides.pdf) · [نص الدرس](lessons/04-التسويق-بالمحتوى-وSEO.md) |
-| 5 | الإعلانات المدفوعة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الإعلانات-المدفوعة.md) |
-| 6 | الشحن واللوجستيات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-06-slides.pdf) · [نص الدرس](lessons/06-الشحن-واللوجستيات.md) |
-| 7 | خدمة العملاء والمرتجعات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-07-slides.pdf) · [نص الدرس](lessons/07-خدمة-العملاء-والمرتجعات.md) |
-| 8 | الضرائب والجمارك والقانون | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-intermediate-v1/ecommerce-intermediate-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الضرائب-والجمارك-والقانون.md) |
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-## تنزيل الفيديوهات
+## المشروع النهائي
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+متجر جاهز للبيع: صفحة منتج كاملة بصور ومواصفات ودليل، دفع وشحن وسياسة مكتوبة، قوالب خدمة ووقت رد، حملة أولى بسقف وميزانية، لوحة أرقام، وخطة 30 يوم.
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-intermediate-v1)**
+## المصادر العامة
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
