@@ -1,44 +1,72 @@
-# كورس جوست
+# Ghost: موقع ونشرة على استضافة بتديرها
 
-**Course:** Ghost  ·  **Lessons:** 8
+> 8 دروس: بداية الموقع والاستضافة، الإعداد والهوية، النشر والتحرير، النشرة البريدية، الأعضاء والاشتراكات، الظهور في البحث، التكاملات والأتمتة، وخطة 30 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1F9yLTMvNMXL3G96qX2GdRYi-YLHvfMlQ)
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج موضوع تكتب فيه وعايز موقع ونشرة تملكهم بنفسك |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس جوست (Ghost) الكامل: 8 دروس لبناء موقعك ونشرتك البريدية واشتراكاتك المدفوعة
+- كاتب عايز موقع خاص
+- صاحب مشروع عايز نشرة
+- مسوق محتوى
+- فريلانسر بيبني موقع لعميل
 
-هتتعلم:
-1. ليه جوست ولمين تناسب
-2. الخطط والأسعار
-3. الموقع والثيمات
-4. الأعضاء والاشتراكات
-5. النشرة البريدية
-6. النمو والسيو
-7. التحليلات والتكاملات
-8. الفريق والأمان وخطة تلات أسابيع
+## هتطلع منه بإيه
 
-تم التحقق من المعلومات من الموقع الرسمي ghost.org بتاريخ 25 نوفمبر 2026. الأسعار بالدولار وبتتغير مع عدد الأعضاء.
+1. تفتح موقع
+2. تظبط الهوية
+3. تنشر بانتظام
+4. تظبط النشرة
+5. تبني عضويات
+6. تظهر في البحث
+7. تربط الأدوات
+8. تخطط 30 يوم
 
-#جوست #Ghost #نشرة_بريدية #صناع_المحتوى #شغل_اونلاين
+## محتويات الحزمة
 
-## الدروس
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/ghost-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه جوست ولمين | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-جوست-ولمين.md) |
-| 2 | الخطط والأسعار | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الخطط-والأسعار.md) |
-| 3 | الموقع والثيمات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-03-slides.pdf) · [نص الدرس](lessons/03-الموقع-والثيمات.md) |
-| 4 | الأعضاء والاشتراكات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-04-slides.pdf) · [نص الدرس](lessons/04-الأعضاء-والاشتراكات.md) |
-| 5 | النشرة البريدية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-05-slides.pdf) · [نص الدرس](lessons/05-النشرة-البريدية.md) |
-| 6 | النمو والسيو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-06-slides.pdf) · [نص الدرس](lessons/06-النمو-والسيو.md) |
-| 7 | التحليلات والتكاملات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التحليلات-والتكاملات.md) |
-| 8 | الفريق والأمان وخطة النمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v1/ghost-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الفريق-والأمان-وخطة-النمو.md) |
+## خريطة الكورس
 
-## تنزيل الفيديوهات
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | Ghost والاستضافة اللي بتديرها | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-01-slides.pdf) | [نص](lessons/01-بداية-موقع-ghost.md) |
+| 2 | إعداد الموقع والهوية | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-02-slides.pdf) | [نص](lessons/02-إعداد-موقع-ghost.md) |
+| 3 | النشر والتحرير | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-03-slides.pdf) | [نص](lessons/03-نشر-وتحرير-ghost.md) |
+| 4 | النشرة البريدية من Ghost | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-04-slides.pdf) | [نص](lessons/04-نشرة-ghost.md) |
+| 5 | الأعضاء والاشتراكات | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-05-slides.pdf) | [نص](lessons/05-أعضاء-ghost.md) |
+| 6 | الظهور في البحث | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-06-slides.pdf) | [نص](lessons/06-سيو-موقع-ghost.md) |
+| 7 | التكاملات والأتمتة | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-07-slides.pdf) | [نص](lessons/07-تكاملات-ghost.md) |
+| 8 | خطة 30 يوم وقياس | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ghost-v2/ghost-lesson-08-slides.pdf) | [نص](lessons/08-خطة-موقع-30-يوم.md) |
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## إزاي تدرس الكورس
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/ghost-v1)**
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+موقع ونشرة جاهزين للنمو: دومين خاص، قالب بسيط، مقال أول ببنية، نشرة بترحيب وتوقع، صفحة أعضاء، أساسيات ظهور في البحث، وأتمتة بسيطة، وخطة 30 يوم.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
