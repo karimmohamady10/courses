@@ -1,59 +1,72 @@
-# كورس فولوجن
+# فولوجن: من أول متجر لمتجر بيبيع كل يوم
 
-**Course:** Folugen  ·  **Lessons:** 8
+> 8 دروس: بداية المتجر، الإعداد والتصميم، المنتجات والأقسام، الدفع والشحن، التسويق على فيسبوك وواتساب، الطلبات والمخزون، خدمة العميل والمرتجعات، وخطة 30 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/1jSKu8tJE5MspjtW4AMfRznXl8pzeeH14)
+| | |
+|---|---|
+| **المستوى** | متوسط |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج فكرة منتج أو متجر لسه بادئ على فولوجن وعايز أول مبيعات منتظمة |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس فولوجن الكامل: ابني متجرك على أعرق منصة تجارة إلكترونية في العالم
+- مبتدئ عايز يبدأ متجر على فولوجن
+- صاحب منتج في مصر
+- فريلانسر بيدير متجر عميل
+- صاحب مشروع جانبي
 
-== وصف الكورس التسويقي ==
-عايز تبني متجرك على منصة مجربة أكتر من ربع قرن؟ كورس فولوجن بياخدك من الصفر لمتجر لايف عليه دفع وشحن وتسويق، على واحدة من أقدم منصات التجارة الإلكترونية في العالم. تمانية دروس عملية بأسلوب مصري بسيط، من فهم المنصة وقصتها لحد خطة التسعين يوم الأولى.
+## هتطلع منه بإيه
 
-فولوجن شركة أمريكية اتأسست سنة ألف تسعمية تسعة وتسعين، ومؤسسها كيفن سبرولس كان عنده ستاشر سنة بس لما بدأها كوكالة تصميم صغيرة في كاليفورنيا. النهاردة عليها أكتر من ميتين وخمسين ألف متجر، نفذت أكتر من ميتين وخمسة وعشرين مليون طلب، بإجمالي مبيعات يعدي أربعين مليار دولار. ومن سنة ألفين وتمنتاشر هي أول منصة تجارة إلكترونية مستضافة بالكامل على السحابة. كل حاجة جواها مدمجة: بناء المتجر والدفع والمخزون والسيو وإدارة العملاء، وتجربتها المجانية أربعتاشر يوم من غير بطاقة بنكية.
+1. تبدأ المتجر صح
+2. تظبط التصميم
+3. تبني كتالوج
+4. تظبط الدفع والشحن
+5. تسوّق على فيسبوك وواتساب
+6. تدير الطلبات
+7. تخدم العميل
+8. تخطط 30 يوم
 
-== إيه اللي هتتعلمه في الكورس ==
-الدرس 1: ليه فولوجن والبداية الصح، قصة المنصة وأرقامها الحقيقية ولمن تناسب.
-الدرس 2: الباقات والأسعار والتكلفة الحقيقية، ومفهوم حد المبيعات السنوي والحروف الصغيرة قبل الدفع.
-الدرس 3: إنشاء المتجر خطوة بخطوة، من التسجيل لأداة البناء لاختيار الثيم والإعدادات الأساسية.
-الدرس 4: المنتجات والمخزون، إضافة تبيع وخيارات بلا حدود وإدارة مخزون من غير كوارث.
-الدرس 5: الدفع والشحن والطلبات، مدفوعات فولوجن وباي بال والضرائب واسترجاع السلات المتروكة.
-الدرس 6: التصميم والثيمات والتجربة، ثيمات الموبايل الأول ومسار الشراء وقاعدة الثلاث ثواني.
-الدرس 7: التسويق والسيو وخدمات النمو، الأدوات المدمجة وسوق الشركاء وأرخص بيع في العالم.
-الدرس 8: الإدارة اليومية والأمان والنمو، الروتين اليومي وعلامات الترقية وخطة التسعين يوم.
+## محتويات الحزمة
 
-== مميزات الكورس ==
-شرح عملي مصري بسيط، من غير مصطلحات معقدة.
-فيديوهات قصيرة مركزة، كل درس مقسم لأجزاء سهلة المتابعة.
-ملفات مرفقة مع كل درس: صور اللوحات التعليمية، وملف PDF، وملف تعديل مفتوح المصدر، ونص الشرح كامل، وملف نشر جاهز لليوتيوب.
-معلومات محققة من الموقع الرسمي لفولوجن بتاريخ 24 نوفمبر 2026، بما فيها الأسعار وحدود الباقات والخصائص.
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/folugen-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-== لمن الكورس ده ==
-أي حد عايز يبدأ متجر إلكتروني على منصة عالمية مجربة ومستقرة.
-صاحب المشروع الصغير أو المتوسط اللي عايز كل حاجة مدمجة من غير ما يجمع أدوات من هنا وهناك.
-التاجر اللي عايز يفهم تسعير فولوجن وحد المبيعات السنوي قبل ما يشترك.
-أي حد بيقارن بين منصات المتاجر العالمية وعايز يفهم فولوجن بعمق قبل ما يقرر.
+## خريطة الكورس
 
-ملاحظة مهمة: فولوجن منصة عريقة ومستقرة، بس واجهتها بالإنجليزي وتسعيرها مربوط بحجم مبيعاتك السنوية، وبعض الخصائص المتقدمة بتتفتح مع الباقات الأعلى. الكورس بيوضح الحدود دي بصراحة في الدروس الأولى عشان تقرر بعين مفتوحة.
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | فولوجن وبداية المتجر | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-01-slides.pdf) | [نص](lessons/01-بداية-متجر-فولوجن.md) |
+| 2 | إعداد المتجر والتصميم | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-02-slides.pdf) | [نص](lessons/02-تصميم-متجر-فولوجن.md) |
+| 3 | إضافة المنتجات والأقسام | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-03-slides.pdf) | [نص](lessons/03-منتجات-فولوجن.md) |
+| 4 | الدفع والشحن في فولوجن | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-04-slides.pdf) | [نص](lessons/04-دفع-وشحن-فولوجن.md) |
+| 5 | تسويق المتجر على فيسبوك وواتساب | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-05-slides.pdf) | [نص](lessons/05-تسويق-فولوجن.md) |
+| 6 | الطلبات والمخزون | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-06-slides.pdf) | [نص](lessons/06-طلبات-فولوجن.md) |
+| 7 | خدمة العميل والمرتجعات | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-07-slides.pdf) | [نص](lessons/07-خدمة-عميل-فولوجن.md) |
+| 8 | خطة 30 يوم لتوسيع متجر فولوجن | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v2/folugen-lesson-08-slides.pdf) | [نص](lessons/08-خطة-فولوجن-30-يوم.md) |
 
-## الدروس
+## إزاي تدرس الكورس
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | ليه فولوجن والبداية الصح | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-01-slides.pdf) · [نص الدرس](lessons/01-ليه-فولوجن-والبداية-الصح.md) |
-| 2 | الباقات والأسعار والتكلفة الحقيقية | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-02-slides.pdf) · [نص الدرس](lessons/02-الباقات-والأسعار-والتكلفة-الحقيقية.md) |
-| 3 | إنشاء المتجر خطوة بخطوة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-03-slides.pdf) · [نص الدرس](lessons/03-إنشاء-المتجر-خطوة-بخطوة.md) |
-| 4 | المنتجات والمخزون | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-04-slides.pdf) · [نص الدرس](lessons/04-المنتجات-والمخزون.md) |
-| 5 | الدفع والشحن والطلبات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-05-slides.pdf) · [نص الدرس](lessons/05-الدفع-والشحن-والطلبات.md) |
-| 6 | التصميم والثيمات والتجربة | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التصميم-والثيمات-والتجربة.md) |
-| 7 | التسويق والسيو وخدمات النمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-07-slides.pdf) · [نص الدرس](lessons/07-التسويق-والسيو-وخدمات-النمو.md) |
-| 8 | الإدارة اليومية والأمان والنمو | [فيديو](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/folugen-v1/folugen-lesson-08-slides.pdf) · [نص الدرس](lessons/08-الإدارة-اليومية-والأمان-والنمو.md) |
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-## تنزيل الفيديوهات
+## التقييم
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/folugen-v1)**
+## المشروع النهائي
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+متجر فولوجن جاهز للبيع: صفحة منتج كاملة، دفع وشحن وسياسة، قوالب خدمة ووقت رد، حملة أولى بسقف، روتين تشغيل، وخطة 30 يوم.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
