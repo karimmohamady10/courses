@@ -1,0 +1,72 @@
+# مونتاج الفيديو المتقدم: من الملف إلى القصة
+
+> 8 دروس: خريطة المونتاج، القص والإيقاع، الصوت، الألوان، النصوص والموشن، الانتقالات والمؤثرات، التصدير والتسليم، والتشغيل وخطة 30 يوم
+
+| | |
+|---|---|
+| **المستوى** | متقدم |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~85 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | بيحتاج برنامج مونتاج وملفات خام مشروع فيديو |
+| **آخر تحديث** | 30 ديسمبر 2026 |
+
+## الكورس ده لمين
+
+- مونتير عايز يرفع جودة شغله
+- صانع محتوى بيمنتج بنفسه
+- فريلانسر بيشتغل مع براندات
+- وأي حد بيعمل فيديو للمتاجر أو السوشيال
+
+## هتطلع منه بإيه
+
+1. تحدد هدف المونتاج وهيكله
+2. تقص عند الحركة وتبني خطاف
+3. تظبط الصوت وتنضفه
+4. تصحح اللون وتوحده
+5. تكتب نص مقروء
+6. تختار انتقال بمعنى
+7. تصدّر وتسلم صح
+8. تبني سير عمل وخطة 30 يوم
+
+## محتويات الحزمة
+
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/video-editing-advanced-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
+
+## خريطة الكورس
+
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | خريطة مونتاج الفيديو | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-01-slides.pdf) | [نص](lessons/01-خريطة-المونتاج.md) |
+| 2 | القص والإيقاع | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-02-slides.pdf) | [نص](lessons/02-القص-والإيقاع.md) |
+| 3 | الصوت | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-03-slides.pdf) | [نص](lessons/03-الصوت.md) |
+| 4 | الألوان | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-04-slides.pdf) | [نص](lessons/04-الألوان.md) |
+| 5 | النصوص والموشن | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-05-slides.pdf) | [نص](lessons/05-النصوص-والموشن.md) |
+| 6 | الانتقالات والمؤثرات | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-06-slides.pdf) | [نص](lessons/06-الانتقالات-والمؤثرات.md) |
+| 7 | التصدير والتسليم | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-07-slides.pdf) | [نص](lessons/07-التصدير-والتسليم.md) |
+| 8 | التشغيل: سير عمل وخطة 30 يوم | 12 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/video-editing-advanced-v2/video-editing-advanced-lesson-08-slides.pdf) | [نص](lessons/08-التشغيل-والخطة.md) |
+
+## إزاي تدرس الكورس
+
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
+
+## التقييم
+
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
+
+## المشروع النهائي
+
+ملف مونتاج: هدف وهيكل مكتوبين، وثلاث مقاطع بخطاف، وصوت بمستوى ثابت، وثلاث لقطات موحدة اللون، وخمسة نصوص مقروءة، وثلاث انتقالات بمعنى، وملف مصدّر بنسبة صح، وسير عمل وخطة 30 يوم.
+
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
