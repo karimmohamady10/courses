@@ -1,67 +1,72 @@
-# التجارة الإلكترونية - المرحلة المتقدمة
+# التجارة الإلكترونية المتقدم: من ربح الطلب لنظام بيكبر
 
-**Course:** E-commerce - Stage 3 Advanced  ·  **Lessons:** 8
+> 8 دروس: نموذج الربح، اختيار المنتج والعرض، تحسين التحويل، قيمة الطلب والتجميعات، الاحتفاظ وقيمة العميل، النمو المدفوع، العمليات والهامش، وخطة 90 يوم
 
-📁 [فولدر الكورس على Google Drive](https://drive.google.com/drive/folders/18jiM6T5Cv3dtMNahhPYlb-jxuIP1CSjt)
+| | |
+|---|---|
+| **المستوى** | متقدم |
+| **عدد الدروس** | 8 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج متجر شغال أو منتج بتبيعه أونلاين وعايز تنمو بربح |
+| **آخر تحديث** | 30 ديسمبر 2026 |
 
-## عن الكورس
+## الكورس ده لمين
 
-كورس التجارة الإلكترونية — المرحلة المتقدمة
+- صاحب متجر عايز ربح مش مبيعات بس
+- مسوق بيدير متجر عميل
+- صاحب منتج عايز يتوسع
+- وفريلانسر في التجارة الإلكترونية
 
-العنوان:
-التجارة الإلكترونية · المرحلة المتقدمة: من متجر شغال لبيزنس بيكبر بنظام
+## هتطلع منه بإيه
 
-وصف قصير:
-المرحلة الأخيرة من كورس التجارة الإلكترونية: 8 دروس بتحول متجرك من شغل يدوي يومي لنظام متكامل بيتوسع — أتمتة، مؤشرات أداء، تسويق متقدم، برايفت ليبل، بيع متعدد المنصات، تفاوض وشحن، وخطة توسع 90 يوم.
+1. تفهم اقتصاد الوحدة
+2. تختار منتج وعرض
+3. ترفع التحويل
+4. ترفع قيمة الطلب
+5. تبني احتفاظ
+6. تنمو بذكاء
+7. تحمي الهامش
+8. تخطط 90 يوم
 
-وصف طويل:
-خلصت مرحلتي الأساسيات والمتوسط؟ يبقى انت جاهز للمرحلة اللي بيفرق فيها الهواية عن البيزنس. المرحلة المتقدمة مش بتعلمك حاجات جديدة بس، دي بتبني لك النظام اللي بيخلي المتجر يكبر من غير ما ياكل وقتك كله. هتتعلم الأتمتة وإزاي توفر ساعات كل يوم، ومؤشرات الأداء اللي بتكشف إيه اللي شغال وإيه اللي بينزف فلوس، والتسويق المتقدم بإعادة الاستهداف والجمهور المشابه، والبرايفت ليبل لبناء براند خاص بيك، والبيع على أكتر من منصة من غير دوخة، والتفاوض مع الموردين ووكلاء الشحن، وربط متجرك بشركات الشحن أوتوماتيك، وفي الآخر خطة 90 يوم عملية ترابط كل ده في خارطة طريق واحدة.
+## محتويات الحزمة
 
-هتتعلم إيه:
-- الأتمتة والتوسع: إزاي توفر وقتك وتخلي النظام يشتغل بدالك
-- مؤشرات الأداء (KPIs): الأرقام اللي لازم تتابعها وإزاي تقراها صح
-- التسويق المتقدم: إعادة الاستهداف والجمهور المشابه والقمع التسويقي
-- البرايفت ليبل: من تاجر لمالك براند بمنتج خاص بيك
-- البيع متعدد المنصات: متجرك وجوميا ونون وأمازون مع بعض بنظام واحد
-- التفاوض ووكلاء الشحن: أحسن سعر شراء وأقل تكلفة استيراد
-- ربط APIs مع شركات الشحن: طلبات وتتبع وتحصيل من غير تدخل يدوي
-- خطة 90 يوم: خارطة طريق عملية للتوسع بأرقام واضحة
+- 🎬 فيديو لكل درس (1080p) + شرائح PDF — في [صفحة الإصدار](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-advanced-v2)
+- 📓 ورك بوك PDF: ورقة عمل لكل درس + قوالب + خطة 30 يوم + رِبرِك تقييم
+- ✅ كويز لكل درس (5 أسئلة) + مفتاح إجابة بشرح (`quiz.pdf` / `quiz.json`)
+- 🖼️ غلاف الكورس (`cover.png`) + خطة النشر (`marketing.md`)
+- 📝 نص كل درس مكتوب في `lessons/` — تقدر تقراه بدل الفيديو
 
-لمين الكورس ده:
-- صاحب متجر إلكتروني شغال وعايز يكبر من غير ما يتعب أكتر
-- اللي خلص مرحلتي الأساسيات والمتوسط من الكورس
-- التاجر اللي عايز يبني براند خاص ويتوسع على أكتر من منصة
-- أي حد حاسس إن شغله واقف عنده هو شخصيا وعايز نظام يشتغل لوحده
+## خريطة الكورس
 
-محتوى الدروس:
-1) الأتمتة والتوسع
-2) مؤشرات الأداء (KPIs)
-3) التسويق المتقدم
-4) البرايفت ليبل
-5) البيع متعدد المنصات
-6) التفاوض ووكلاء الشحن
-7) ربط APIs مع شركات الشحن
-8) خطة 90 يوم للتوسع
+| # | الدرس | المدة | فيديو | شرائح | نص |
+|---|---|---|---|---|---|
+| 1 | نموذج الربح في التجارة الإلكترونية | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-01-slides.pdf) | [نص](lessons/01-نموذج-ربح-تجارة.md) |
+| 2 | اختيار المنتج والعرض | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-02-slides.pdf) | [نص](lessons/02-عرض-تجارة.md) |
+| 3 | تحسين معدل التحويل | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-03-slides.pdf) | [نص](lessons/03-تحويل-تجارة.md) |
+| 4 | قيمة الطلب والتجميعات | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-04-slides.pdf) | [نص](lessons/04-قيمة-طلب-تجارة.md) |
+| 5 | الاحتفاظ وقيمة العميل | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-05-slides.pdf) | [نص](lessons/05-احتفاظ-تجارة.md) |
+| 6 | النمو المدفوع بذكاء | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-06-slides.pdf) | [نص](lessons/06-نمو-مدفوع-تجارة.md) |
+| 7 | العمليات والهامش | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-07-slides.pdf) | [نص](lessons/07-عمليات-تجارة.md) |
+| 8 | التشغيل: خطة 90 يوم | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v2/ecommerce-advanced-lesson-08-slides.pdf) | [نص](lessons/08-خطة-تجارة.md) |
 
-كل درس معاه: فيديو شرح كامل، لوحات الدرس PDF، ملف الصور وملفات التعديل ZIP، نص الشرح، ملف المصادر، وملف النشر الجاهز ليوتيوب.
+## إزاي تدرس الكورس
 
-## الدروس
+1. اتفرج على فيديو الدرس مرة، وبعدين اقرا النص لو حبيت تراجع.
+2. افتح ورك بوك الكورس واعمل ورقة الدرس.
+3. حل الكويز، وراجع مفتاح الإجابة.
+4. ما تعديش درس قبل ما تحقق معيار نجاح التمرين.
 
-| # | الدرس | الملفات |
-|---|-------|---------|
-| 1 | الأتمتة والتوسع | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-01.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-01-slides.pdf) · [نص الدرس](lessons/01-الأتمتة-والتوسع.md) |
-| 2 | مؤشرات الأداء KPIs | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-02.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-02-slides.pdf) · [نص الدرس](lessons/02-مؤشرات-الأداء-KPIs.md) |
-| 3 | التسويق المتقدم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-03.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-03-slides.pdf) · [نص الدرس](lessons/03-التسويق-المتقدم.md) |
-| 4 | البرايفت ليبل | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-04.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-04-slides.pdf) · [نص الدرس](lessons/04-البرايفت-ليبل.md) |
-| 5 | البيع متعدد المنصات | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-05.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-05-slides.pdf) · [نص الدرس](lessons/05-البيع-متعدد-المنصات.md) |
-| 6 | التفاوض ووكلاء الشحن | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-06.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-06-slides.pdf) · [نص الدرس](lessons/06-التفاوض-ووكلاء-الشحن.md) |
-| 7 | الربط الآلي APIs مع شركات الشحن | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-07.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-07-slides.pdf) · [نص الدرس](lessons/07-الربط-الآلي-APIs-مع-شركات-الشحن.md) |
-| 8 | خطة التسعين يوم | [فيديو](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-08.mp4) · [شرائح](https://github.com/karimmohamady10/courses/releases/download/ecommerce-advanced-v1/ecommerce-advanced-lesson-08-slides.pdf) · [نص الدرس](lessons/08-خطة-التسعين-يوم.md) |
+## التقييم
 
-## تنزيل الفيديوهات
+- كويز كل درس: 5 أسئلة (20% من التقييم).
+- تمارين الورك بوك: 40%.
+- المشروع النهائي: 40%.
 
-كل فيديوهات الكورس (MP4) وشرائح الدروس (PDF) موجودة في صفحة الإصدار:
+## المشروع النهائي
 
-➡️ **[تحميل كل ملفات الكورس](https://github.com/karimmohamady10/courses/releases/tag/ecommerce-advanced-v1)**
+نظام متجر جاهز: حساب ربح طلب لكل منتج، وعرض محدد بدليل، ومسار تحويل مقاس، وتجميعة بهامش، ونظام متابعة، وحملة بسقف، وروتين عمليات، وخطة 90 يوم بأرقام.
 
-> الفيديوهات كبيرة، فمش مرفوعة جوه ملفات الريبو نفسها. كل درس له فيديو MP4 وملف شرائح PDF في الإصدار، ولينك الدرايف موجود فوق كنسخة احتياطية.
+## المصادر العامة
+
+
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
