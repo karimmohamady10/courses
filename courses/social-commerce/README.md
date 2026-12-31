@@ -1,32 +1,32 @@
-# البيع على إنستجرام وفيسبوك
+# البيع عبر السوشيال: من متابعة لطلب
 
-> 8 دروس: تجهيز الصفحة، الصورة والكابشن، الرد والطلبات، ستوري وريلز، الإعلان، الدفع والتوصيل، المرتجعات، وقياس النتائج
+> 8 دروس: أساس البيع عبر السوشيال، اختيار المنصة والجمهور، المحتوى اللي بيبيع، الرسائل والرد، المتجر داخل السوشيال، الدفع والتوصيل، القياس والتحسين، وخطة 30 يوم
 
 | | |
 |---|---|
-| **المستوى** | متقدم |
+| **المستوى** | متوسط |
 | **عدد الدروس** | 8 |
-| **المدة الكلية** | 8 دروس · ~60 دقيقة فيديو · 10–14 ساعة تطبيق |
-| **المتطلبات** | صفحة أو حساب بتبيع منه، ومنتج أو خدمة جاهزة |
-| **آخر تحديث** | 28 ديسمبر 2026 |
+| **المدة الكلية** | 8 دروس · ~84 دقيقة فيديو · 5–7 ساعات تطبيق |
+| **المتطلبات** | محتاج منتج أو خدمة وصفحة على السوشيال وعايز تحولها لطلبات |
+| **آخر تحديث** | 1 يناير 2027 |
 
 ## الكورس ده لمين
 
-- صاحب مشروع بيبيع على السوشيال
-- فريلانسر بيدير صفحات
-- متجر صغير
-- وأي حد بيبدأ بيع أونلاين
+- صاحب متجر بيبيع من السوشيال
+- صاحب منتج
+- مسوق محتوى
+- فريلانسر بيدير صفحات لعملاء
 
 ## هتطلع منه بإيه
 
-1. تجهز الصفحة
-2. تصور وتكتب
-3. ترد وتدير طلبات
-4. تعمل ستوري وريلز
-5. تشغل إعلان
-6. تحسب التكلفة
-7. تتعامل مع المرتجع
-8. تقيس شهرياً
+1. تفهم المسار
+2. تختار منصة
+3. تبني محتوى
+4. ترد وتقفل
+5. تبسط الطلب
+6. تظبط الدفع
+7. تقيس
+8. تخطط 30 يوم
 
 ## محتويات الحزمة
 
@@ -40,14 +40,14 @@
 
 | # | الدرس | المدة | فيديو | شرائح | نص |
 |---|---|---|---|---|---|
-| 1 | تجهيز الصفحة للبيع | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-01-slides.pdf) | [نص](lessons/01-تجهيز-الصفحة.md) |
-| 2 | صورة المنتج والكابشن | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-02-slides.pdf) | [نص](lessons/02-الصورة-والكابشن.md) |
-| 3 | الرد على الرسائل وإدارة الطلبات | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-03-slides.pdf) | [نص](lessons/03-الرسائل-والطلبات.md) |
-| 4 | ستوري وريلز للبيع | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-04-slides.pdf) | [نص](lessons/04-الستوري-والريلز.md) |
-| 5 | الإعلان الممول البسيط | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-05-slides.pdf) | [نص](lessons/05-الإعلان-الممول.md) |
-| 6 | الدفع والتوصيل | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-06-slides.pdf) | [نص](lessons/06-الدفع-والتوصيل.md) |
-| 7 | المرتجعات والشكاوى | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-07-slides.pdf) | [نص](lessons/07-المرتجعات.md) |
-| 8 | قياس النتائج شهرياً | 9 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-08-slides.pdf) | [نص](lessons/08-قياس-النتائج.md) |
+| 1 | البيع عبر السوشيال: من متابعة لطلب | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-01.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-01-slides.pdf) | [نص](lessons/01-أساس-سوشيال-كوميرس.md) |
+| 2 | اختيار المنصة والجمهور | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-02.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-02-slides.pdf) | [نص](lessons/02-منصة-وجمهور-سوشيال.md) |
+| 3 | المحتوى اللي بيبيع | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-03.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-03-slides.pdf) | [نص](lessons/03-محتوى-سوشيال-بيبيع.md) |
+| 4 | الرسائل والرد | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-04.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-04-slides.pdf) | [نص](lessons/04-رسائل-ورد-سوشيال.md) |
+| 5 | المتجر داخل السوشيال | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-05.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-05-slides.pdf) | [نص](lessons/05-كتالوج-سوشيال.md) |
+| 6 | الدفع والتوصيل من السوشيال | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-06.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-06-slides.pdf) | [نص](lessons/06-دفع-وتوصيل-سوشيال.md) |
+| 7 | القياس والتحسين | 10 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-07.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-07-slides.pdf) | [نص](lessons/07-قياس-سوشيال.md) |
+| 8 | خطة 30 يوم للبيع عبر السوشيال | 11 د | [فيديو](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-08.mp4) | [شرائح](https://github.com/karimmohamady10/courses/releases/download/social-commerce-v2/social-commerce-lesson-08-slides.pdf) | [نص](lessons/08-خطة-سوشيال-30-يوم.md) |
 
 ## إزاي تدرس الكورس
 
@@ -64,9 +64,9 @@
 
 ## المشروع النهائي
 
-سلّم حزمة بيع كاملة: صفحة بوصف وقناة طلب وسياسة، وثلاث صور منتج وكابشن بييع بسعر ثابت، وقالب رد ونموذج بيانات وسجل طلبات، وسلسلة أربع ستوري وريل عشرين ثانية، وحملة صغيرة بهدف وسقف صرف، وجدول تكلفة شامل الشحن والإلغاء، وسياسة إرجاع وقالب رد شكوى، وتقرير شهري بخمسة أرقام وقرار واحد.
+نظام بيع عبر السوشيال: مسار من 5 خطوات، منصة وجمهور ورسالة، بنك خطافات، قوالب رد ووقت رد، كتالوج بخطوتين، دفع وتوصيل وتأكيد، لوحة أرقام، وخطة 30 يوم.
 
 ## المصادر العامة
 
 
-> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ ديسمبر 2026، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
+> المعلومات والأرقام اتأكدت من المصادر الرسمية بتاريخ يناير 2027، وبتتغير مع الوقت. راجع الموقع الرسمي قبل أي قرار.
